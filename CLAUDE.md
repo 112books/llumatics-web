@@ -463,6 +463,9 @@ python3 scripts/generate-thumbs.py
 - **Bug del JSON-LD FAQPage** — a 97 pàgines (contacte, /aprendre-a-revelar/, /laboratori-fotografic-barcelona/ i totes les fitxes amb FAQ) el `name` i el `text` de cada pregunta sortien literalment com `"60"`. Causa: `findRE` amb regex de grups de captura retorna el match sencer, i `index . 0` sobre una cadena dóna el codi del primer byte (`<` = 60). `head.html` passa a `findRESubmatch` i als índexs 1 i 2. Ara: 97 pàgines amb schema vàlid i 325 preguntes amb text real.
 - **Sessió del 21/12 (Leo, Introducció al positivat)** — `docs/control-cursos.md`: fila a la taula (17:00–20:00, 2 places, 194 € = 97 € × 2, pendent de pagament), notes i tasques. Esborrany del correu de resposta a `docs/correu/2026-12-14-leo-positivat-21-desembre.md`. Horari corregit: l'11/12 se'ls havia ofert 17–19 h per error, la fitxa són 3 h i el preu en depèn.
 - **Verificat** — `hugo --minify` net (CA 536 / ES 429 / EN 437); àncores i text nou als tres idiomes; cap FAQPage trencat.
+- **Desplegat** — commit `5116f37d2` a develop i main; Action **Deploy → Producció** `49327618903`, verda. Verificat en directe: `/contacte/`, `/es/contacte/` i `/en/contacte/` a 200 amb `id=pagament`, `id=cancelacio`, el text nou i el FAQPage amb 12 preguntes; `/tallers/introduccio-al-positivat/` amb el schema arreglat (abans `"60"`) i portada a 200.
+- **Correu enviat** (14/12, amb l'IBAN i el telèfon de Bizum) — estat i seguiment actualitzats a `docs/correu/2026-12-14-leo-positivat-21-desembre.md` i `docs/control-cursos.md` (commit `2ea3c1b7d`). Límit de cobrament: **dijous 17/12**; si no arriba, alliberar la data del 21.
+- **Control horari** — `.taques/llumatics-web/2026-12-14.md` i `.taques-central/2026-12-14.md` (7 tasques, ~1h).
 
 ### 2026-11-22 (nit) — Tancament: documentació v2, guia, PDFs i sincronització
 
@@ -780,6 +783,17 @@ python3 scripts/generate-thumbs.py
   ```
 - [x] Branca `develop` per a staging — ja configurada
 - ⚠️ **Abans de `./scripts/deploy.sh`, posa't al dia** (`git pull --rebase`). El rsync va amb `--delete` i, si l'arbre local va endarrerit, **esborra del servidor** tot el contingut que no hi és (va passar el 2026-11-22: 31 commits enrere → 404 a les postals i el butlletí tornant). Alternativa segura: `git push` a `main` i deixar que ho faci l'Action, que construeix amb la versió de Hugo del CI.
+
+### Reserva del 21/12 — Leo (Introducció al positivat) — PENDENT DE COBRAMENT
+
+- [ ] **Cobrar els 194 € abans del dijous 17/12** (Bizum 687 836 757 o transferència; l'IBAN ja el té). Si no arriba, alliberar el dilluns 21.
+- [ ] En rebre el pagament: confirmar la plaça i passar l'enllaç del material (`/tallers/introduccio-al-positivat/privat/`). Marcar la fila del 21/12 com a cobrada a `docs/control-cursos.md`.
+- [ ] Detall de la reserva i el correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md`. 2 places de 4, 17:00–20:00, 3 h.
+
+### Decisió pendent — política de devolució
+
+- [ ] La FAQ només diu que amb **més de 72 h** es pot **canviar la data** sense cost; no diu res de tornar els diners si algú cancel·la sense ajornar. Cal decidir-ho i afegir-ho a `content/{ca,es,en}/contacte/index.md` (àncora `#cancelacio`).
+- [ ] `docs/manuals/operacions-pagaments.md` (secció 1) encara descriu l'enllaç de pagament de **PayPal**, que ja no és una opció. Netejar-ho (Bizum o transferència).
 
 ### CMS per publicar tallers — PENDENT D'ESTUDIAR
 
