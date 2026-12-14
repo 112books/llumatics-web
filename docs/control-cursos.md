@@ -15,7 +15,7 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 | Data | Hora | Taller | Alumne | Origen | Codi | Import | Estat |
 |------|------|--------|--------|--------|------|--------|-------|
 | 2026-11-23 | 10:00–14:00 | Taller d'iniciació a la fotografia analògica | Alejandra Céspedes Antolin · alejandracean@gmail.com | val-regal | LLM-2026-0X2ZB | 220 € | Programada |
-| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + 1 acompanyant | directe (Bizum/transferència) | — | 194 € (97 € × 2) | **Pendent de pagament** |
+| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + 1 acompanyant | directe (Bizum/transferència) | — | 194 € (97 € × 2) | **Pendent de pagament** (correu enviat 14/12, límit 17/12) |
 
 ### Notes de la sessió del 21/12/2026
 
@@ -88,9 +88,8 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 
 - [ ] Enviar el correu de lliurament amb el PDF adjunt, després de la sessió.
 - [ ] Enganxar el full de contactes quan es reveli el carret.
-- [ ] **Sessió del 21/12**: enviar el correu de resposta a Leo (esborrany a
-      `docs/correu/2026-12-14-leo-positivat-21-desembre.md`), confirmar el número de
-      Bizum i l'IBAN.
+- [x] **Sessió del 21/12**: correu de resposta enviat el 2026-12-14 amb l'IBAN i el
+      telèfon de Bizum (`docs/correu/2026-12-14-leo-positivat-21-desembre.md`).
 - [ ] **Sessió del 21/12**: cobrar els 194 € abans del dijous 17/12 i, en rebre'ls,
       confirmar la plaça i passar l'accés al material.
 - [ ] Decidir la política de devolució quan algú cancel·la sense ajornar (l'actual

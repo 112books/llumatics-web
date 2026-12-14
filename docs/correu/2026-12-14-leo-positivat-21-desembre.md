@@ -1,6 +1,6 @@
 # Correu — Leo (lleonard.avalos@gmail.com)
 
-**Data:** 2026-12-14 · **Estat:** esborrany, pendent d'enviar
+**Data:** 2026-12-14 · **Estat:** enviat el 2026-12-14 (amb l'IBAN i el telèfon de Bizum, confirmats)
 **Tema:** reserva de *Introducció al positivat* per a 2 persones, dilluns 21 de desembre
 **Fil:** respon al correu de l'11/12 en què oferíem el 21 (17–19 h), el 4 o 5 de gener
 (amunt/avall) i contestàvem el dubte dels negatius de color.
@@ -70,8 +70,11 @@ Llumàtics
 
 ## Seguiment
 
-- [ ] Confirmar el número de Bizum (687 836 757) i omplir l'IBAN abans d'enviar.
-- [ ] Enviar el correu.
-- [ ] Quan arribi el pagament: confirmar la plaça, marcar la sessió al registre i
-      passar l'enllaç del material (/tallers/introduccio-al-positivat/privat/).
-- [ ] Si prefereixen transferència: enviar-los l'IBAN complet per aquest fil.
+- [x] Confirmar el número de Bizum (687 836 757) i omplir l'IBAN abans d'enviar.
+- [x] Enviat el **2026-12-14**, amb l'IBAN i el telèfon de Bizum.
+- [ ] Quan arribi el pagament (límit **dijous 17/12**): confirmar la plaça, marcar la
+      sessió al registre i passar l'enllaç del material
+      (/tallers/introduccio-al-positivat/privat/).
+- [ ] Si prefereixen transferència: ja tenen l'IBAN al correu; només caldrà mirar el
+      justificant.
+- [ ] Si no arriba el pagament abans de dijous 17: alliberar la data del 21/12.
