@@ -65,10 +65,10 @@ subtitle: "Write to us to book a workshop, ask a question or propose a collabora
 <div class="faq-group">
 <h3 class="faq-group__title">Pricing and payment</h3>
 
-<details class="faq-item">
+<details class="faq-item" id="pagament">
 <summary class="faq-question">How does payment work? Can I get an invoice? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>Payment is by <strong>bank transfer</strong> or <strong>Bizum</strong> once a date is confirmed. Training workshops have <strong>taxes included</strong>. If you need an invoice, let us know when you get in touch and we'll send one with full tax details.</p>
+<p>Payment is by <strong>bank transfer</strong> or <strong>Bizum</strong> once a date is confirmed. The place is booked with <strong>payment in advance</strong>. Training workshops have <strong>taxes included</strong>. If you need an invoice, let us know when you get in touch and we'll send one with full tax details.</p>
 </div>
 </details>
 
@@ -79,7 +79,7 @@ subtitle: "Write to us to book a workshop, ask a question or propose a collabora
 </div>
 </details>
 
-<details class="faq-item">
+<details class="faq-item" id="cancelacio">
 <summary class="faq-question">What is the cancellation policy? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
 <p>If you cancel with <strong>more than 72 hours' notice</strong>, you can reschedule at no cost. Under 72 hours, Llumàtics reserves the right to retain 50% of the amount as compensation for the reserved space and prepared materials. In cases of force majeure, we handle things on a case-by-case basis.</p>

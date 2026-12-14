@@ -456,6 +456,14 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-14 — FAQ: pagament per avançat, àncores i arreglada la del FAQPage
+
+- **Pagament per avançat a la FAQ** — `content/{ca,es,en}/contacte/index.md`: l'entrada «Com es fa el pagament?» ara diu «La plaça es reserva amb el **pagament per avançat**» (CA/ES/EN), que és el que es demana als correus de reserva. Segueix sent **transferència o Bizum**; PayPal queda fora de les opcions (comissió).
+- **Àncores noves** — `id="pagament"` i `id="cancelacio"` als dos `<details>` de la FAQ, per poder-hi enllaçar directament (`/contacte/#pagament`, `/contacte/#cancelacio`) des dels correus de reserva.
+- **Bug del JSON-LD FAQPage** — a 97 pàgines (contacte, /aprendre-a-revelar/, /laboratori-fotografic-barcelona/ i totes les fitxes amb FAQ) el `name` i el `text` de cada pregunta sortien literalment com `"60"`. Causa: `findRE` amb regex de grups de captura retorna el match sencer, i `index . 0` sobre una cadena dóna el codi del primer byte (`<` = 60). `head.html` passa a `findRESubmatch` i als índexs 1 i 2. Ara: 97 pàgines amb schema vàlid i 325 preguntes amb text real.
+- **Sessió del 21/12 (Leo, Introducció al positivat)** — `docs/control-cursos.md`: fila a la taula (17:00–20:00, 2 places, 194 € = 97 € × 2, pendent de pagament), notes i tasques. Esborrany del correu de resposta a `docs/correu/2026-12-14-leo-positivat-21-desembre.md`. Horari corregit: l'11/12 se'ls havia ofert 17–19 h per error, la fitxa són 3 h i el preu en depèn.
+- **Verificat** — `hugo --minify` net (CA 536 / ES 429 / EN 437); àncores i text nou als tres idiomes; cap FAQPage trencat.
+
 ### 2026-11-22 (nit) — Tancament: documentació v2, guia, PDFs i sincronització
 
 - **Documentació v2 del taller d'iniciació** — reescriptura completa a partir de la crítica (desalineació amb la fitxa, 37% de química enciclopèdica, manca d'exercicis i errors). Cos nou: agenda, per què l'argèntica, càmera i càrrega del carret, exposició, triangle, dins el carret, mesurar la llum, profunditat de camp i bokeh, focal, **composició**, sis exercicis, errors freqüents, què fer amb el carret, per continuar i xinxeta; apèndixs A–E (procés fotoquímic, formats, simuladors, bibliografia, glossari). **18 pàgines** de PDF.

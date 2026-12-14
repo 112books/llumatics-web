@@ -65,10 +65,10 @@ subtitle: "Escríbenos para reservar un taller, hacer una consulta o proponer un
 <div class="faq-group">
 <h3 class="faq-group__title">Sobre precios y pago</h3>
 
-<details class="faq-item">
+<details class="faq-item" id="pagament">
 <summary class="faq-question">¿Cómo se hace el pago? ¿Necesito factura? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>El pago se hace por <strong>transferencia bancaria</strong> o <strong>Bizum</strong> previa confirmación de la fecha. Los talleres de formación tienen <strong>los impuestos incluidos</strong>. Si necesitáis factura, indicadlo cuando contactéis y os la preparamos con todos los datos fiscales.</p>
+<p>El pago se hace por <strong>transferencia bancaria</strong> o <strong>Bizum</strong>, previa confirmación de la fecha. La plaza se reserva con el <strong>pago por adelantado</strong>. Los talleres de formación tienen <strong>los impuestos incluidos</strong>. Si necesitáis factura, indicadlo cuando contactéis y os la preparamos con todos los datos fiscales.</p>
 </div>
 </details>
 
@@ -79,7 +79,7 @@ subtitle: "Escríbenos para reservar un taller, hacer una consulta o proponer un
 </div>
 </details>
 
-<details class="faq-item">
+<details class="faq-item" id="cancelacio">
 <summary class="faq-question">¿Cuál es la política de cancelación? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
 <p>Si canceláis con <strong>más de 72 horas de antelación</strong>, podéis cambiar la fecha sin ningún coste. Por debajo de 72 horas, Llumàtics se reserva el derecho a retener el 50% del importe como compensación por la reserva del espacio y el material preparado. En caso de causa de fuerza mayor, lo gestionamos caso por caso.</p>

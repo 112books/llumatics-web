@@ -15,6 +15,24 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 | Data | Hora | Taller | Alumne | Origen | Codi | Import | Estat |
 |------|------|--------|--------|--------|------|--------|-------|
 | 2026-11-23 | 10:00–14:00 | Taller d'iniciació a la fotografia analògica | Alejandra Céspedes Antolin · alejandracean@gmail.com | val-regal | LLM-2026-0X2ZB | 220 € | Programada |
+| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + 1 acompanyant | directe (Bizum/transferència) | — | 194 € (97 € × 2) | **Pendent de pagament** |
+
+### Notes de la sessió del 21/12/2026
+
+- Alumne: **Leo (Lleonard Avalos)**, correu **lleonard.avalos@gmail.com**, amb una
+  acompanyant (nom pendent). 2 places de 4.
+- Taller [introduccio-al-positivat](/tallers/introduccio-al-positivat/), 3 h,
+  **dilluns 21 de desembre, 17:00–20:00**. L'11/12 se'ls havia ofert 17–19 h per error;
+  el 14/12 es corregeix a 17–20 h (la durada de la fitxa són 3 h i el preu en depèn).
+- **194 € = 97 €/persona** (`preu_2`), impostos inclosos. Pagament **per avançat**:
+  Bizum (687 836 757) o transferència amb IBAN; **PayPal fora** (comissió).
+- **Límit de pagament: dijous 17/12/2026** (les 72 h de la política de cancel·lació
+  cauen el divendres 18 a les 17 h). Si no arriba el pagament, la data s'allibera.
+- Esborrany del correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md`.
+- Dubte resolt a l'11/12: es poden fer còpies B/N a partir de negatius de color, amb
+  ajustos de contrast i filtres.
+- Material: `content/ca/privat/introduccio-al-positivat-doc.md` — enviar l'accés
+  quan es confirmi el pagament.
 
 ### Notes de la sessió del 23/11/2026
 
@@ -70,4 +88,13 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 
 - [ ] Enviar el correu de lliurament amb el PDF adjunt, després de la sessió.
 - [ ] Enganxar el full de contactes quan es reveli el carret.
+- [ ] **Sessió del 21/12**: enviar el correu de resposta a Leo (esborrany a
+      `docs/correu/2026-12-14-leo-positivat-21-desembre.md`), confirmar el número de
+      Bizum i l'IBAN.
+- [ ] **Sessió del 21/12**: cobrar els 194 € abans del dijous 17/12 i, en rebre'ls,
+      confirmar la plaça i passar l'accés al material.
+- [ ] Decidir la política de devolució quan algú cancel·la sense ajornar (l'actual
+      només parla de canviar la data).
+- [ ] Netejar el PayPal del manual `docs/manuals/operacions-pagaments.md` (secció 1),
+      que ja no és una opció de pagament.
 

@@ -251,11 +251,11 @@
 {{ if findRE "faq-question" .Content 1 }}
 {{- $faqRe := `(?s)<summary class="faq-question">(.*?)\s*<span class="faq-icon".*?</summary>\s*<div class="faq-answer">(.*?)</div>` -}}
 {{- $faqEntities := slice -}}
-{{- range findRE $faqRe .Content -1 -}}
+{{- range findRESubmatch $faqRe .Content -1 -}}
   {{- $faqEntities = $faqEntities | append (dict
         `@type` "Question"
-        "name" ((index . 0) | plainify | chomp | strings.TrimSpace)
-        "acceptedAnswer" (dict `@type` "Answer" "text" ((index . 1) | plainify | chomp | strings.TrimSpace))) -}}
+        "name" ((index . 1) | plainify | chomp | strings.TrimSpace)
+        "acceptedAnswer" (dict `@type` "Answer" "text" ((index . 2) | plainify | chomp | strings.TrimSpace))) -}}
 {{- end -}}
 {{- if $faqEntities -}}
 {{- $faqData := dict
