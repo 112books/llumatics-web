@@ -461,6 +461,14 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-15 (tancament de sessió)
+
+- **Film Swap Llumàtics, estat final del dia** — fitxa, agenda (3 trobades), blog i traduccions **publicats i en directe** a CA/ES/EN; 24 imatges de galeria; portada `film-swap-2027.jpg`; preu 50 € + material (A 10 € · B 30 €); `preu_nota` estrenat a la plantilla del taller. Tot desplegat amb Actions verdes.
+- **Solargrafia** — traslladada al cicle estiu → hivern de 2027 (instal·lació 21/06, recollida 21/12) i fitxa en esborrany, pendent de desenvolupar quan s'acosti la data.
+- **Pendents que queden (apuntats, no fets)** — 1) **publicar** la difusió: Instagram, Facebook i naubostik.com (textos a `docs/social/2026-12-15-film-swap-instagram-naubostik.md`); 2) **coordinar el missatge amb l'anunci del repte de 112 Revelats**, encara no públic; 3) **activar el pop-up** `film-swap` de `data/efemerides.yaml` (finestra 9–16 de gener); 4) opcional: `estat: proxim` per a la insígnia de data; 5) opcional: material privat d'alumnes (`/tallers/film-swap/privat/`, ara `sense_doc: true`).
+- **Avís enviar per Telegram** — `tgb send` amb el resum de pendents (projecte `llumatics`).
+- **Control horari** — `.taques/llumatics/2026-12-15.md` i `.taques-central/2026-12-15.md`: **20 tasques, 5,49 h**; el dia tanca amb `develop` i `main` sincronitzats i l'arbre net.
+
 ### 2026-12-15 (nit, cinquena ronda) — Textos de promoció per a Instagram i naubostik.com
 
 - **Document nou** — `docs/social/2026-12-15-film-swap-instagram-naubostik.md`, amb els textos llestos per copiar: **peu del post d'Instagram** (sense emoticones; els primers 125 caràcters són «Film Swap Llumàtics: del 16 de gener al 20 de març de 2027, a Llumàtics (Nau Bostik).»), **versió curta per a stories** amb sticker d'enllaç, **seqüència suggerida del carrusel** (7 slides, amb la portada i les dobles de la galeria), el mateix text per a **Facebook** (amb la localitat), i el **post de naubostik.com** amb títol SEO («Film Swap Llumàtics: dobles exposicions a l'atzar a la Nau Bostik»), meta description de 144 caràcters, frase clau (`film swap Barcelona`), etiquetes i cos.
