@@ -461,6 +461,14 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-15 (nit, cinquena ronda) — Textos de promoció per a Instagram i naubostik.com
+
+- **Document nou** — `docs/social/2026-12-15-film-swap-instagram-naubostik.md`, amb els textos llestos per copiar: **peu del post d'Instagram** (sense emoticones; els primers 125 caràcters són «Film Swap Llumàtics: del 16 de gener al 20 de març de 2027, a Llumàtics (Nau Bostik).»), **versió curta per a stories** amb sticker d'enllaç, **seqüència suggerida del carrusel** (7 slides, amb la portada i les dobles de la galeria), el mateix text per a **Facebook** (amb la localitat), i el **post de naubostik.com** amb títol SEO («Film Swap Llumàtics: dobles exposicions a l'atzar a la Nau Bostik»), meta description de 144 caràcters, frase clau (`film swap Barcelona`), etiquetes i cos.
+- **Ganxo triat** — la doble exposició a l'atzar i la confiança en l'altra persona; el lloc sempre **«Llumàtics (Nau Bostik)»**; sense emoticones i sense inventar URLs (només fitxa, blog i formulari).
+- **Avisos al document** — cal **coordinar el missatge amb l'anunci del repte de 112 Revelats**, que encara no és públic.
+- **Pendents actualitzats** — `docs/social/2026-12-15-film-swap-difusio-pendent.md` ara apunta als textos: queda només **publicar** (Instagram, Facebook i naubostik.com).
+- **Control horari** — tasca 19 de `.taques/llumatics/2026-12-15.md`; el dia tanca amb 19 tasques i 5,32 h.
+
 ### 2026-12-15 (nit, quarta ronda) — Traduccions ES/EN del Film Swap
 
 - **Fitxa ES/EN** — `content/es/tallers/film-swap/index.md` i `content/en/tallers/film-swap/index.md`: frontmatter complet (subtítol amb les dues dates, `sessions: 3`, `preu_nota` en cada idioma, `prerequisits`, `target`, `continua_aprenent`, **les 24 imatges** de la galeria) i el cos sencer traduït. `descripció` de 144 i 127 caràcters.

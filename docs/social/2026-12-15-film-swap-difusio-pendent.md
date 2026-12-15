@@ -7,9 +7,9 @@ sessions són a `/agenda/` i a la portada. El que falta és la difusió.
 
 ## Què falta fer
 
-- [ ] **Instagram** — post del taller (feed + stories), amb les dades de la taula de sota.
-- [ ] **Facebook** — la mateixa peça que a Instagram.
-- [ ] **naubostik.com** — post de promoció al web de la Nau Bostik (i enllaç a la fitxa).
+- [ ] **Instagram** — textos **llestos** a `docs/social/2026-12-15-film-swap-instagram-naubostik.md` (peu del post, versió curta per a stories i seqüència del carrusel).
+- [ ] **Facebook** — el mateix text d'Instagram, amb la localitat a la primera línia (indicat al mateix document).
+- [ ] **naubostik.com** — post de promoció: títol SEO, meta description, frase clau, etiquetes i cos, ja redactats a `docs/social/2026-12-15-film-swap-instagram-naubostik.md`.
 - [x] **Entrada de blog a Llumàtics** — **feta (2026-12-15)**: `content/ca/blog/film-swap-llumatics.md`, «Nou taller: Film Swap Llumàtics, dobles exposicions a l'atzar», amb portada 1200×800 (`static/images/blog/film-swap-llumatics.jpg` + `.webp`) i galeria de 3 (`film-swap-llumatics-1…3.jpg`). Publicada a `/blog/film-swap-llumatics/`.
 
 ## Dades del taller (per copiar)
