@@ -1,0 +1,53 @@
+# Difusió del «Film Swap Llumàtics» — pendent
+
+**Estat: PENDENT (apuntat el 2026-12-15).** Joan no té temps ara; queda documentat per quan en tingui.
+
+El taller ja és **en directe** a `https://llumatics.com/tallers/film-swap/` (del 2026-12-15) i les dues
+sessions són a `/agenda/` i a la portada. El que falta és la difusió.
+
+## Què falta fer
+
+- [ ] **Instagram** — post del taller (feed + stories), amb les dades de la taula de sota.
+- [ ] **Facebook** — la mateixa peça que a Instagram.
+- [ ] **naubostik.com** — post de promoció al web de la Nau Bostik (i enllaç a la fitxa).
+- [ ] **Entrada de blog a Llumàtics** — encara no existeix cap post del film swap.
+
+## Dades del taller (per copiar)
+
+| Camp | Valor |
+|---|---|
+| Títol | Film Swap Llumàtics |
+| Sessió d'obertura | **dissabte 16 de gener de 2027, 10–13 h** · La Nau Bostik |
+| Intercanvi de rodets | dissabte 20 de febrer (o abans, entre les parelles) |
+| Revelat i resultats | **dissabte 20 de març de 2027, 10–13 h** · La Nau Bostik |
+| Preu | **50 €** amb el rodet de B/N inclòs (40 € si porten el seu) |
+| Places | **4 parelles (8 persones)** · mínim 4 |
+| Enllaç | https://llumatics.com/tallers/film-swap/ |
+| Inscripció | https://llumatics.com/contacte/?taller=film-swap#formulari |
+
+**Frase de ganxo (de la fitxa):** «Tu dispares un rodet; una altra persona hi torna a disparar a
+sobre, sense saber què hi ha.»
+
+**Lligam amb 112 Revelats:** el proper repte de 112 Revelats (gener de 2027) és el mateix film swap,
+obert a tot el món des de 112books; les imatges del taller s'hi podran presentar i 112 Books en
+selecciona una part per al fotollibre col·lectiu. **Cal coordinar el missatge amb l'anunci del repte**
+(encara no publicat a 112revelats.112books.eu): no anunciar el repte abans que 112books el publiqui.
+
+## Material gràfic disponible
+
+- **Portada:** `static/images/tallers/film-swap.jpg` (+ `.webp`) — Lomo LC-A, rodet 8459 (Swap006).
+- **Galeria:** `static/images/tallers/film-swap-1…11.jpg` — set fotogrames del rodet 8459 (Swap004/013/021/030/031/034/040) i quatre fotogrames 6731xx.
+- Miniatures a `static/images/tallers/thumbs/` (JPEG + WebP, 360 px).
+
+## Notes per a l'entrada de blog (quan es faci)
+
+- Ruta: `content/ca/blog/[slug].md` (directament a la carpeta, **sense** subcarpeta pròpia).
+- Frontmatter mínim: `title`, `lead`, `description` (≤155 car.), `image: "/images/blog/[slug].jpg"` (1200×800), `date`, `tags`, `course_ref: "film-swap"` (fa sortir la CTA del taller al peu) i `draft: true` fins que sigui a punt.
+- La imatge del blog va a `static/images/blog/` — cal copiar-hi un fotograma i retallar-lo a 3:2 (1200×800), perquè les de `static/images/tallers/` són 1200×738–811.
+- Després: traduccions ES/EN de l'entrada (com les postals) i `python3 scripts/generate-thumbs.py` si hi ha galeria.
+
+## Altres pendents relacionats
+
+- **Traduccions ES/EN** de la fitxa del film swap (ara només és en CA; a `/es/` i `/en/` no apareix).
+- **Pop-up** d'efemèride `film-swap`: finestra 9–16 de gener de 2027, ara `actiu: false` a `data/efemerides.yaml`. S'encén quan es publiqui el repte.
+- `estat: en-preparacio` — la insígnia «pròxima edició» només surt amb `estat: proxim`.
