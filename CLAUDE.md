@@ -472,8 +472,9 @@ python3 scripts/generate-thumbs.py
 - **Lligam amb 112 Revelats** — el proper repte de 112 Revelats (gener de 2027) és el mateix film swap, obert a tot el món des de 112books; el taller de Llumàtics n'és el laboratori i les imatges es poden presentar al repte (amb opció de sortir al fotollibre col·lectiu). Els dos projectes es retroalimenten.
 - **Entrades d'agenda** (en `draft`): `content/ca/agenda/film-swap-2027-01-16.md` i `…-2027-03-20.md`.
 - **`docs/cursos-flash/llumatics-formacions-flash-efemerides.md`** — calendari (film swap al 16 de gener; solargrafia juny/desembre 2027), §5.5 (estat, dates, programa amb l'escaneig de solargrafies reals, text públic) i §5.6 (dates, 4 parelles, 50 €, lligam amb 112 Revelats, exercici col·lectiu). Taula de col·laboradors i pendent 10 actualitzats (Jesús Joglar: parlat).
-- **Pendent** — traduccions ES/EN del film swap; passar la fitxa i les entrades d'agenda a públic quan el repte de 112 Revelats s'anunciï (finals de desembre / principis de gener); obrir la finestra del pop-up `film-swap` (9–16 de gener) el dia de la publicació.
-- **Verificat** — `hugo --minify` net (CA 536 / ES 430 / EN 438); amb `-D`, la fitxa del film swap renderitza preu 50 €, 3 h, 2 sessions i màx. 8, i les dues entrades d'agenda surten a `/agenda/`.
+- **Publicat a producció (15/12, a petició de Joan per repassar-ho en directe)** — la fitxa `film-swap` i les dues entrades d'agenda passen a `draft: false` amb `estat: en-preparacio`; la fitxa surt a `/tallers/`, a la portada, a `/agenda/` i al recomanador. Commit `85cbd0812` a develop i main; Actions **Deploy → Staging** `49521410368` i **Deploy → Producció** `49521430068`, totes dues verdes.
+- **Pendent** — traduccions ES/EN del film swap; obrir la finestra del pop-up `film-swap` (9–16 de gener) quan s'anunciï el repte de 112 Revelats; passar `estat` a `proxim` si es vol la insígnia de data.
+- **Verificat** — `hugo --minify` net (CA 541 / ES 430 / EN 438 amb la fitxa i les agendes publicades); en directe a `llumatics.com`: `/tallers/film-swap/` 200 amb títol, subtítol, 50 €, 3 h, màx. 8, dates del 16 de gen i del 20 de març de 2027 i l'enllaç a 112 Revelats; el film swap surt a `/tallers/`, a `/agenda/` i a la portada.
 
 ### 2026-12-15 — Leo cobrat (Bizum), material del positivat revisat i traduït (CA/ES/EN)
 
