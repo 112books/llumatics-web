@@ -10,7 +10,7 @@ sessions són a `/agenda/` i a la portada. El que falta és la difusió.
 - [ ] **Instagram** — post del taller (feed + stories), amb les dades de la taula de sota.
 - [ ] **Facebook** — la mateixa peça que a Instagram.
 - [ ] **naubostik.com** — post de promoció al web de la Nau Bostik (i enllaç a la fitxa).
-- [ ] **Entrada de blog a Llumàtics** — encara no existeix cap post del film swap.
+- [x] **Entrada de blog a Llumàtics** — **feta (2026-12-15)**: `content/ca/blog/film-swap-llumatics.md`, «Nou taller: Film Swap Llumàtics, dobles exposicions a l'atzar», amb portada 1200×800 (`static/images/blog/film-swap-llumatics.jpg` + `.webp`) i galeria de 3 (`film-swap-llumatics-1…3.jpg`). Publicada a `/blog/film-swap-llumatics/`.
 
 ## Dades del taller (per copiar)
 
@@ -39,7 +39,9 @@ selecciona una part per al fotollibre col·lectiu. **Cal coordinar el missatge a
 - **Galeria:** `static/images/tallers/film-swap-1…11.jpg` — set fotogrames del rodet 8459 (Swap004/013/021/030/031/034/040) i quatre fotogrames 6731xx.
 - Miniatures a `static/images/tallers/thumbs/` (JPEG + WebP, 360 px).
 
-## Notes per a l'entrada de blog (quan es faci)
+## Notes per a l'entrada de blog (JA FETA — 2026-12-15)
+
+> Fet: `content/ca/blog/film-swap-llumatics.md` publicat a `/blog/film-swap-llumatics/`, amb `course_ref: "film-swap"`, portada 1200×800 i galeria de 3. Pendent només la traducció ES/EN de l'entrada.
 
 - Ruta: `content/ca/blog/[slug].md` (directament a la carpeta, **sense** subcarpeta pròpia).
 - Frontmatter mínim: `title`, `lead`, `description` (≤155 car.), `image: "/images/blog/[slug].jpg"` (1200×800), `date`, `tags`, `course_ref: "film-swap"` (fa sortir la CTA del taller al peu) i `draft: true` fins que sigui a punt.

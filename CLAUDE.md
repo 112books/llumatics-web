@@ -461,6 +461,16 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-15 (nit, tercera ronda) — Article de blog del Film Swap
+
+- **Entrada nova al blog** — `content/ca/blog/film-swap-llumatics.md`: **«Nou taller: Film Swap Llumàtics, dobles exposicions a l'atzar»** (`description` de 144 car., `date: 2026-12-15`, `tags` film swap / doble exposició / flash / fotografia analògica / 112 revelats, **`course_ref: "film-swap"`** — fa sortir la targeta del taller al cos). Publicada a `/blog/film-swap-llumatics/`.
+- **Cos** — què és el film swap, la història de la doble exposició (l'accident de les primeres plaques, la fotografia d'esperits, **Man Ray** i **Lee Miller**, **Jerry Uelsmann**, **Duane Michals**, el *film swap* actual), «Com anirà» (les tres trobades), «Blanc i negre o color» (opcions A 10 € i B 30 €), «El repte de 112 Revelats», inscripcions i referències. Tots els enllaços verificats a 200 (Viquipèdia anglesa i 112revelats.112books.eu).
+- **Imatges** — portada `static/images/blog/film-swap-llumatics.jpg` (+ `.webp`) **1200×800** a partir de la mateixa foto que la portada de la fitxa (Lca+ Foma 400@800), retallada a 3:2; **galeria de 3** (`film-swap-llumatics-1…3.jpg`, 1200×800) amb miniatures JPEG+WebP a `thumbs/`; `data/image_dimensions.yaml` amb +11 entrades.
+- **Originals esborrats** — la carpeta `dobles/` (10 JPG) s'ha esborrat a petició de Joan; les còpies del web (galeria de la fitxa i blog) es queden com són.
+- **Pendents de difusió actualitzats** — `docs/social/2026-12-15-film-swap-difusio-pendent.md`: l'entrada de blog queda marcada com a feta; queden **Instagram**, **Facebook** i **naubostik.com**.
+- **Verificat i desplegat** — `hugo --minify` net; commit `ff4fb6d53` a develop i main; **Deploy → Producció** `49601734043` verda. En directe: `/blog/film-swap-llumatics/` 200 amb el títol, 3 elements de galeria, `film-swap-llumatics.webp` i la imatge de portada a 200; l'entrada surt a `/blog/`.
+- **Control horari** — tasca 17 de `.taques/llumatics/2026-12-15.md`; el dia tanca amb 17 tasques i 4,73 h.
+
 ### 2026-12-15 (nit, segona ronda) — Film Swap: tres trobades, preu amb material i portada nova
 
 - **Subtítol amb les dues dates i la ubicació** — passa a «Dissabte 16 de gener, 10–13 h · cloenda el 20 de març · **Llumàtics (Nau Bostik)**». Joan recorda que la ubicació és **Llumàtics** (dins la Nau Bostik), no «la Nau Bostik» a seques.
