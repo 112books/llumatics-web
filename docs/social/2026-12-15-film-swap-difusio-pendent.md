@@ -41,7 +41,7 @@ selecciona una part per al fotollibre col·lectiu. **Cal coordinar el missatge a
 
 ## Notes per a l'entrada de blog (JA FETA — 2026-12-15)
 
-> Fet: `content/ca/blog/film-swap-llumatics.md` publicat a `/blog/film-swap-llumatics/`, amb `course_ref: "film-swap"`, portada 1200×800 i galeria de 3. Pendent només la traducció ES/EN de l'entrada.
+> Fet: `content/ca/blog/film-swap-llumatics.md` publicat a `/blog/film-swap-llumatics/`, amb `course_ref: "film-swap"`, portada 1200×800 i galeria de 3. **Traduït a ES i EN** (`content/{es,en}/blog/film-swap-llumatics.md`), així com la fitxa i les tres entrades d'agenda.
 
 - Ruta: `content/ca/blog/[slug].md` (directament a la carpeta, **sense** subcarpeta pròpia).
 - Frontmatter mínim: `title`, `lead`, `description` (≤155 car.), `image: "/images/blog/[slug].jpg"` (1200×800), `date`, `tags`, `course_ref: "film-swap"` (fa sortir la CTA del taller al peu) i `draft: true` fins que sigui a punt.

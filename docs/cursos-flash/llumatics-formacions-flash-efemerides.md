@@ -600,5 +600,5 @@ Els textos dels correus per contactar-los són a docs/cursos-flash/correus-colla
 14. Valorar una trobada per #DianaDay (5 ago) i pel World Toy Camera Day (3r cap de setmana d'octubre; Diana F+ i Holga).
 15. **Difusió (PENDENT, 2026-12-15)** — publicar el taller a **Instagram** (feed + stories), **Facebook** i el web de **naubostik.com**. El taller ja és en directe a `/tallers/film-swap/`. Dades per copiar i material gràfic a `docs/social/2026-12-15-film-swap-difusio-pendent.md`. Joan no té temps ara.
 16. **Entrada de blog del Film Swap** (PENDENT) — `content/ca/blog/[slug].md`, amb `course_ref: "film-swap"` i imatge pròpia a `static/images/blog/` (1200×800). Després, traduccions ES/EN.
-17. **Traduccions ES/EN** de la fitxa `film-swap` (ara només és en CA).
+17. ~~Traduccions ES/EN de la fitxa `film-swap`~~ **Fetes** (2026-12-15): fitxa, agenda de les tres trobades i article de blog en ES i EN.
 18. **Coordinar amb 112books** l'anunci del repte (gener de 2027) i obrir la finestra del pop-up `film-swap` (9–16 de gener) quan el repte sigui públic.

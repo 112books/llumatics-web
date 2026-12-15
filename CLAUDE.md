@@ -461,6 +461,15 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-15 (nit, quarta ronda) — Traduccions ES/EN del Film Swap
+
+- **Fitxa ES/EN** — `content/es/tallers/film-swap/index.md` i `content/en/tallers/film-swap/index.md`: frontmatter complet (subtítol amb les dues dates, `sessions: 3`, `preu_nota` en cada idioma, `prerequisits`, `target`, `continua_aprenent`, **les 24 imatges** de la galeria) i el cos sencer traduït. `descripció` de 144 i 127 caràcters.
+- **Agenda ES/EN** — `content/{es,en}/agenda/film-swap-2027-01-16.md`, `…-02-20.md` i `…-03-20.md` (3 h + 1 h + 1 h, 8 places, 50 €, `cta_label` «Inscríbeme» / «Book a place»).
+- **Article de blog ES/EN** — `content/{es,en}/blog/film-swap-llumatics.md` amb títol, lead i descripció propis («Nuevo taller: Film Swap Llumàtics, dobles exposiciones al azar» / «New workshop: Film Swap Llumàtics, double exposures at random»), `course_ref: film-swap` i les mateixes 4 imatges.
+- **Enllaços localitzats** — dins dels textos ES/EN: `/es/` i `/en/` per a la fitxa i el formulari de contacte, i **112revelats.112books.eu/es/** i **/en/** (comprovats a 200) en lloc de l'arrel.
+- **Verificat i desplegat** — `hugo --minify` net; commit `c85b084b7` a develop i main; **Deploy → Producció** `49611745081` verda. En directe, 200 a `/es/tallers/film-swap/`, `/en/tallers/film-swap/`, `/es/blog/film-swap-llumatics/`, `/en/blog/film-swap-llumatics/` i a les agendes ES/EN; 24 imatges de galeria i nota del material en els dos idiomes.
+- **Control horari** — tasca 18 de `.taques/llumatics/2026-12-15.md`; el dia tanca amb 18 tasques i 5,07 h.
+
 ### 2026-12-15 (nit, tercera ronda) — Article de blog del Film Swap
 
 - **Entrada nova al blog** — `content/ca/blog/film-swap-llumatics.md`: **«Nou taller: Film Swap Llumàtics, dobles exposicions a l'atzar»** (`description` de 144 car., `date: 2026-12-15`, `tags` film swap / doble exposició / flash / fotografia analògica / 112 revelats, **`course_ref: "film-swap"`** — fa sortir la targeta del taller al cos). Publicada a `/blog/film-swap-llumatics/`.
