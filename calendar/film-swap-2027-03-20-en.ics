@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:film-swap-2027-03-20-20270320@llumatics.com
+DTSTAMP:20261215T181148Z
+DTSTART:20270320T110000
+DTEND:20270320T120000
+SUMMARY:Film Swap Llumàtics — closing and roll hand-in
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Closing of the film swap: handing in the rolls and how the experiment went. Option A (black and white) at the introduction to film development workshop\; option B (colour) at our trusted lab. Saturday 20 March\, 11 am–12 pm.
+END:VEVENT
+END:VCALENDAR

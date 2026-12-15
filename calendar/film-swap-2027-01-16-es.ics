@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:film-swap-2027-01-16-20270116@llumatics.com
+DTSTAMP:20261215T181148Z
+DTSTART:20270116T100000
+DTEND:20270116T130000
+SUMMARY:Film Swap Llumàtics — sesión de apertura
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Sesión de apertura del film swap: teoría de las dobles exposiciones\, demostración con dos carretes en blanco y negro y reparto de carretes. Sábado 16 de enero\, 10–13 h.
+END:VEVENT
+END:VCALENDAR

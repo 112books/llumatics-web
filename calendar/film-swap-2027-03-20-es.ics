@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:film-swap-2027-03-20-20270320@llumatics.com
+DTSTAMP:20261215T181148Z
+DTSTART:20270320T110000
+DTEND:20270320T120000
+SUMMARY:Film Swap Llumàtics — clausura y entrega de carretes
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Clausura del film swap: entrega de los carretes y cómo ha ido el experimento. Opción A (blanco y negro) en el taller de iniciación al revelado\; opción B (color) en el laboratorio de confianza. Sábado 20 de marzo\, 11–12 h.
+END:VEVENT
+END:VCALENDAR

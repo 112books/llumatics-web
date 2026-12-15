@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:film-swap-2027-02-20-20270220@llumatics.com
+DTSTAMP:20261215T181148Z
+DTSTART:20270220T110000
+DTEND:20270220T120000
+SUMMARY:Film Swap Llumàtics — intercambio de carretes
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Encuentro de una hora para intercambiar los carretes del film swap: los puedes dejar en Llumàtics y el profesor hace las mezclas anónimas. Café y charla. Sábado 20 de febrero\, 11–12 h.
+END:VEVENT
+END:VCALENDAR
