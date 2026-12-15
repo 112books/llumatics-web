@@ -298,10 +298,10 @@ Cada fitxa té la mateixa estructura:
 ### 5.6 Film Swap Llumàtics
 
 - **Estat:** decidit (2026-12-15) i **publicat** a `/tallers/film-swap/` amb les dues entrades d'agenda. Lligat al **repte de 112 Revelats** que s'anuncia a principis de gener de 2027. Revisat amb Joan el 2026-12-15 (opcions A/B de material, càmera pròpia obligatòria).
-- **Dates:**
-  - **Sessió d'obertura:** dissabte 16 de gener de 2027, 10–13 h, Nau Bostik.
-  - **Intercanvi:** dissabte 20 de febrer de 2027 (o abans, entre les parelles).
-  - **Revelat i resultats:** dissabte 20 de març de 2027, 10–13 h.
+- **Dates i format (3 trobades: 3 h + dues d'1 h):**
+  - **Sessió d'obertura:** dissabte 16 de gener de 2027, 10–13 h (3 h), Llumàtics (Nau Bostik).
+  - **Intercanvi:** dissabte 20 de febrer de 2027, 11–12 h (1 h).
+  - **Cloenda i lliurament:** dissabte 20 de març de 2027, 11–12 h (1 h).
   - Presentació de resultats a la setmana gran d'abril.
 - **Places:** 4 parelles (8 persones). Mínim 4 persones (2 parelles).
 - **Preu:** **50 €** per persona (6 h de taller: 6 × 50 + 20 = 320 € ÷ 8 = 40 € de base + marge) **més el material a part**, amb dues opcions que tria qui s'apunta:
@@ -316,11 +316,11 @@ Cada fitxa té la mateixa estructura:
    - L'obertura del repte a 112books és oberta a tothom; el taller és la versió amb laboratori.
 - **Com funciona:** una persona dispara un rodet, el rebobina i el passa a una altra, que hi torna a disparar a sobre sense saber què hi ha. El resultat són dobles exposicions a l'atzar.
 - **Programa:**
-  1. **Sessió d'obertura.** La doble exposició: història i pràctica. **Fem un parell de dobles entre tots amb dos rodets col·lectius** (passen de mà en mà a la mateixa sessió) per veure com funciona. Després es fan les parelles (o cadenes de tres persones), es marquen els rodets i es reparteixen.
+  1. **Sessió d'obertura (3 h).** Teoria de les dobles exposicions (història, tècniques, per què surt bé) i **demostració amb dos rodets en B/N** que passen de mà en mà; en acabar la sessió es revelen a l'estaf de Llumàtics i s'envien per correu. Després es reparteixen els rodets: com marcar el primer fotograma i començar el primer torn.
   2. **Primer torn.** Cada persona dispara el seu rodet, seguint una llista de motius.
-  3. **Intercanvi a Llumàtics** (o abans, entre les parelles).
+  3. **Intercanvi (1 h).** Els rodets es deixen a Llumàtics i el professor fa les **barreges anònimes** (ningú no sap del cert qui ha exposat cada rodet). Cafè i conversa.
   4. **Segon torn.** Es torna a disparar a sobre amb una segona llista de motius.
-  5. **Sessió de revelat i resultats** — opció A (B/N, al laboratori de Llumàtics amb el taller d'iniciació al revelat) o opció B (color, laboratori de confiança i enviament per WeTransfer).
+  5. **Cloenda (1 h).** Entrega dels rodets. Opció A (B/N): es revelen al taller d'iniciació al revelat o els revela Llumàtics. Opció B (color): al laboratori de confiança, i els resultats s'envien en pocs dies.
 - **Les dues llistes:**
   - **Primer torn:** espais (portes, finestres, escales, cels, carrers).
   - **Segon torn:** textures i persones (fulles, mans, rostres, teixits).
@@ -337,6 +337,7 @@ Cada fitxa té la mateixa estructura:
   - dos rodets intercanviant-se entre dues mans;
   - un rodet marcat amb retolador;
   - una doble exposició vostra.
+- **Imatges publicades (2026-12-15):** portada `static/images/tallers/film-swap-2027.jpg/.webp` (Lca+ Foma 400@800, dobles) i **galeria de 24 fotografies** `film-swap-1…24.jpg` amb miniatures a `thumbs/`; el material surt de les carpetes `filmsuwap/` i `dobles/` de l'arrel (originals no versionats).
 - **Text públic:**
   > Tu dispares un rodet. Una altra persona hi torna a disparar a sobre, sense saber què hi ha. Ningú sap què sortirà fins que el revelem. Un projecte col·lectiu de dobles exposicions a l'atzar.
 - **Línia de continuació:** Pràctica i Procés.

@@ -461,6 +461,18 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-15 (nit, segona ronda) — Film Swap: tres trobades, preu amb material i portada nova
+
+- **Subtítol amb les dues dates i la ubicació** — passa a «Dissabte 16 de gener, 10–13 h · cloenda el 20 de març · **Llumàtics (Nau Bostik)**». Joan recorda que la ubicació és **Llumàtics** (dins la Nau Bostik), no «la Nau Bostik» a seques.
+- **Format de tres trobades (3 h + 1 h + 1 h)** — `sessions: 3` i `durada_hores: 3`: **obertura** 16 de gener 10–13 h (teoria de les dobles + demostració amb **dos rodets en B/N** que es passen de mà en mà i es revelen a l'estaf per enviar-los per correu + repartiment de rodets); **intercanvi** 20 de febrer 11–12 h (els rodets es deixen a Llumàtics i el professor fa les **barreges anònimes**; cafè i conversa); **cloenda** 20 de març 11–12 h (entrega de rodets; opció A al taller d'iniciació al revelat o els revela Llumàtics; opció B al laboratori de confiança, resultats en pocs dies).
+- **Agenda** — entrada nova `content/ca/agenda/film-swap-2027-02-20.md` (1 h) i `…-2027-03-20.md` reescrita com a cloenda d'1 h (11–12 h en lloc de 10–13 h).
+- **Preu amb material (50 € + opció A/B)** — el bloc de la dreta mostra la taula de 50 € per persona i, a sota, la nota del material. Per això s'ha afegit a `themes/llumatics/layouts/tallers/single.html` el paràmetre opcional **`preu_nota`** (es renderitza amb `markdownify` després de la nota d'impostos; atenció: no ha de començar amb `+` perquè Markdown el converteix en llista). A la fitxa: «Material a part, segons l'opció: **A** 10 € (rodet de blanc i negre) — **B** 30 € (color, amb rodet, revelat i escaneig).»
+- **Portada nova** — `static/images/tallers/film-swap-2027.jpg` (+ `.webp`, 1200×723) a partir de `dobles/2025-10-13- LCa+ - Foma400@800 - Varies - 0013.jpg`, triada per Joan. **Nom nou amb `2027`** perquè `.htaccess` cacheja les imatges 1 any. L'antiga portada (Swap006) passa a la galeria com a `film-swap-14.jpg`; `film-swap.jpg` i `film-swap.webp` s'esborren.
+- **To suavitzat** — «No en deixem cap: … no podem tenir una càmera tant de temps» passa a «**No oferim préstec de càmeres**: el rodet queda dins la teva càmera durant setmanes», i `prerequisits` queda en «Cap. Cal portar una càmera analògica de 35 mm.»
+- **Pla de formacions flash (§5.6)** — dates i format de les tres trobades, programa reescrit i nota de les imatges publicades (portada + 24 de galeria).
+- **Verificat i desplegat** — `hugo --minify` net; commit `6ea2d6e16` a develop i main; **Deploy → Producció** `49595975939` verda. En directe a `llumatics.com/tallers/film-swap/`: 200 amb el subtítol nou, «Material a part, segons l'opció: A 10 € … B 30 € …», 24 elements de galeria, portada `film-swap-2027.jpg` i `.webp` a 200; `/agenda/` amb les tres trobades.
+- **Control horari** — tasca 16 de `.taques/llumatics/2026-12-15.md`; el dia tanca amb 16 tasques i 4,57 h.
+
 ### 2026-12-15 (nit) — Revisió del taller del Film Swap amb Joan
 
 - **Material en dues opcions (A/B), a part del preu** — el preu de 50 € per persona queda com a preu del taller (dues sessions de 3 h); el material es tria en el moment de la inscripció i en tots dos casos és **un rodet per participant**: **Opció A — blanc i negre: 10 €** (un rodet de B/N de 35 mm) i **Opció B — color: 30 €** (rodet Kodak Gold 15 € + revelat 15 € + escaneig). Total: 60 € (A) o 80 € (B). Fora el «50 € amb el rodet inclòs / 40 € si porten el seu». 
