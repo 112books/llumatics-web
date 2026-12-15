@@ -470,7 +470,9 @@ python3 scripts/generate-thumbs.py
 - **Enllaç a 112 Revelats** — el bloc del repte porta l'enllaç a **https://112revelats.112books.eu/** (visible com a text i com a enllaç).
 - **Pla de formacions flash (§5.6)** — actualitzat amb el preu i les opcions A/B, les dues vies de revelat, la càmera obligatòria i l'estat (publicat).
 - **Verificat i desplegat** — `hugo --minify` net; commit `78591b32b` a develop i main; **Deploy → Producció** `49587292858` verda. En directe a `llumatics.com/tallers/film-swap/`: 200 amb «Opció A — blanc i negre: 10 €», «Opció B — color: 30 €», «No en deixem cap» i l'enllaç a 112 Revelats; cap «Nau» solt.
-- **Control horari** — tasca 14 de `.taques/llumatics/2026-12-15.md`; el dia tanca amb 14 tasques i 3,73 h.
+- **13 fotografies més de dobles a la galeria (17:20)** — de la carpeta `dobles/` de l'arrel del projecte (LCA 120 CN100, Lca+ amb varis, Lca+ Foma 400@800, Diana F+ amb **Caffenol**, Lomography 1293 px, i 5 fotogrames més): `static/images/tallers/film-swap-12…24.jpg` a 1200 px el costat més llarg (la de la Diana es queda a 800, no s'amplia), q82 i sense EXIF; miniatures JPEG+WebP a `thumbs/` (26 fitxers nous) i `data/image_dimensions.yaml` (+39 entrades). La **galeria de la fitxa passa d'11 a 24 imatges**. Els originals de `dobles/` **no es versionen** i queden al disc.
+- **Desplegat (17:28)** — commit `073431fc2` a develop i main; **Deploy → Producció** `49589691290` verda; en directe: 24 elements de galeria a `/tallers/film-swap/` i les imatges noves a 200.
+- **Control horari** — tasques 14 i 15 de `.taques/llumatics/2026-12-15.md`; el dia tanca amb 15 tasques i 4,07 h.
 
 ### 2026-12-15 (vespre) — Solargrafia al solstici d'estiu de 2027 i fitxa del Film Swap lligada a 112 Revelats
 
