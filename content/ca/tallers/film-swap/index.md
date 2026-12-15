@@ -1,10 +1,10 @@
 ---
 title: "Film Swap Llumàtics"
 seo_title: "Film Swap Llumàtics · Taller de fotografia analògica · Llumàtics"
-subtitle: "Dissabte 16 de gener · 10–13 h · La Nau Bostik"
+subtitle: "Dissabte 16 de gener, 10–13 h · cloenda el 20 de març · Llumàtics (Nau Bostik)"
 lead: "Tu dispares un rodet; una altra persona hi torna a disparar a sobre, sense saber què hi ha."
-description: "Film swap a Barcelona: dispares un rodet de 35 mm, un company hi torna a disparar a sobre i el revelem junts. Dues sessions a la Nau Bostik."
-image: "/images/tallers/film-swap.jpg"
+description: "Film swap a Barcelona: dispares un rodet de 35 mm, un company hi torna a disparar a sobre i el revelem junts. Tres trobades a Llumàtics."
+image: "/images/tallers/film-swap-2027.jpg"
 images:
   - "/images/tallers/film-swap-1.jpg"
   - "/images/tallers/film-swap-2.jpg"
@@ -42,7 +42,7 @@ sense_doc: true
 blocs: ["practica", "proces"]
 date: "2027-01-16"
 durada_hores: 3
-sessions: 2
+sessions: 3
 max_places: 8
 lloc: "Llumàtics — Nau Bostik, La Sagrera, Barcelona"
 sota_demanda: false
@@ -51,7 +51,8 @@ preu_1: 50
 preu_2: 50
 preu_3: 50
 preu_4: 50
-prerequisits: "Cap. Cal una càmera analògica de 35 mm: no en deixem cap, perquè el rodet queda dins la càmera durant setmanes."
+preu_nota: "Material a part, segons l'opció: **A** 10 € (rodet de blanc i negre) — **B** 30 € (color, amb rodet, revelat i escaneig)."
+prerequisits: "Cap. Cal portar una càmera analògica de 35 mm."
 target: "Qui vol fotografiar sense controlar el resultat i treballar en grup: el repte és la confiança en l'altra persona."
 continua_aprenent:
   - "revelat-bn"
@@ -62,18 +63,13 @@ draft: false
 
 Un rodet surt de la teva càmera amb trenta-sis fotogrames que coneixes. Torna a la teva mà amb els mateixos trenta-sis fotogrames, però creuats amb les imatges d'algú altre. Ningú no sap què hi ha sota cada exposició fins que el revelem.
 
-Aquest és un projecte col·lectiu de tot el trimestre: **vuit persones, quatre parelles**. Comença el **dissabte 16 de gener** a Llumàtics (Nau Bostik) i tanca amb una segona sessió de revelat i resultats el **dissabte 20 de març**.
+Aquest és un projecte col·lectiu de tot el trimestre: **vuit persones, quatre parelles**. Comença el **dissabte 16 de gener** a Llumàtics (Nau Bostik) amb una sessió de tres hores, i acaba amb una cloenda el **dissabte 20 de març**. Al mig, una trobada d'una hora per intercanviar els rodets.
 
 ## Com funciona
 
-1. **Sessió d'obertura — dissabte 16 de gener, 10–13 h.** La doble exposició: d'on ve i com es fa. En fem un parell entre tots, amb dos rodets que passen de mà en mà, per veure com funciona abans de repartir. Després marquem els rodets i els repartim: un per persona.
-2. **Primer torn — del 16 de gener al 20 de febrer.** Cadascú dispara el seu rodet amb una llista de motius: espais (portes, finestres, escales, cels, carrers).
-3. **Intercanvi — dissabte 20 de febrer.** Els rodets canvien de mà a Llumàtics (o abans, entre vosaltres, si us va bé). Qui rep el rodet hi dispara a sobre sense saber què hi ha.
-4. **Segon torn — del 20 de febrer al 20 de març.** Segona llista de motius: textures i persones (fulles, mans, rostres, teixits).
-5. **Revelat i resultats — dissabte 20 de març, 10–13 h.** Dues vies, segons el material que triïs:
-   - **Opció A — blanc i negre.** Es revela al laboratori de Llumàtics: qui tria aquesta opció s'apunta al taller d'iniciació al revelat i el revela amb les seves mans.
-   - **Opció B — color.** Ens entregues el rodet i el portem al nostre laboratori de confiança; quan el rebem, te l'enviem per WeTransfer.
-   Després, lectura del que ha sortit.
+1. **Sessió d'obertura — dissabte 16 de gener, 10–13 h (3 h).** Teoria de les dobles exposicions: història, tècniques i per què surt bé. Ho demostrem amb un parell de rodets en blanc i negre que passen de mà en mà; en acabar la sessió els revelarem a l'estaf de Llumàtics i us els enviarem per correu. Després repartim els rodets i ja sabràs com marcar el primer fotograma i començar el teu **primer torn**: del 16 de gener al 20 de febrer, amb una llista de motius (espais: portes, finestres, escales, cels, carrers).
+2. **Intercanvi — dissabte 20 de febrer, 1 h.** Els rodets s'intercanvien. Els pots deixar a Llumàtics i el professor fa les **barreges anònimes**: així ningú no sap del cert qui ha exposat cada rodet. Aprofitem per prendre un cafè i comentar com va la jugada — tenim cafè i tes. Comença el **segon torn**, fins al 20 de març, amb una segona llista de motius (textures i persones: fulles, mans, rostres, teixits).
+3. **Cloenda — dissabte 20 de març, 1 h.** S'entreguen els rodets. **Opció A (blanc i negre):** es revelen al taller d'iniciació al revelat — els pots revelar tu mateix amb el curs, o els revelem nosaltres. **Opció B (color):** els portem al nostre laboratori de confiança i en pocs dies t'enviem els resultats.
 
 ## Les històries de les dobles
 
@@ -91,7 +87,7 @@ Al segle XIX aquell accident es va convertir en frau amb la **fotografia d'esper
 
 ## Què inclou
 
-El taller (les dues sessions de tres hores) i els dos rodets col·lectius de la sessió d'obertura.
+La sessió d'obertura de tres hores, les dues trobades d'una hora (intercanvi i cloenda) i els dos rodets col·lectius de la demostració, que es revelen a l'estaf i s'envien per correu.
 
 El material va a part, i tries l'opció en el moment de la inscripció. **En tots dos casos hi ha un rodet per participant:**
 
@@ -100,7 +96,7 @@ El material va a part, i tries l'opció en el moment de la inscripció. **En tot
 
 ## Què has de portar
 
-- **Una càmera analògica de 35 mm.** No en deixem cap: el rodet queda dins la teva càmera durant setmanes, i no podem tenir una càmera tant de temps.
+- **Una càmera analògica de 35 mm.** No oferim préstec de càmeres: el rodet queda dins la teva càmera durant setmanes.
 
 ## El repte de 112 Revelats
 

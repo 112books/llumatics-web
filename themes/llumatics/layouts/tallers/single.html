@@ -247,6 +247,9 @@
           {{ with .Params.preu_model }}
           <p style="font-size:var(--text-xs); color:var(--color-text-muted); margin-top:var(--space-2); line-height:1.5;">+ {{ . }}€ {{ i18n "preu_model_note" }}</p>
           {{ end }}
+          {{ with .Params.preu_nota }}
+          <p style="font-size:var(--text-xs); color:var(--color-text-muted); margin-top:var(--space-2); line-height:1.5;">{{ . | markdownify }}</p>
+          {{ end }}
         </div>
       {{ else if and .Params.price (gt (.Params.price | int) 0) }}
         <div class="info-box__price">

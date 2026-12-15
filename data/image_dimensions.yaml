@@ -298,7 +298,7 @@
 "images/tallers/film-swap-11.jpg": { w: 1200, h: 811 }
 "images/tallers/film-swap-12.jpg": { w: 1200, h: 1200 }
 "images/tallers/film-swap-13.jpg": { w: 1200, h: 795 }
-"images/tallers/film-swap-14.jpg": { w: 1200, h: 723 }
+"images/tallers/film-swap-14.jpg": { w: 1200, h: 746 }
 "images/tallers/film-swap-15.jpg": { w: 1200, h: 810 }
 "images/tallers/film-swap-16.jpg": { w: 1200, h: 811 }
 "images/tallers/film-swap-17.jpg": { w: 1200, h: 811 }
@@ -306,6 +306,8 @@
 "images/tallers/film-swap-19.jpg": { w: 1200, h: 1184 }
 "images/tallers/film-swap-2.jpg": { w: 1200, h: 757 }
 "images/tallers/film-swap-20.jpg": { w: 1200, h: 1184 }
+"images/tallers/film-swap-2027.jpg": { w: 1200, h: 723 }
+"images/tallers/film-swap-2027.webp": { w: 1200, h: 723 }
 "images/tallers/film-swap-21.jpg": { w: 1200, h: 1184 }
 "images/tallers/film-swap-22.jpg": { w: 1200, h: 1184 }
 "images/tallers/film-swap-23.jpg": { w: 800, h: 775 }
@@ -317,8 +319,6 @@
 "images/tallers/film-swap-7.jpg": { w: 1200, h: 776 }
 "images/tallers/film-swap-8.jpg": { w: 1200, h: 811 }
 "images/tallers/film-swap-9.jpg": { w: 1200, h: 811 }
-"images/tallers/film-swap.jpg": { w: 1200, h: 746 }
-"images/tallers/film-swap.webp": { w: 1200, h: 746 }
 "images/tallers/fonaments-iniciacio-puntual.jpg": { w: 1280, h: 848 }
 "images/tallers/fonaments-iniciacio-puntual.webp": { w: 1280, h: 848 }
 "images/tallers/fotografia-carrer.jpg": { w: 1200, h: 747 }
@@ -478,8 +478,8 @@
 "images/tallers/thumbs/film-swap-12.webp": { w: 360, h: 360 }
 "images/tallers/thumbs/film-swap-13.jpg": { w: 360, h: 238 }
 "images/tallers/thumbs/film-swap-13.webp": { w: 360, h: 238 }
-"images/tallers/thumbs/film-swap-14.jpg": { w: 360, h: 217 }
-"images/tallers/thumbs/film-swap-14.webp": { w: 360, h: 217 }
+"images/tallers/thumbs/film-swap-14.jpg": { w: 360, h: 224 }
+"images/tallers/thumbs/film-swap-14.webp": { w: 360, h: 224 }
 "images/tallers/thumbs/film-swap-15.jpg": { w: 360, h: 243 }
 "images/tallers/thumbs/film-swap-15.webp": { w: 360, h: 243 }
 "images/tallers/thumbs/film-swap-16.jpg": { w: 360, h: 243 }
