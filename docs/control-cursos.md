@@ -15,7 +15,7 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 | Data | Hora | Taller | Alumne | Origen | Codi | Import | Estat |
 |------|------|--------|--------|--------|------|--------|-------|
 | 2026-11-23 | 10:00–14:00 | Taller d'iniciació a la fotografia analògica | Alejandra Céspedes Antolin · alejandracean@gmail.com | val-regal | LLM-2026-0X2ZB | 220 € | Programada |
-| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + 1 acompanyant | directe (Bizum/transferència) | — | 194 € (97 € × 2) | **Pendent de pagament** (correu enviat 14/12, límit 17/12) |
+| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + 1 acompanyant | directe (Bizum) | — | 194 € (97 € × 2) | **Pagat** (Bizum rebut el 15/12) |
 
 ### Notes de la sessió del 21/12/2026
 
@@ -28,11 +28,30 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
   Bizum (687 836 757) o transferència amb IBAN; **PayPal fora** (comissió).
 - **Límit de pagament: dijous 17/12/2026** (les 72 h de la política de cancel·lació
   cauen el divendres 18 a les 17 h). Si no arriba el pagament, la data s'allibera.
+- **2026-12-15 — pagat.** Leo confirma per correu que ha fet el Bizum i n'adjunta
+  la captura del justificant; el mateix dia arriba l'avís d'ingrés de **194 €** al
+  telèfon (687 836 757). Cobrat, plaça confirmada.
+- **2026-12-15 — correu de confirmació enviat**
+  (`docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`): pagament confirmat,
+  adreça de la Nau Bostik, **accés trucant o per WhatsApp al 687 836 757** en arribar
+  (Joan baixa a buscar-los) i què cal portar (negatius de 35 mm si en tenen).
+  **L'accés al material no es va incloure**: queda pendent d'enviar.
 - Esborrany del correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md`.
 - Dubte resolt a l'11/12: es poden fer còpies B/N a partir de negatius de color, amb
   ajustos de contrast i filtres.
-- Material: `content/ca/privat/introduccio-al-positivat-doc.md` — enviar l'accés
-  quan es confirmi el pagament.
+- **2026-12-15 — material revisat** (`content/ca/privat/introduccio-al-positivat-doc.md`)
+  segons les notes de Joan i els seus PDF antics (quarto fosc, marginador, només RC,
+  portanegatius, diafragma i enfocament, productes màgics, màscares i cremat i
+  bibliografia).
+- **2026-12-15 — traduccions ES/EN del material** — `content/es/privat/introduccio-al-positivat-doc.md`
+  (cuarto oscuro, portanegativos, máscaras y quemado) i `content/en/privat/introduccio-al-positivat-doc.md`
+  (the darkroom, easel, dodging and burning). Les tres versions tenen les mateixes 11 seccions.
+- Còpies per a Joan (sense nom d'alumne):
+  `pdf/introduccio-al-positivat/introduccio-al-positivat-{ca,es,en}.pdf` (8 p. cadascuna),
+  generades el 2026-12-15 amb `python3 scripts/generate-doc-pdf.py introduccio-al-positivat --lang all`.
+- Material: `content/ca/privat/introduccio-al-positivat-doc.md` — l'accés
+  (/tallers/introduccio-al-positivat/privat/) queda pendent d'enviar (el pagament ja
+  és cobrat i la plaça confirmada).
 
 ### Notes de la sessió del 23/11/2026
 
@@ -90,8 +109,15 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 - [ ] Enganxar el full de contactes quan es reveli el carret.
 - [x] **Sessió del 21/12**: correu de resposta enviat el 2026-12-14 amb l'IBAN i el
       telèfon de Bizum (`docs/correu/2026-12-14-leo-positivat-21-desembre.md`).
-- [ ] **Sessió del 21/12**: cobrar els 194 € abans del dijous 17/12 i, en rebre'ls,
-      confirmar la plaça i passar l'accés al material.
+- [x] **Sessió del 21/12**: 194 € cobrats per Bizum el 2026-12-15 (captura del
+      justificant rebuda per correu). Plaça confirmada.
+- [x] **Sessió del 21/12**: correu de confirmació **enviat** el 2026-12-15
+      (`docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`): pagament
+      confirmat, adreça, accés trucant o per WhatsApp al 687 836 757 i què cal portar.
+- [ ] **Sessió del 21/12**: fer-los arribar l'accés al material
+      (/tallers/introduccio-al-positivat/privat/) abans del 21/12 — **no** es va
+      incloure al correu de confirmació.
+- [ ] **Sessió del 21/12**: apuntar el nom de l'acompanyant quan el digui.
 - [ ] Decidir la política de devolució quan algú cancel·la sense ajornar (l'actual
       només parla de canviar la data).
 - [ ] Netejar el PayPal del manual `docs/manuals/operacions-pagaments.md` (secció 1),

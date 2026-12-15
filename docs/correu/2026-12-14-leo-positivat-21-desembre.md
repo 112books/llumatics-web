@@ -72,9 +72,11 @@ Llumàtics
 
 - [x] Confirmar el número de Bizum (687 836 757) i omplir l'IBAN abans d'enviar.
 - [x] Enviat el **2026-12-14**, amb l'IBAN i el telèfon de Bizum.
-- [ ] Quan arribi el pagament (límit **dijous 17/12**): confirmar la plaça, marcar la
-      sessió al registre i passar l'enllaç del material
-      (/tallers/introduccio-al-positivat/privat/).
+- [x] **Pagat el 2026-12-15** per Bizum (194 €, captura del justificant rebuda per
+      correu; l'ingrés arriba al 687 836 757). Abans del límit del dijous 17/12.
+- [ ] Confirmar la plaça i passar l'enllaç del material
+      (/tallers/introduccio-al-positivat/privat/) — esborrany a
+      `docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`.
 - [ ] Si prefereixen transferència: ja tenen l'IBAN al correu; només caldrà mirar el
       justificant.
 - [ ] Si no arriba el pagament abans de dijous 17: alliberar la data del 21/12.

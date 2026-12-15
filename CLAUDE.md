@@ -194,7 +194,12 @@ draft: false
 ---
 ```
 
-> La fitxa del taller ha de portar `sense_doc: true` mentre la documentació sigui `draft: true`, perquè el botó de material no enllaci a un 404. En publicar-la, posar `sense_doc: false`.
+> La fitxa del taller ha de portar `sense_doc: true` mentre la documentació sigui `draft: true`, perquè el botó de material no enllaci a un 404. En publicar-se, posar `sense_doc: false`.
+>
+> **⚠️ El material s'envia sempre DESPRÉS del curs, mai abans.** El correu de
+> confirmació de la plaça (quan es cobra) **no** duu l'enllaç de `/tallers/[slug]/privat/`:
+> la documentació és per acompanyar la sessió, no per fer-la abans. Es passa quan la
+> sessió s'ha fet, juntament amb el correu de lliurament.
 
 #### Flux del material d'alumnes (local)
 1. L'alumne accedeix a `/tallers/[slug]/privat/`
@@ -455,6 +460,16 @@ python3 scripts/generate-thumbs.py
 > **Nota (2026-11-17).** El **butlletí s'ha retirat del web** i el proveïdor extern associat també:
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
+
+### 2026-12-15 — Leo cobrat (Bizum), material del positivat revisat i traduït (CA/ES/EN)
+
+- **Sessió del 21/12 (Leo, Introducció al positivat) — cobrada.** `docs/control-cursos.md`: la fila passa de *Pendent de pagament* a **Pagat** — **194 € per Bizum** (avís d'ingrés al 687 836 757 el 15/12 + captura del justificant enviada per Leo), dos dies abans del límit del 17/12. Plaça confirmada.
+- **Correu de confirmació enviat** el 15/12: adreça de la Nau Bostik, **accés trucant o per WhatsApp al 687 836 757** en arribar (Joan baixa a buscar-los) i què cal portar (negatius de 35 mm). **No hi duu l'enllaç del material**: el material s'envia sempre **després** del curs — regla afegida a la secció *Material privat d'alumnes* d'aquest fitxer. Text, diferències i seguiment a `docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`.
+- **Material d'*Introducció al positivat* revisat** — `content/ca/privat/introduccio-al-positivat-doc.md` (131 l.) reescrit amb les notes de Joan i els seus PDF de 2022: darkroom → **quarto fosc**, fora la menció al paper de color, Easel → **marginador** (+ portanegatius, manxa), paper **només RC** (la fibra, fora del taller), i seccions noves **posar el negatiu al portanegatius** (pols, emulsió, tot queda voltejat), **diafragma i enfocament** (obert del tot per enfocar, tancar dos punts, cada punt dobla el temps), **preparació dels productes màgics** (taula de cubetes, dilucions i temps, 20 °C) i **màscares i cremat** (abans *esquivat i cremada*), més **bibliografia** (Ansel Adams *The Negative* i *The Print*, Horenstein, Langford, Anchell, Rudman, fullets Ilford/Kodak).
+- **Traduccions ES/EN** — `content/{es,en}/privat/introduccio-al-positivat-doc.md`, mateixes 11 seccions i rutes `/es/` i `/en/`: ES *cuarto oscuro*, *portanegativos*, *máscaras y quemado*; EN *the darkroom*, *easel*, *dodging and burning*.
+- **PDFs** — `pdf/introduccio-al-positivat/introduccio-al-positivat-{ca,es,en}.pdf` (8 p. cadascun, sense nom d'alumne) amb `python3 scripts/generate-doc-pdf.py introduccio-al-positivat --lang all`. Calgué instal·lar **pango** amb Homebrew: WeasyPrint fallava per `libpango-1.0-0`.
+- **Verificat** — `hugo --minify` net (CA 536 / ES 429 / EN 437); les tres pàgines privades amb els 11 encapçalaments; sumari dels PDFs correcte.
+- **Control horari** — `.taques/llumatics/2026-12-15.md` i `.taques-central/2026-12-15.md` (7 tasques, ~2,08 h).
 
 ### 2026-12-14 — FAQ: pagament per avançat, àncores i arreglada la del FAQPage
 
@@ -784,10 +799,15 @@ python3 scripts/generate-thumbs.py
 - [x] Branca `develop` per a staging — ja configurada
 - ⚠️ **Abans de `./scripts/deploy.sh`, posa't al dia** (`git pull --rebase`). El rsync va amb `--delete` i, si l'arbre local va endarrerit, **esborra del servidor** tot el contingut que no hi és (va passar el 2026-11-22: 31 commits enrere → 404 a les postals i el butlletí tornant). Alternativa segura: `git push` a `main` i deixar que ho faci l'Action, que construeix amb la versió de Hugo del CI.
 
-### Reserva del 21/12 — Leo (Introducció al positivat) — PENDENT DE COBRAMENT
+### Reserva del 21/12 — Leo (Introducció al positivat) — COBRAT
 
-- [ ] **Cobrar els 194 € abans del dijous 17/12** (Bizum 687 836 757 o transferència; l'IBAN ja el té). Si no arriba, alliberar el dilluns 21.
-- [ ] En rebre el pagament: confirmar la plaça i passar l'enllaç del material (`/tallers/introduccio-al-positivat/privat/`). Marcar la fila del 21/12 com a cobrada a `docs/control-cursos.md`.
+- [x] **194 € cobrats per Bizum el 2026-12-15** (avís d'ingrés al 687 836 757 + captura
+      del justificant). Fila del 21/12 marcada com a **Pagat** a `docs/control-cursos.md`.
+- [x] Plaça confirmada per correu el 2026-12-15 (`docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`):
+      adreça i accés trucant o per WhatsApp al 687 836 757 (Joan baixa a buscar-los).
+- [ ] **El material NO s'envia ara**: es passa **després** de la sessió del 21/12
+      (`/tallers/introduccio-al-positivat/privat/` + PDF nominal).
+- [ ] Apuntar el nom de l'acompanyant quan el digui.
 - [ ] Detall de la reserva i el correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md`. 2 places de 4, 17:00–20:00, 3 h.
 
 ### Decisió pendent — política de devolució
