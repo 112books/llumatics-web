@@ -4,11 +4,11 @@ PRODID:-//Llumatics//Agenda//CA
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:film-swap-2027-03-20-20270320@llumatics.com
-DTSTAMP:20261215T163204Z
-DTSTART:20270320T100000
-DTEND:20270320T130000
-SUMMARY:Film Swap Llumàtics — revelat i resultats
+DTSTAMP:20261215T165739Z
+DTSTART:20270320T110000
+DTEND:20270320T120000
+SUMMARY:Film Swap Llumàtics — cloenda i entrega de rodets
 LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
-DESCRIPTION:Sessió de tancament del film swap: revelem i escanegem els rodets intercanviats i mirem què ha sortit. Dissabte 20 de març\, 10–13 h.
+DESCRIPTION:Cloenda del film swap: entrega dels rodets i com ha anat l'experiment. Opció A (blanc i negre) al taller d'iniciació al revelat\; opció B (color) al laboratori de confiança. Dissabte 20 de març\, 11–12 h.
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:film-swap-2027-02-20-20270220@llumatics.com
+DTSTAMP:20261215T165739Z
+DTSTART:20270220T110000
+DTEND:20270220T120000
+SUMMARY:Film Swap Llumàtics — intercanvi de rodets
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Trobada d'una hora per intercanviar els rodets del film swap: els pots deixar a Llumàtics i el professor fa les barreges anònimes. Cafè i conversa. Dissabte 20 de febrer\, 11–12 h.
+END:VEVENT
+END:VCALENDAR
