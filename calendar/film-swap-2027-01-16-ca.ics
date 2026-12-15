@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:film-swap-2027-01-16-20270116@llumatics.com
+DTSTAMP:20261215T104248Z
+DTSTART:20270116T100000
+DTEND:20270116T130000
+SUMMARY:Film Swap Llumàtics — sessió d'obertura
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Sessió d'obertura del film swap: història de les dobles exposicions\, pràctica col·lectiva i repartiment de rodets. Dissabte 16 de gener\, 10–13 h.
+END:VEVENT
+END:VCALENDAR

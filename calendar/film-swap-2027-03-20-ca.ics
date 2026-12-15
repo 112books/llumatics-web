@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:film-swap-2027-03-20-20270320@llumatics.com
+DTSTAMP:20261215T104248Z
+DTSTART:20270320T100000
+DTEND:20270320T130000
+SUMMARY:Film Swap Llumàtics — revelat i resultats
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Sessió de tancament del film swap: revelem i escanegem els rodets intercanviats i mirem què ha sortit. Dissabte 20 de març\, 10–13 h.
+END:VEVENT
+END:VCALENDAR
