@@ -38,7 +38,7 @@ Els elements marcats amb **CONFIRMAR** estan pendents.
 | Taller flash | Una sessió de 2 a 4 h amb el material inclòs | Fotografia d'esperits |
 | Flash en dues sessions | El procés demana temps entre sessions | Solargrafia |
 | Projecte col·lectiu | Diverses setmanes, amb sessió d'obertura i de tancament | Film Swap |
-| Sortida | Activitat fora de la Nau | Visa pour l'Image |
+| Sortida | Activitat fora de la Nau Bostik | Visa pour l'Image |
 
 ### 1.3 Preus
 
@@ -150,7 +150,7 @@ Sense els 30 dies de marge, les flash d'octubre i novembre del 2026 no poden seg
 | Abr 2027 | Polaroid Week de primavera | Instantània (amb col·laboració) | Taller flash | Alta |
 | Dj 22 abr 2027 | Dia de la Terra | Antotípia | Taller flash | Mitjana |
 | Dv 23 abr 2027 | Sant Jordi | Llibret fotogràfic artesà | Taller flash | Alta |
-| Dg 25 abr 2027 | Worldwide Pinhole Photography Day | Estenopeica a la Nau | Taller flash | Alta |
+| Dg 25 abr 2027 | Worldwide Pinhole Photography Day | Estenopeica a la Nau Bostik | Taller flash | Alta |
 | Ds 1 maig 2027 | World Wet Plate Day | Col·lodió humit | Demostració | Condicional |
 | Dl 21 jun 2027 | Solstici d'estiu | Solargrafia (instal·lació) | Flash en dues sessions | Alta |
 | Dt 21 des 2027 | Solstici d'hivern | Solargrafia (recollida) | Flash en dues sessions | Alta |
@@ -204,11 +204,11 @@ Cada fitxa té la mateixa estructura:
 - **Programa:**
   1. Història breu: la fotografia d'esperits del segle XIX i el frau dels fotògrafs espiritistes.
   2. Tècnica: exposicions llargues amb figures que es mouen o desapareixen a mitja exposició, i dobles exposicions en càmera.
-  3. Pràctica a la Nau, amb poca llum, llanternes, llençols i vestuari.
+  3. Pràctica a la Nau Bostik, amb poca llum, llanternes, llençols i vestuari.
   4. Revelat en una sessió posterior, o el mateix dia si es fa una versió més llarga.
 - **Material:** càmeres amb temps B o amb exposició múltiple, trípodes, disparadors de cable, llanternes, llençols blancs, rodets de B/N d'ISO baixa.
 - **Imatges a produir:**
-  - una figura "fantasma" a la Nau;
+  - una figura "fantasma" a la Nau Bostik;
   - una doble exposició amb una cara i una finestra;
   - el trípode a les fosques;
   - un llençol en moviment.
@@ -277,7 +277,7 @@ Cada fitxa té la mateixa estructura:
 - **Places:** 10.
 - **Preu:** 35–45 € + honoraris de Jesús Joglar (CONFIRMAR).
 - **Programa:**
-  - **Sessió 1.** Què és la solargrafia i per què funciona. **Escaneig i lectura de solargrafies reals** (les llaunes ja col·locades: el paper no es revela, es treu amb poca llum, s'escaneja i s'ajusta). Construcció d'una càmera estenopeica amb una llauna, càrrega de paper fotogràfic a les fosques, i criteris per triar on instal·lar-la (orientació sud, punt fix, protecció de l'aigua). Cada persona s'emporta la llauna i la instal·la (balcó, terrat, la Nau o el barri).
+  - **Sessió 1.** Què és la solargrafia i per què funciona. **Escaneig i lectura de solargrafies reals** (les llaunes ja col·locades: el paper no es revela, es treu amb poca llum, s'escaneja i s'ajusta). Construcció d'una càmera estenopeica amb una llauna, càrrega de paper fotogràfic a les fosques, i criteris per triar on instal·lar-la (orientació sud, punt fix, protecció de l'aigua). Cada persona s'emporta la llauna i la instal·la (balcó, terrat, la Nau Bostik o el barri).
   - **Sessió 2.** Es recullen les llaunes i el paper s'escaneja sense revelar: la imatge latent apareix directament. Ajustos bàsics de la imatge escanejada. Posada en comú.
 - **Durant els sis mesos:**
   - un mapa compartit dels punts on hi ha llaunes (Nou Barris, la Sagrera, la resta de la ciutat);
@@ -290,30 +290,37 @@ Cada fitxa té la mateixa estructura:
 - **Text públic:**
   > Una llauna, un forat i un full de paper fotogràfic. Del solstici d'estiu al d'hivern, la teva càmera fotografiarà el camí del sol cada dia. Sis mesos per fer una sola imatge.
 - **Línia de continuació:** Processos alternatius i Digitalització (l'escaneig és la clau del resultat).
-- **Final possible:** una exposició col·lectiva a la Nau al juliol.
-- **Riscos:** algunes llaunes es perdran o s'inundaran. Cal dir-ho des del principi: forma part del joc. Cal permís per instal·lar-ne al terrat de la Nau (CONFIRMAR).
+- **Final possible:** una exposició col·lectiva a la Nau Bostik al juliol.
+- **Riscos:** algunes llaunes es perdran o s'inundaran. Cal dir-ho des del principi: forma part del joc. Cal permís per instal·lar-ne al terrat de la Nau Bostik (CONFIRMAR).
 
 ---
 
 ### 5.6 Film Swap Llumàtics
 
-- **Estat:** decidit (2026-12-15). Fitxa completa en `draft` i entrades d'agenda creades. Lligat al **repte de 112 Revelats** que s'anuncia a principis de gener de 2027.
+- **Estat:** decidit (2026-12-15) i **publicat** a `/tallers/film-swap/` amb les dues entrades d'agenda. Lligat al **repte de 112 Revelats** que s'anuncia a principis de gener de 2027. Revisat amb Joan el 2026-12-15 (opcions A/B de material, càmera pròpia obligatòria).
 - **Dates:**
   - **Sessió d'obertura:** dissabte 16 de gener de 2027, 10–13 h, Nau Bostik.
   - **Intercanvi:** dissabte 20 de febrer de 2027 (o abans, entre les parelles).
   - **Revelat i resultats:** dissabte 20 de març de 2027, 10–13 h.
   - Presentació de resultats a la setmana gran d'abril.
 - **Places:** 4 parelles (8 persones). Mínim 4 persones (2 parelles).
-- **Preu:** 50 € per persona amb el rodet de B/N inclòs; 40 € si porten el seu rodet (equivalent a 6 h de taller: 6 × 50 + 20 = 320 € ÷ 8 = 40 € + rodet).
+- **Preu:** **50 €** per persona (6 h de taller: 6 × 50 + 20 = 320 € ÷ 8 = 40 € de base + marge) **més el material a part**, amb dues opcions que tria qui s'apunta:
+  - **Opció A — blanc i negre: 10 €** (un rodet de B/N de 35 mm).
+  - **Opció B — color: 30 €** (rodet Kodak Gold 15 € + revelat 15 € + escaneig).
+  - En tots dos casos, **un rodet per participant**. Total: 60 € (A) o 80 € (B).
+- **Revelat — dues vies:**
+  - **A (B/N):** es revela al laboratori de Llumàtics; qui tria aquesta opció s'apunta al **taller d'iniciació al revelat** i el revela ell mateix.
+  - **B (color):** entrega dels rodets; es porten al **laboratori de confiança** i, quan arriben, s'envien per **WeTransfer**.
+- **Càmera:** **l'han de portar ells** — no es deixen càmeres, perquè el rodet queda dins la càmera durant setmanes.
 - **112 Revelats:** el proper repte de 112 Revelats (gener de 2027) és un film swap obert a tot el món; el taller de Llumàtics n'és el laboratori. Les imatges del taller es poden presentar al repte i optar a sortir al fotollibre col·lectiu. Els dos projectes es retroalimenten.
    - L'obertura del repte a 112books és oberta a tothom; el taller és la versió amb laboratori.
 - **Com funciona:** una persona dispara un rodet, el rebobina i el passa a una altra, que hi torna a disparar a sobre sense saber què hi ha. El resultat són dobles exposicions a l'atzar.
 - **Programa:**
   1. **Sessió d'obertura.** La doble exposició: història i pràctica. **Fem un parell de dobles entre tots amb dos rodets col·lectius** (passen de mà en mà a la mateixa sessió) per veure com funciona. Després es fan les parelles (o cadenes de tres persones), es marquen els rodets i es reparteixen.
   2. **Primer torn.** Cada persona dispara el seu rodet, seguint una llista de motius.
-  3. **Intercanvi a la Nau.**
+  3. **Intercanvi a Llumàtics** (o abans, entre les parelles).
   4. **Segon torn.** Es torna a disparar a sobre amb una segona llista de motius.
-  5. **Sessió de revelat i resultats.**
+  5. **Sessió de revelat i resultats** — opció A (B/N, al laboratori de Llumàtics amb el taller d'iniciació al revelat) o opció B (color, laboratori de confiança i enviament per WeTransfer).
 - **Les dues llistes:**
   - **Primer torn:** espais (portes, finestres, escales, cels, carrers).
   - **Segon torn:** textures i persones (fulles, mans, rostres, teixits).
@@ -433,7 +440,7 @@ Cada fitxa té la mateixa estructura:
 
 ---
 
-### 5.11 Estenopeica a la Nau — Worldwide Pinhole Photography Day
+### 5.11 Estenopeica a la Nau Bostik — Worldwide Pinhole Photography Day
 
 - **Estat:** proposta.
 - **Data:** diumenge 25 d'abril de 2027 (tanca la setmana gran).
@@ -443,14 +450,14 @@ Cada fitxa té la mateixa estructura:
 - **Programa:**
   1. Construcció d'una càmera estenopeica (llauna o caixa).
   2. Càrrega amb paper fotogràfic.
-  3. Fotografia a la Nau i als voltants.
+  3. Fotografia a la Nau Bostik i als voltants.
   4. Revelat del paper negatiu i positivat per contacte.
   5. Escaneig i enviament a la galeria mundial del Pinhole Day.
 - **Visibilitat:** el taller es registra com a esdeveniment al web oficial. Les fotos de la Nau Bostik apareixen a la galeria internacional.
 - **Imatges a produir:**
-  - una càmera de llauna sobre un mur de la Nau;
+  - una càmera de llauna sobre un mur de la Nau Bostik;
   - un negatiu en paper sortint de la cubeta;
-  - la Nau vista a través d'una estenopeica.
+  - la Nau Bostik vista a través d'una estenopeica.
 - **Text públic:**
   > L'últim diumenge d'abril, fotògrafs de tot el món fan fotos sense objectiu: només un forat. Construeix la teva càmera, fes la teva foto i envia-la a la galeria mundial.
 - **Línia de continuació:** `fotografia-estenopeica`.
@@ -490,7 +497,7 @@ Cada fitxa té la mateixa estructura:
   | 18:00 | Temps lliure |
   | 19:00 | Tornada |
 
-- **Sessió prèvia (opcional):** una sessió curta a la Nau, una setmana abans, per presentar les exposicions que es veuran.
+- **Sessió prèvia (opcional):** una sessió curta a la Nau Bostik, una setmana abans, per presentar les exposicions que es veuran.
 - **Variant de dos dies:** quedar-se a dormir per veure una projecció del Campo Santo durant la setmana professional. Millor provar primer la versió d'un dia.
 - **Per què comentada i no col·lectiva:** com que les exposicions són gratuïtes, una sortida col·lectiva només seria repartir el cost del transport. El valor és veure les exposicions amb algú que ajudi a llegir-les. Amb el preu desglossat, queda clar que es paga per la mirada i no per l'excursió.
 - **Imatges a produir:** les de l'edició anterior no són vostres i no es poden fer servir. Per al primer any: un retrat de Jordi d'Osona amb càmera, i imatges del viatge mateix com a material per a l'any següent.
@@ -556,7 +563,7 @@ Els textos dels correus per contactar-los són a docs/cursos-flash/correus-colla
 
 - **Lumen print:** paper fotogràfic exposat al sol sense revelar. Molt fàcil i molt bo per a infants i famílies. Podria anar a la Festa Major o a activitats de barri.
 - **Quimigrames:** pintar amb revelador i fixador sobre paper fotogràfic. Encaixa amb artistes d'altres disciplines.
-- **Nit dels Museus i Festa Major de la Sagrera:** portes obertes a la Nau amb demostracions de laboratori.
+- **Nit dels Museus i Festa Major de la Sagrera:** portes obertes a la Nau Bostik amb demostracions de laboratori.
 - **Infraroig analògic:** una flash d'estiu, amb llum dura i vegetació.
 - **#DianaDay (5 d'agost):** celebració no oficial de tot el que envolta la càmera Diana, fundada per Denise. Es tracta de disparar amb una Diana (o un clon) el 5 d'agost i publicar les fotos amb l'etiqueta #DianaDay. Sense guanyadors ni premis.
 - **World Toy Camera Day (3r cap de setmana d'octubre — CONFIRMAR dissabte o diumenge):** trobada de càmeres de joguina, amb la Diana F+ i la Holga com a protagonistes. Creada per la fotògrafa nord-americana Becky Ramotowski. Es pot reaprofitar el material de la Tarda Holga (càmeres de préstec i rodets).
@@ -579,7 +586,7 @@ Els textos dels correus per contactar-los són a docs/cursos-flash/correus-colla
 **Material i espais:**
 6. Quina persona experta en instantània conduiria la Polaroid Week.
 7. Si hi ha accés a algú que practiqui el col·lodió humit (Wet Plate Day).
-8. On es poden instal·lar llaunes de solargrafia (terrat de la Nau, permisos).
+8. On es poden instal·lar llaunes de solargrafia (terrat de la Nau Bostik, permisos).
 9. Les càmeres disponibles amb temps B (Fotografia d'esperits).
 
 **Col·laboracions:**

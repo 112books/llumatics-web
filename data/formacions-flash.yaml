@@ -35,7 +35,7 @@
 - slug: estenopeica-pinhole-day
   data: "2027-04-25"
   linia: processos
-  titol: { ca: "Estenopeica a la Nau", es: "Esténopeica en la Nau", en: "Pinhole at Nau Bostik" }
+  titol: { ca: "Estenopeica a la Nau Bostik", es: "Esténopeica en la Nau Bostik", en: "Pinhole at Nau Bostik" }
 - slug: collodio-humit
   data: "2027-05-01"
   linia: gran-format
