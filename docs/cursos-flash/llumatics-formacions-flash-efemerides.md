@@ -145,15 +145,15 @@ Sense els 30 dies de marge, les flash d'octubre i novembre del 2026 no poden seg
 | Ds 31 oct 2026 | Castanyada / Halloween | Fotografia d'esperits | Taller flash | Alta (o 2027) |
 | Mitjans nov 2026 | Setmana de la Ciència | Caffenol | Taller flash | Mitjana |
 | Principis des 2026 | Nadal | Postals i regals en cianotípia | Flash en dues sessions | Alta |
-| Dl 21 des 2026 | Solstici d'hivern | Solargrafia (instal·lació) | Flash en dues sessions | Alta |
-| Gen–abr 2027 | — | Film Swap Llumàtics | Projecte col·lectiu | Alta |
+| Ds 16 gen 2027 | — | Film Swap Llumàtics (obertura) | Projecte col·lectiu | **En marxa** |
 | Dt 16 mar 2027 | Aniversari d'Anna Atkins | Herbari blau | Taller flash | Mitjana |
 | Abr 2027 | Polaroid Week de primavera | Instantània (amb col·laboració) | Taller flash | Alta |
 | Dj 22 abr 2027 | Dia de la Terra | Antotípia | Taller flash | Mitjana |
 | Dv 23 abr 2027 | Sant Jordi | Llibret fotogràfic artesà | Taller flash | Alta |
 | Dg 25 abr 2027 | Worldwide Pinhole Photography Day | Estenopeica a la Nau | Taller flash | Alta |
 | Ds 1 maig 2027 | World Wet Plate Day | Col·lodió humit | Demostració | Condicional |
-| Dl 21 jun 2027 | Solstici d'estiu | Solargrafia (recollida) | Flash en dues sessions | Alta |
+| Dl 21 jun 2027 | Solstici d'estiu | Solargrafia (instal·lació) | Flash en dues sessions | Alta |
+| Dt 21 des 2027 | Solstici d'hivern | Solargrafia (recollida) | Flash en dues sessions | Alta |
 | Dj 5 ago 2027 | #DianaDay | Trobada Diana / clon | Trobada | Mitjana |
 | Dc 19 ago 2027 | Dia Mundial de la Fotografia | Només comunicació | — | Baixa |
 | Set 2027 | Visa pour l'Image | Escapada a Perpinyà | Sortida | Alta |
@@ -163,7 +163,7 @@ Sense els 30 dies de marge, les flash d'octubre i novembre del 2026 no poden seg
 
 **Moments forts de l'any:**
 - **La setmana gran (del 22 al 25 d'abril):** Dia de la Terra, Sant Jordi i Pinhole Day encadenats.
-- **El cicle del sol (del 21 de desembre al 21 de juny):** la solargrafia fa de fil conductor de tota la temporada.
+- **El cicle del sol (del 21 de juny al 21 de desembre):** la solargrafia fa de fil conductor de la temporada 2027.
 
 **Fil conductor de la temporada:** el 2026 es commemoren els 200 anys del naixement de la fotografia.
 
@@ -268,15 +268,16 @@ Cada fitxa té la mateixa estructura:
 
 ### 5.5 Solargrafia: sis mesos en una llauna
 
-- **Estat:** proposta llesta, **pendent de parlar-ho amb Jesús Joglar**, que la conduiria.
+- **Estat:** parlat amb Jesús Joglar (dues reunions, desembre de 2026). Hi ha llaunes preparades per col·locar. **Canviat al cicle estiu → hivern de 2027** (2026-12-15): un mes d'exposició no dona cap arc de sol, i el cicle juny → desembre és el del recorregut més ample.
 - **Dates:**
-  - **Sessió 1:** al voltant del solstici d'hivern (dilluns 21 de desembre de 2026, o el cap de setmana més proper).
-  - **Sessió 2:** al voltant del solstici d'estiu (dilluns 21 de juny de 2027, o el cap de setmana més proper).
+  - **Sessió 1 (instal·lació):** al voltant del solstici d'estiu (dilluns 21 de juny de 2027, o el cap de setmana més proper: ds 19 / dg 20), en lloc del 21 de desembre de 2026.
+  - **Sessió 2 (recollida):** al voltant del solstici d'hivern (dimarts 21 de desembre de 2027, o ds 18 / dg 19).
+- **Material de la sessió 1:** les llaunes que Joan ja té col·locades (les de novembre de 2026 arribaran amb set mesos) serveixen per escanejar i llegir solargrafies reals davant del grup.
 - **Durada:** 2 × 3 h.
 - **Places:** 10.
 - **Preu:** 35–45 € + honoraris de Jesús Joglar (CONFIRMAR).
 - **Programa:**
-  - **Sessió 1.** Què és la solargrafia i per què funciona. Construcció d'una càmera estenopeica amb una llauna, càrrega de paper fotogràfic a les fosques, i criteris per triar on instal·lar-la (orientació sud, punt fix, protecció de l'aigua). Cada persona s'emporta la llauna i la instal·la (balcó, terrat, la Nau o el barri).
+  - **Sessió 1.** Què és la solargrafia i per què funciona. **Escaneig i lectura de solargrafies reals** (les llaunes ja col·locades: el paper no es revela, es treu amb poca llum, s'escaneja i s'ajusta). Construcció d'una càmera estenopeica amb una llauna, càrrega de paper fotogràfic a les fosques, i criteris per triar on instal·lar-la (orientació sud, punt fix, protecció de l'aigua). Cada persona s'emporta la llauna i la instal·la (balcó, terrat, la Nau o el barri).
   - **Sessió 2.** Es recullen les llaunes i el paper s'escaneja sense revelar: la imatge latent apareix directament. Ajustos bàsics de la imatge escanejada. Posada en comú.
 - **Durant els sis mesos:**
   - un mapa compartit dels punts on hi ha llaunes (Nou Barris, la Sagrera, la resta de la ciutat);
@@ -287,7 +288,7 @@ Cada fitxa té la mateixa estructura:
   - les mans fent el forat;
   - una solargrafia anterior (de Jesús Joglar, si hi està d'acord).
 - **Text públic:**
-  > Una llauna, un forat i un full de paper fotogràfic. Del solstici d'hivern al d'estiu, la teva càmera fotografiarà el camí del sol cada dia. Sis mesos per fer una sola imatge.
+  > Una llauna, un forat i un full de paper fotogràfic. Del solstici d'estiu al d'hivern, la teva càmera fotografiarà el camí del sol cada dia. Sis mesos per fer una sola imatge.
 - **Línia de continuació:** Processos alternatius i Digitalització (l'escaneig és la clau del resultat).
 - **Final possible:** una exposició col·lectiva a la Nau al juliol.
 - **Riscos:** algunes llaunes es perdran o s'inundaran. Cal dir-ho des del principi: forma part del joc. Cal permís per instal·lar-ne al terrat de la Nau (CONFIRMAR).
@@ -296,17 +297,19 @@ Cada fitxa té la mateixa estructura:
 
 ### 5.6 Film Swap Llumàtics
 
-- **Estat:** proposta.
+- **Estat:** decidit (2026-12-15). Fitxa completa en `draft` i entrades d'agenda creades. Lligat al **repte de 112 Revelats** que s'anuncia a principis de gener de 2027.
 - **Dates:**
-  - sessió d'obertura a mitjans de gener del 2027;
-  - període d'intercanvi de 4 a 6 setmanes;
-  - sessió de revelat al març;
-  - presentació de resultats a la setmana gran d'abril.
-- **Places:** de 8 a 16, en nombre parell.
-- **Preu:** 25–40 € (sessions d'obertura i de tancament, i revelat) (CONFIRMAR).
+  - **Sessió d'obertura:** dissabte 16 de gener de 2027, 10–13 h, Nau Bostik.
+  - **Intercanvi:** dissabte 20 de febrer de 2027 (o abans, entre les parelles).
+  - **Revelat i resultats:** dissabte 20 de març de 2027, 10–13 h.
+  - Presentació de resultats a la setmana gran d'abril.
+- **Places:** 4 parelles (8 persones). Mínim 4 persones (2 parelles).
+- **Preu:** 50 € per persona amb el rodet de B/N inclòs; 40 € si porten el seu rodet (equivalent a 6 h de taller: 6 × 50 + 20 = 320 € ÷ 8 = 40 € + rodet).
+- **112 Revelats:** el proper repte de 112 Revelats (gener de 2027) és un film swap obert a tot el món; el taller de Llumàtics n'és el laboratori. Les imatges del taller es poden presentar al repte i optar a sortir al fotollibre col·lectiu. Els dos projectes es retroalimenten.
+   - L'obertura del repte a 112books és oberta a tothom; el taller és la versió amb laboratori.
 - **Com funciona:** una persona dispara un rodet, el rebobina i el passa a una altra, que hi torna a disparar a sobre sense saber què hi ha. El resultat són dobles exposicions a l'atzar.
 - **Programa:**
-  1. **Sessió d'obertura.** La doble exposició: teoria i pràctica. Es fan les parelles (o cadenes de tres persones) i es marquen els rodets.
+  1. **Sessió d'obertura.** La doble exposició: història i pràctica. **Fem un parell de dobles entre tots amb dos rodets col·lectius** (passen de mà en mà a la mateixa sessió) per veure com funciona. Després es fan les parelles (o cadenes de tres persones), es marquen els rodets i es reparteixen.
   2. **Primer torn.** Cada persona dispara el seu rodet, seguint una llista de motius.
   3. **Intercanvi a la Nau.**
   4. **Segon torn.** Es torna a disparar a sobre amb una segona llista de motius.
@@ -535,7 +538,7 @@ Cada fitxa té la mateixa estructura:
 
 | Persona | Proposta | Estat |
 |---|---|---|
-| Jesús Joglar | Solargrafia (5.5) | Pendent de parlar-ho |
+| Jesús Joglar | Solargrafia (5.5) | Parlat (dues reunions, desembre 2026) |
 | Jordi d'Osona | Escapada a Visa pour l'Image (5.13) | Pendent de parlar-ho |
 | Jordi | Col·lodió humit (5.12) | Pendent de parlar-ho |
 | Perih | Pyrogaelic / revelador propi | Pendent de parlar-ho |
@@ -580,7 +583,7 @@ Els textos dels correus per contactar-los són a docs/cursos-flash/correus-colla
 9. Les càmeres disponibles amb temps B (Fotografia d'esperits).
 
 **Col·laboracions:**
-10. Parlar la solargrafia amb Jesús Joglar.
+10. Parlar la solargrafia amb Jesús Joglar. **Fet** (dues reunions, desembre de 2026).
 11. Parlar l'escapada a Visa pour l'Image amb Jordi d'Osona: honoraris i sessió prèvia.
 12. El pressupost del transport a Perpinyà.
 

@@ -461,6 +461,20 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-15 (vespre) — Solargrafia al solstici d'estiu de 2027 i fitxa del Film Swap lligada a 112 Revelats
+
+- **Solargrafia — passa al cicle estiu → hivern de 2027.** Decisió de Joan: un mes d'exposició no dona cap arc de sol, i les llaunes col·locades el novembre de 2026 arribaran al juny amb **set mesos**, que és el material que dona sentit a la primera sessió. Dates noves: **instal·lació el dilluns 21 de juny de 2027** (ds 19 / dg 20 com a alternativa) i **recollida al solstici d'hivern, dimarts 21 de desembre de 2027**. Es mantenen el format de flash en dues sessions i la col·laboració amb **Jesús Joglar** (dues reunions fetes al desembre de 2026; hi ha llaunes preparades per col·locar).
+- **Fitxa de la solargrafia** (`content/ca/tallers/solargrafia/index.md`) — data 2027-06-21, efemèride `solstici-estiu`, lead i cos capgirats («Del solstici d'estiu a l'hivern»).
+- **`data/efemerides.yaml`** — finestra nova `solstici-estiu` (14–21 de juny de 2027, instal·lació) i `solstici-hivern` moguda al desembre de 2027 (recollida). Totes dues amb `actiu: false`.
+- **`data/formacions-flash.yaml`** — la solargrafia passa al 21/06/2027 i es reordena després del col·lodió humit.
+- **Film Swap Llumàtics — fitxa completa en `draft`** (abans només era el text d'`en-preparacio`): **dissabte 16 de gener de 2027, 10–13 h** (sessió d'obertura), intercanvi el **20 de febrer** i **revelat i resultats el 20 de març**. **4 parelles (8 persones)**, mínim 4, **50 € amb el rodet de B/N inclòs** (40 € si porten el seu): 6 h de taller → 320 € ÷ 8 = 40 € + rodet. Cos amb les històries de les dobles (l'accident, la fotografia d'esperits, Man Ray i Lee Miller, Uelsmann, Michals, el *film swap* actual), els trucs tècnics (subexposar 1–2 passos, marcar l'inici del rodet, deixar la cua fora, 35 mm i B/N) i el bloc **112 Revelats**.
+- **Exercici col·lectiu a l'obertura** — abans de repartir els rodets es fan un parell de dobles entre tots amb **dos rodets col·lectius** que passen de mà en mà dins la mateixa sessió.
+- **Lligam amb 112 Revelats** — el proper repte de 112 Revelats (gener de 2027) és el mateix film swap, obert a tot el món des de 112books; el taller de Llumàtics n'és el laboratori i les imatges es poden presentar al repte (amb opció de sortir al fotollibre col·lectiu). Els dos projectes es retroalimenten.
+- **Entrades d'agenda** (en `draft`): `content/ca/agenda/film-swap-2027-01-16.md` i `…-2027-03-20.md`.
+- **`docs/cursos-flash/llumatics-formacions-flash-efemerides.md`** — calendari (film swap al 16 de gener; solargrafia juny/desembre 2027), §5.5 (estat, dates, programa amb l'escaneig de solargrafies reals, text públic) i §5.6 (dates, 4 parelles, 50 €, lligam amb 112 Revelats, exercici col·lectiu). Taula de col·laboradors i pendent 10 actualitzats (Jesús Joglar: parlat).
+- **Pendent** — traduccions ES/EN del film swap; passar la fitxa i les entrades d'agenda a públic quan el repte de 112 Revelats s'anunciï (finals de desembre / principis de gener); obrir la finestra del pop-up `film-swap` (9–16 de gener) el dia de la publicació.
+- **Verificat** — `hugo --minify` net (CA 536 / ES 430 / EN 438); amb `-D`, la fitxa del film swap renderitza preu 50 €, 3 h, 2 sessions i màx. 8, i les dues entrades d'agenda surten a `/agenda/`.
+
 ### 2026-12-15 — Leo cobrat (Bizum), material del positivat revisat i traduït (CA/ES/EN)
 
 - **Sessió del 21/12 (Leo, Introducció al positivat) — cobrada.** `docs/control-cursos.md`: la fila passa de *Pendent de pagament* a **Pagat** — **194 € per Bizum** (avís d'ingrés al 687 836 757 el 15/12 + captura del justificant enviada per Leo), dos dies abans del límit del 17/12. Plaça confirmada.

@@ -12,10 +12,6 @@
   data: "2026-12-11"
   linia: processos
   titol: { ca: "Postals en cianotípia", es: "Postales en cianotipia", en: "Cyanotype postcards" }
-- slug: solargrafia
-  data: "2026-12-21"
-  linia: processos
-  titol: { ca: "Solargrafia: sis mesos en una llauna", es: "Solargrafía: seis meses en una lata", en: "Solargraphy: six months in a can" }
 - slug: film-swap
   data: "2027-01-16"
   linia: practica
@@ -44,6 +40,10 @@
   data: "2027-05-01"
   linia: gran-format
   titol: { ca: "Col·lodió humit", es: "Colodión húmedo", en: "Wet plate collodion" }
+- slug: solargrafia
+  data: "2027-06-21"
+  linia: processos
+  titol: { ca: "Solargrafia: sis mesos en una llauna", es: "Solargrafía: seis meses en una lata", en: "Solargraphy: six months in a can" }
 - slug: visa-pour-limage
   data: "2027-09-11"
   linia: practica
