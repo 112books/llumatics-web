@@ -461,6 +461,17 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-15 (nit) — Revisió del taller del Film Swap amb Joan
+
+- **Material en dues opcions (A/B), a part del preu** — el preu de 50 € per persona queda com a preu del taller (dues sessions de 3 h); el material es tria en el moment de la inscripció i en tots dos casos és **un rodet per participant**: **Opció A — blanc i negre: 10 €** (un rodet de B/N de 35 mm) i **Opció B — color: 30 €** (rodet Kodak Gold 15 € + revelat 15 € + escaneig). Total: 60 € (A) o 80 € (B). Fora el «50 € amb el rodet inclòs / 40 € si porten el seu». 
+- **El revelat, en dues vies** — **A (B/N):** es revela al laboratori de Llumàtics; qui tria aquesta opció s'apunta al **taller d'iniciació al revelat** i el revela amb les seves mans. **B (color):** entrega dels rodets i es porten al **laboratori de confiança**; quan arriben, s'envien per **WeTransfer**.
+- **La càmera l'han de portar** — fora el «si no en tens, te'n deixem una»: el rodet queda dins la càmera durant setmanes i no es deixen càmeres tant de temps. Corregit al cos i a `prerequisits`.
+- **«Nau Bostik» sempre** — Joan ho recorda: **mai «Nau» a seques**. Canviat «a la Nau» → «a Llumàtics (Nau Bostik)» a la fitxa, i normalitzades les 14 ocurrències de «Nau» del pla de formacions flash (`docs/cursos-flash/llumatics-formacions-flash-efemerides.md`) i el títol de l'estenopeica a `data/formacions-flash.yaml` («Estenopeica a la Nau Bostik»). `grep` net a `content/`, `data/`, `i18n` i `hugo.toml`.
+- **Enllaç a 112 Revelats** — el bloc del repte porta l'enllaç a **https://112revelats.112books.eu/** (visible com a text i com a enllaç).
+- **Pla de formacions flash (§5.6)** — actualitzat amb el preu i les opcions A/B, les dues vies de revelat, la càmera obligatòria i l'estat (publicat).
+- **Verificat i desplegat** — `hugo --minify` net; commit `78591b32b` a develop i main; **Deploy → Producció** `49587292858` verda. En directe a `llumatics.com/tallers/film-swap/`: 200 amb «Opció A — blanc i negre: 10 €», «Opció B — color: 30 €», «No en deixem cap» i l'enllaç a 112 Revelats; cap «Nau» solt.
+- **Control horari** — tasca 14 de `.taques/llumatics/2026-12-15.md`; el dia tanca amb 14 tasques i 3,73 h.
+
 ### 2026-12-15 (vespre) — Solargrafia al solstici d'estiu de 2027 i fitxa del Film Swap lligada a 112 Revelats
 
 - **Solargrafia — passa al cicle estiu → hivern de 2027.** Decisió de Joan: un mes d'exposició no dona cap arc de sol, i les llaunes col·locades el novembre de 2026 arribaran al juny amb **set mesos**, que és el material que dona sentit a la primera sessió. Dates noves: **instal·lació el dilluns 21 de juny de 2027** (ds 19 / dg 20 com a alternativa) i **recollida al solstici d'hivern, dimarts 21 de desembre de 2027**. Es mantenen el format de flash en dues sessions i la col·laboració amb **Jesús Joglar** (dues reunions fetes al desembre de 2026; hi ha llaunes preparades per col·locar).
