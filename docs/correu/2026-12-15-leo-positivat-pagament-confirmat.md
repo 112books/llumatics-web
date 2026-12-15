@@ -62,8 +62,9 @@ Fins dilluns!
 - [x] Enviat el **2026-12-15**.
 - [ ] Fer arribar l'accés al material del taller
       (`/tallers/introduccio-al-positivat/privat/`) abans del 21/12.
-- [ ] Apuntar el nom de l'acompanyant a `docs/control-cursos.md` quan el digui.
-- [ ] Si demanen factura, passar les dades fiscals i emetre-la.
+- [x] Apuntar el nom de l'acompanyant: **Sara López** (resposta de Leo del 2026-12-15, 22:57); ja és a `docs/control-cursos.md`.
+- [x] Factura: **no en volen** (confirmat per Leo el 2026-12-15).
+- [ ] Respondre a Leo (breu): confirmar que hem apuntat **Sara López** i que no cal factura.
 - [ ] Després de la sessió: correu de lliurament amb el PDF nominal i enllaç a la
       ressenya de Google (veure l'esborrany del 23/11 a `docs/control-cursos.md`).
 - [ ] Marcar la sessió com a feta a `docs/control-cursos.md`.

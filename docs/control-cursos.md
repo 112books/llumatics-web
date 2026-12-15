@@ -15,12 +15,12 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 | Data | Hora | Taller | Alumne | Origen | Codi | Import | Estat |
 |------|------|--------|--------|--------|------|--------|-------|
 | 2026-11-23 | 10:00–14:00 | Taller d'iniciació a la fotografia analògica | Alejandra Céspedes Antolin · alejandracean@gmail.com | val-regal | LLM-2026-0X2ZB | 220 € | Programada |
-| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + 1 acompanyant | directe (Bizum) | — | 194 € (97 € × 2) | **Pagat** (Bizum rebut el 15/12) |
+| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + Sara López | directe (Bizum) | — | 194 € (97 € × 2) | **Pagat** (Bizum rebut el 15/12) |
 
 ### Notes de la sessió del 21/12/2026
 
-- Alumne: **Leo (Lleonard Avalos)**, correu **lleonard.avalos@gmail.com**, amb una
-  acompanyant (nom pendent). 2 places de 4.
+- Alumne: **Leo (Lleonard Avalos)**, correu **lleonard.avalos@gmail.com**, amb
+  **Sara López** d'acompanyant. 2 places de 4.
 - Taller [introduccio-al-positivat](/tallers/introduccio-al-positivat/), 3 h,
   **dilluns 21 de desembre, 17:00–20:00**. L'11/12 se'ls havia ofert 17–19 h per error;
   el 14/12 es corregeix a 17–20 h (la durada de la fitxa són 3 h i el preu en depèn).
@@ -39,6 +39,7 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 - Esborrany del correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md`.
 - Dubte resolt a l'11/12: es poden fer còpies B/N a partir de negatius de color, amb
   ajustos de contrast i filtres.
+- **2026-12-15 (22:57) — resposta de Leo**: l'acompanyant es diu **Sara López** i confirma que **no fa falta factura**. Resposta breu pendent (confirmar el nom apuntat i que no cal factura).
 - **2026-12-15 — material revisat** (`content/ca/privat/introduccio-al-positivat-doc.md`)
   segons les notes de Joan i els seus PDF antics (quarto fosc, marginador, només RC,
   portanegatius, diafragma i enfocament, productes màgics, màscares i cremat i
@@ -117,7 +118,7 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 - [ ] **Sessió del 21/12**: fer-los arribar l'accés al material
       (/tallers/introduccio-al-positivat/privat/) abans del 21/12 — **no** es va
       incloure al correu de confirmació.
-- [ ] **Sessió del 21/12**: apuntar el nom de l'acompanyant quan el digui.
+- [x] **Sessió del 21/12**: apuntar el nom de l'acompanyant — **Sara López** (correu de Leo del 2026-12-15, 22:57). També confirma que **no cal factura**.
 - [ ] Decidir la política de devolució quan algú cancel·la sense ajornar (l'actual
       només parla de canviar la data).
 - [ ] Netejar el PayPal del manual `docs/manuals/operacions-pagaments.md` (secció 1),

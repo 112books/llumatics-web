@@ -467,7 +467,8 @@ python3 scripts/generate-thumbs.py
 - **Solargrafia** — traslladada al cicle estiu → hivern de 2027 (instal·lació 21/06, recollida 21/12) i fitxa en esborrany, pendent de desenvolupar quan s'acosti la data.
 - **Pendents que queden (apuntats, no fets)** — 1) **publicar** la difusió: Instagram, Facebook i naubostik.com (textos a `docs/social/2026-12-15-film-swap-instagram-naubostik.md`); 2) **coordinar el missatge amb l'anunci del repte de 112 Revelats**, encara no públic; 3) **activar el pop-up** `film-swap` de `data/efemerides.yaml` (finestra 9–16 de gener); 4) opcional: `estat: proxim` per a la insígnia de data; 5) opcional: material privat d'alumnes (`/tallers/film-swap/privat/`, ara `sense_doc: true`).
 - **Avís enviar per Telegram** — `tgb send` amb el resum de pendents (projecte `llumatics`).
-- **Control horari** — `.taques/llumatics/2026-12-15.md` i `.taques-central/2026-12-15.md`: **20 tasques, 5,49 h**; el dia tanca amb `develop` i `main` sincronitzats i l'arbre net.
+- **Resposta de Leo (sessió del 21/12) — 22:57** — l'acompanyant és **Sara López** i **no cal factura**. Actualitzats `docs/control-cursos.md` (fila de la sessió, nota i casella del pendent) i `docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md` (seguiment). Queda **respondre-li breument** per confirmar el nom i que no cal factura, i l'accés al material abans del 21/12.
+- **Control horari** — `.taques/llumatics/2026-12-15.md` i `.taques-central/2026-12-15.md`: **21 tasques, 5,66 h**; el dia tanca amb `develop` i `main` sincronitzats i l'arbre net.
 
 ### 2026-12-15 (nit, cinquena ronda) — Textos de promoció per a Instagram i naubostik.com
 
