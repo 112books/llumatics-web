@@ -1,15 +1,15 @@
-# Difusió del «Film Swap Llumàtics» — pendent
+# Difusió del «Film Swap Llumàtics» — en curs
 
-**Estat: PENDENT (apuntat el 2026-12-15).** Joan no té temps ara; queda documentat per quan en tingui.
+**Estat: PARCIAL (actualitzat el 2026-12-16).** Fets el blog (15/12), **Facebook** i **naubostik.com** (16/12). Queda **Instagram**. El pop-up de portada ja és actiu fins al 16 de gener.
 
-El taller ja és **en directe** a `https://llumatics.com/tallers/film-swap/` (del 2026-12-15) i les dues
-sessions són a `/agenda/` i a la portada. El que falta és la difusió.
+El taller ja és **en directe** a `https://llumatics.com/tallers/film-swap/` (del 2026-12-15) i les tres
+sessions són a `/agenda/` i a la portada.
 
 ## Què falta fer
 
-- [ ] **Instagram** — textos **llestos** a `docs/social/2026-12-15-film-swap-instagram-naubostik.md` (peu del post, versió curta per a stories i seqüència del carrusel).
-- [ ] **Facebook** — el mateix text d'Instagram, amb la localitat a la primera línia (indicat al mateix document).
-- [ ] **naubostik.com** — post de promoció: títol SEO, meta description, frase clau, etiquetes i cos, ja redactats a `docs/social/2026-12-15-film-swap-instagram-naubostik.md`.
+- [ ] **Instagram** — textos **llestos** a `docs/social/2026-12-15-film-swap-instagram-naubostik.md` (peu del post, versió curta per a stories i seqüència del carrusel). Queda pendent de publicar.
+- [x] **Facebook (Llumàtics)** — **publicat el 2026-12-16** amb el text previst (el mateix d'Instagram, amb la localitat a la primera línia).
+- [x] **naubostik.com** — **publicat el 2026-12-16**, però com a **esdeveniment d'entitat** (fitxa d'activitat de la Nau Bostik), no com a post de promoció: el text de blog redactat (`docs/social/2026-12-15-film-swap-instagram-naubostik.md`) queda sense publicar.
 - [x] **Entrada de blog a Llumàtics** — **feta (2026-12-15)**: `content/ca/blog/film-swap-llumatics.md`, «Nou taller: Film Swap Llumàtics, dobles exposicions a l'atzar», amb portada 1200×800 (`static/images/blog/film-swap-llumatics.jpg` + `.webp`) i galeria de 3 (`film-swap-llumatics-1…3.jpg`). Publicada a `/blog/film-swap-llumatics/`.
 
 ## Dades del taller (per copiar)
