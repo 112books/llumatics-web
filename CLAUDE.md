@@ -461,7 +461,11 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
-### 2026-12-16 — Pop-up del Film Swap activat i PayPal fora del manual de pagaments
+### 2026-12-16 — Pop-up del Film Swap, política de devolució (opció A) i PayPal fora del manual
+
+- **Política de devolució decidida (opció A) a la FAQ** — `content/{ca,es,en}/contacte/index.md`, entrada `#cancelacio`: **≥72 h** → devolució íntegra o canvi de data (el que prefereixi l'alumne); **24–72 h** → canvi de data gratuït un cop, o retorn del **50 %**; **<24 h o no-show** → res; **si cancel·lem nosaltres** → íntegra o data nova; **força major** → cas per cas. Mateixa taula al manual `docs/manuals/operacions-pagaments.md` (secció 4). Abans la FAQ només parlava de canviar la data i no deia res de tornar diners.
+- **Caducitat del val-regal a la FAQ** — «Els **vals-regal** es poden fer servir durant 6 mesos des de la compra» (CA/ES/EN), dins l'entrada de pagament (`#pagament`).
+- **PayPal es queda al val-regal** (decisió de Joan): permet pagar de forma fàcil i al moment. Fora de les reserves (Bizum o transferència) i del manual de pagaments.
 
 - **Pop-up `film-swap` activat** — `data/efemerides.yaml`: `actiu: true` amb la finestra **9–16 de gener de 2027** (es tanca sol l'endemà del taller del 16/01). Afegida la imatge `/images/tallers/film-swap-2027.webp` i els textos en **CA/ES/EN** (títol, subtítol «Dissabte 16 de gener · Llumàtics (Nau Bostik)», descripció, botó i pestanya). Amb `hugo --clock 2027-01-10T12:00:00+01:00` surt a la portada i a la fitxa en els tres idiomes; amb el rellotge d'avui (16/12) encara no es mostra, que és el que toca.
 - **PayPal fora del manual de pagaments** — `docs/manuals/operacions-pagaments.md`: la secció 1 passa a «Com cobrar: **Bizum o transferència**» (número de Bizum 687 836 757, IBAN a demanda, pagament per avançat i data límit, actualització de `control-cursos.md`), i la secció 4 «Reemborsaments» explica com tornar els diners per Bizum o transferència. Nota nova que deixa clar que PayPal es va retirar el 14/12 i que només queda viu al **val-regal**.
@@ -898,11 +902,11 @@ python3 scripts/generate-thumbs.py
 - [ ] Apuntar el nom de l'acompanyant quan el digui.
 - [ ] Detall de la reserva i el correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md`. 2 places de 4, 17:00–20:00, 3 h.
 
-### Decisió pendent — política de devolució
+### Política de devolució i pagaments — DECIDIT el 2026-12-16
 
-- [ ] La FAQ només diu que amb **més de 72 h** es pot **canviar la data** sense cost; no diu res de tornar els diners si algú cancel·la sense ajornar. Cal decidir-ho i afegir-ho a `content/{ca,es,en}/contacte/index.md` (àncora `#cancelacio`).
-- [ ] `docs/manuals/operacions-pagaments.md` — **netejar-ho (Bizum o transferència) fet el 2026-12-16**: la secció 1 ja explica Bizum i transferència i la 4 com fer reemborsaments. PayPal queda només al **val-regal**.
-- [ ] Decidir si es retira **PayPal també del val-regal** (`/regala/`): avui és l'única via de cobrament que té (botons de PayPal → `onApprove` → codi + POST a `form-handler.php`). Retirar-lo vol un flux nou (Bizum i el codi enviat a mà) i tocar `gift.html`, `hugo.toml`, la CSP i `form-handler.php`.
+- [x] **Política de devolució, opció A**, publicada a `/contacte/#cancelacio` (CA/ES/EN): **≥72 h** → devolució íntegra o canvi de data (el que prefereixi l'alumne); **24–72 h** → canvi de data gratuït un cop o retorn del **50 %**; **<24 h o no-show** → res; **si cancel·lem nosaltres** → íntegra o data nova; **força major** → cas per cas. Mateixa taula a `docs/manuals/operacions-pagaments.md` (secció 4).
+- [x] **Caducitat del val-regal a la FAQ**: «Els **vals-regal** es poden fer servir durant 6 mesos des de la compra» (CA), dins l'entrada de pagament.
+- [x] **PayPal es queda al val-regal** (decisió de Joan, 2026-12-16): permet pagar de forma fàcil i al moment. Fora de les reserves, on es cobra per Bizum o transferència, i fora del manual de pagaments (fet el 16/12).
 
 ### CMS per publicar tallers — PENDENT D'ESTUDIAR
 

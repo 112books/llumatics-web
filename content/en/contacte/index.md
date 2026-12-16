@@ -68,7 +68,7 @@ subtitle: "Write to us to book a workshop, ask a question or propose a collabora
 <details class="faq-item" id="pagament">
 <summary class="faq-question">How does payment work? Can I get an invoice? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>Payment is by <strong>bank transfer</strong> or <strong>Bizum</strong> once a date is confirmed. The place is booked with <strong>payment in advance</strong>. Training workshops have <strong>taxes included</strong>. If you need an invoice, let us know when you get in touch and we'll send one with full tax details.</p>
+<p>Payment is by <strong>bank transfer</strong> or <strong>Bizum</strong> once a date is confirmed. The place is booked with <strong>payment in advance</strong>. Training workshops have <strong>taxes included</strong>. If you need an invoice, let us know when you get in touch and we'll send one with full tax details. <strong>Gift vouchers</strong> are valid for 6 months from the date of purchase.</p>
 </div>
 </details>
 
@@ -82,7 +82,7 @@ subtitle: "Write to us to book a workshop, ask a question or propose a collabora
 <details class="faq-item" id="cancelacio">
 <summary class="faq-question">What is the cancellation policy? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>If you cancel with <strong>more than 72 hours' notice</strong>, you can reschedule at no cost. Under 72 hours, Llumàtics reserves the right to retain 50% of the amount as compensation for the reserved space and prepared materials. In cases of force majeure, we handle things on a case-by-case basis.</p>
+<p>If you cancel <strong>more than 72 hours in advance</strong> we refund your payment or reschedule at no cost, whichever you prefer. Between 72 and 24 hours before, one reschedule is free; if you'd rather not come, 50% of the amount is refunded. Under 24 hours before, or if you don't turn up, there is no refund. If we cancel the session, we refund in full or find you a new date. In cases of force majeure, we handle it case by case.</p>
 </div>
 </details>
 </div>

@@ -68,7 +68,7 @@ subtitle: "Escríbenos para reservar un taller, hacer una consulta o proponer un
 <details class="faq-item" id="pagament">
 <summary class="faq-question">¿Cómo se hace el pago? ¿Necesito factura? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>El pago se hace por <strong>transferencia bancaria</strong> o <strong>Bizum</strong>, previa confirmación de la fecha. La plaza se reserva con el <strong>pago por adelantado</strong>. Los talleres de formación tienen <strong>los impuestos incluidos</strong>. Si necesitáis factura, indicadlo cuando contactéis y os la preparamos con todos los datos fiscales.</p>
+<p>El pago se hace por <strong>transferencia bancaria</strong> o <strong>Bizum</strong>, previa confirmación de la fecha. La plaza se reserva con el <strong>pago por adelantado</strong>. Los talleres de formación tienen <strong>los impuestos incluidos</strong>. Si necesitáis factura, indicadlo cuando contactéis y os la preparamos con todos los datos fiscales. Los <strong>vales regalo</strong> se pueden usar durante 6 meses desde la compra.</p>
 </div>
 </details>
 
@@ -82,7 +82,7 @@ subtitle: "Escríbenos para reservar un taller, hacer una consulta o proponer un
 <details class="faq-item" id="cancelacio">
 <summary class="faq-question">¿Cuál es la política de cancelación? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>Si canceláis con <strong>más de 72 horas de antelación</strong>, podéis cambiar la fecha sin ningún coste. Por debajo de 72 horas, Llumàtics se reserva el derecho a retener el 50% del importe como compensación por la reserva del espacio y el material preparado. En caso de causa de fuerza mayor, lo gestionamos caso por caso.</p>
+<p>Si canceláis con <strong>más de 72 horas de antelación</strong> os devolvemos el dinero o os cambiamos la fecha sin ningún coste, como prefiráis. Entre 72 y 24 horas antes, el cambio de fecha es gratuito una vez; si preferís no venir, se devuelve el 50% del importe. Con menos de 24 horas o si no os presentáis, no hay devolución. Si la sesión la cancelamos nosotros, os devolvemos el dinero íntegro o os buscamos una nueva fecha. En caso de fuerza mayor, lo gestionamos caso por caso.</p>
 </div>
 </details>
 </div>

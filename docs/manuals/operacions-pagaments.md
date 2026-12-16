@@ -114,8 +114,17 @@ Si l'import del val no cobreix el preu actual del taller, es cobra la diferènci
 
 ## 4. Reemborsaments
 
-Depèn de com s'hagi cobrat. Abans de tornar res, mirar la política de cancel·lació que
-hi ha publicada a `/contacte/#cancelacio`.
+La política publicada és a `/contacte/#cancelacio` (decidida el 2026-12-16):
+
+| Qui cancel·la | Quan | Què es fa |
+|---|---|---|
+| Alumne | **≥72 h** abans | devolució **íntegra** o canvi de data, el que prefereixi |
+| Alumne | **24–72 h** abans | canvi de data gratuït un cop; si no vol venir, es torna el **50 %** |
+| Alumne | **<24 h** o no es presenta | no es torna res |
+| **Llumàtics** | sempre | devolució íntegra o data nova |
+| Força major | — | cas per cas |
+
+Com es fa la devolució, segons com s'hagi cobrat:
 
 - **Bizum** → des del mateix mòbil, al contacte amb què es va rebre (o tornant-li el
   Bizum si n'has de demanar el número).

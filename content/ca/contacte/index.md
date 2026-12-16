@@ -68,7 +68,7 @@ subtitle: "Escriu-nos per reservar un taller, fer una consulta o proposar una co
 <details class="faq-item" id="pagament">
 <summary class="faq-question">Com es fa el pagament? Necessito factura? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>El pagament es fa per <strong>transferència bancària</strong> o <strong>Bizum</strong>, prèvia confirmació de la data. La plaça es reserva amb el <strong>pagament per avançat</strong>. Els tallers de formació tenen <strong>els impostos inclosos</strong>. Si necessiteu factura, indiqueu-ho quan contacteu i us la preparem amb totes les dades fiscals.</p>
+<p>El pagament es fa per <strong>transferència bancària</strong> o <strong>Bizum</strong>, prèvia confirmació de la data. La plaça es reserva amb el <strong>pagament per avançat</strong>. Els tallers de formació tenen <strong>els impostos inclosos</strong>. Si necessiteu factura, indiqueu-ho quan contacteu i us la preparem amb totes les dades fiscals. Els <strong>vals-regal</strong> es poden fer servir durant 6 mesos des de la compra.</p>
 </div>
 </details>
 
@@ -82,7 +82,7 @@ subtitle: "Escriu-nos per reservar un taller, fer una consulta o proposar una co
 <details class="faq-item" id="cancelacio">
 <summary class="faq-question">Quina és la política de cancel·lació? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>Si cancel·leu amb <strong>més de 72 hores d'antelació</strong>, podeu canviar la data sense cap cost. Per sota de 72 hores, Llumàtics es reserva el dret de retenir el 50% de l'import com a compensació per la reserva de l'espai i el material preparat. En cas de causa de força major, ho gestionem cas per cas.</p>
+<p>Si cancel·leu amb <strong>més de 72 hores d'antelació</strong> us tornem els diners o us canviem la data sense cap cost, com preferiu. Entre 72 i 24 hores abans, el canvi de data és gratuït un cop; si preferiu no venir, es retorna el 50% de l'import. Amb menys de 24 hores o si no us presenteu, no hi ha devolució. Si la sessió la cancel·lem nosaltres, us tornem els diners íntegres o us busquem una data nova. En cas de força major, ho mirem cas per cas.</p>
 </div>
 </details>
 </div>
