@@ -100,10 +100,11 @@
   boto: { ca: "M'interessa" }
   pestanya: { ca: "Recollida · des" }
 
-# 2026-12-16: activat a petició de Joan (finestra 9–16 de gener de 2027).
+# 2026-12-16: activat a petició de Joan. Finestra oberta el 16/12 (el dia de la
+# difusió) fins al 16 de gener de 2027: es tanca sol l'endemà del taller.
 - id: "film-swap"
   actiu: true
-  inici: "2027-01-09"
+  inici: "2026-12-16"
   fi: "2027-01-16"
   data: "2027-01-16"
   url: "/tallers/film-swap/"
