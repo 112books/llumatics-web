@@ -470,7 +470,9 @@ python3 scripts/generate-thumbs.py
 - **Pop-up `film-swap` activat** — `data/efemerides.yaml`: `actiu: true` amb la finestra **16 de desembre – 16 de gener de 2027**. La finestra s'havia obert el 9 de gener per error (el pop-up no sortia enlloc durant la difusió): ara comença el mateix 16/12, el dia d'activar-lo, i es tanca sola l'endemà del taller del 16/01. Imatge `/images/tallers/film-swap-2027.webp` i textos en **CA/ES/EN** (títol, subtítol «Dissabte 16 de gener · Llumàtics (Nau Bostik)», descripció, botó i pestanya).
 - **PayPal fora del manual de pagaments** — `docs/manuals/operacions-pagaments.md`: la secció 1 passa a «Com cobrar: **Bizum o transferència**» (número de Bizum 687 836 757, IBAN a demanda, pagament per avançat i data límit, actualització de `control-cursos.md`), i la secció 4 «Reemborsaments» explica com tornar els diners per Bizum o transferència. Nota nova que deixa clar que PayPal es va retirar el 14/12 i que només queda viu al **val-regal**.
 - **On és encara PayPal** — només al **val-regal** (`/regala/`): `gift.html` (botons + `onApprove`), `paypalClientID` de `hugo.toml`, la CSP de `static/.htaccess`, `form-handler.php` i `admin/vals.php` (camp `paypal_order`). Els plans de `docs/superpowers/` són històrics i es queden com eren.
-- **Verificat** — `hugo --minify` net (CA 545 / ES 441 / EN 449).
+- **Verificat** — `hugo --minify` net (CA 545 / ES 441 / EN 449); en directe, a `/contacte/`, `/es/contacte/` i `/en/contacte/` el text nou de cancel·lació, la caducitat dels vals i el JSON-LD `FAQPage` actualitzat; el pop-up del Film Swap surt a la portada dels tres idiomes i a `/tallers/film-swap/` amb la imatge `film-swap-2027.webp` i els textos de cada llengua.
+- **Desplegat** — commits `bf2251d88` (pop-up + manual), `ff213d478` (política de devolució + val-regal) i `c2d5ffae4` (finestra del pop-up) a develop i main. Actions `49776003587`, `49780894361` i `49782678220` verdes; la del mig va **fallar al pas «Setup SSH»** (abans del rsync) i es va repetir.
+- **Control horari** — `.taques/llumatics/2026-12-16.md` i `.taques-central/2026-12-16.md` (6 tasques, ~1h).
 
 ### 2026-12-15 (tancament de sessió)
 
