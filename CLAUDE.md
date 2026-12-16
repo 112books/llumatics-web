@@ -901,8 +901,8 @@ python3 scripts/generate-thumbs.py
       adreça i accés trucant o per WhatsApp al 687 836 757 (Joan baixa a buscar-los).
 - [ ] **El material NO s'envia ara**: es passa **després** de la sessió del 21/12
       (`/tallers/introduccio-al-positivat/privat/` + PDF nominal).
-- [ ] Apuntar el nom de l'acompanyant quan el digui.
-- [ ] Detall de la reserva i el correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md`. 2 places de 4, 17:00–20:00, 3 h.
+- [x] Acompanyant apuntada: **Sara López** (correu de Leo del 2026-12-15, 22:57).
+- [x] Detall de la reserva i el correu: `docs/correu/2026-12-14-leo-positivat-21-desembre.md` (i el de confirmació, `2026-12-15-leo-positivat-pagament-confirmat.md`). 2 places de 4, 17:00–20:00, 3 h.
 
 ### Política de devolució i pagaments — DECIDIT el 2026-12-16
 
