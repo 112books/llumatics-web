@@ -473,7 +473,7 @@ python3 scripts/generate-thumbs.py
 - **Verificat** — `hugo --minify` net (CA 545 / ES 441 / EN 449); en directe, a `/contacte/`, `/es/contacte/` i `/en/contacte/` el text nou de cancel·lació, la caducitat dels vals i el JSON-LD `FAQPage` actualitzat; el pop-up del Film Swap surt a la portada dels tres idiomes i a `/tallers/film-swap/` amb la imatge `film-swap-2027.webp` i els textos de cada llengua.
 - **Desplegat** — commits `bf2251d88` (pop-up + manual), `ff213d478` (política de devolució + val-regal) i `c2d5ffae4` (finestra del pop-up) a develop i main. Actions `49776003587`, `49780894361` i `49782678220` verdes; la del mig va **fallar al pas «Setup SSH»** (abans del rsync) i es va repetir.
 - **Control horari** — `.taques/llumatics/2026-12-16.md` i `.taques-central/2026-12-16.md` (6 tasques, ~1h).
-- **Difusió del Film Swap** — **Facebook de Llumàtics** i **naubostik.com** (aquest com a **esdeveniment d'entitat**, no com el post de promoció redactat) publicats el **2026-12-16**. Queda **Instagram** per publicar (textos a `docs/social/2026-12-15-film-swap-instagram-naubostik.md`). Actualitzat `docs/social/2026-12-15-film-swap-difusio-pendent.md`.
+- **Difusió del Film Swap — feta** — **Instagram**, **Facebook de Llumàtics** i **naubostik.com** publicats el **2026-12-16** (a naubostik com a **esdeveniment d'entitat**, no com el post de promoció redactat). Amb el blog del 15/12, no queda res per publicar. Actualitzat `docs/social/2026-12-15-film-swap-difusio-pendent.md` (estat: FET).
 - **Pendents marcats com a fets** — `docs/control-cursos.md`: política de devolució (decidida) i factura descartada; `CLAUDE.md`: acompanyant (Sara López) i detall de la reserva/correu (commit `e4493aa0b`).
 
 ### 2026-12-15 (tancament de sessió)

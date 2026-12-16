@@ -1,13 +1,13 @@
-# Difusió del «Film Swap Llumàtics» — en curs
+# Difusió del «Film Swap Llumàtics» — feta
 
-**Estat: PARCIAL (actualitzat el 2026-12-16).** Fets el blog (15/12), **Facebook** i **naubostik.com** (16/12). Queda **Instagram**. El pop-up de portada ja és actiu fins al 16 de gener.
+**Estat: FET (2026-12-16).** Blog (15/12), **Instagram**, **Facebook** i **naubostik.com** (16/12) — no queda res per publicar. El pop-up de portada és actiu fins al 16 de gener.
 
 El taller ja és **en directe** a `https://llumatics.com/tallers/film-swap/` (del 2026-12-15) i les tres
 sessions són a `/agenda/` i a la portada.
 
 ## Què falta fer
 
-- [ ] **Instagram** — textos **llestos** a `docs/social/2026-12-15-film-swap-instagram-naubostik.md` (peu del post, versió curta per a stories i seqüència del carrusel). Queda pendent de publicar.
+- [x] **Instagram** — **publicat el 2026-12-16** amb els textos de `docs/social/2026-12-15-film-swap-instagram-naubostik.md` (peu del post, versió curta per a stories i seqüència del carrusel).
 - [x] **Facebook (Llumàtics)** — **publicat el 2026-12-16** amb el text previst (el mateix d'Instagram, amb la localitat a la primera línia).
 - [x] **naubostik.com** — **publicat el 2026-12-16**, però com a **esdeveniment d'entitat** (fitxa d'activitat de la Nau Bostik), no com a post de promoció: el text de blog redactat (`docs/social/2026-12-15-film-swap-instagram-naubostik.md`) queda sense publicar.
 - [x] **Entrada de blog a Llumàtics** — **feta (2026-12-15)**: `content/ca/blog/film-swap-llumatics.md`, «Nou taller: Film Swap Llumàtics, dobles exposicions a l'atzar», amb portada 1200×800 (`static/images/blog/film-swap-llumatics.jpg` + `.webp`) i galeria de 3 (`film-swap-llumatics-1…3.jpg`). Publicada a `/blog/film-swap-llumatics/`.
