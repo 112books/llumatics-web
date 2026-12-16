@@ -61,7 +61,8 @@ Fins dilluns!
 
 - [x] Enviat el **2026-12-15**.
 - [ ] Fer arribar l'accés al material del taller
-      (`/tallers/introduccio-al-positivat/privat/`) abans del 21/12.
+      (`/tallers/introduccio-al-positivat/privat/`) **després** de la sessió del 21/12
+      (el material no s'envia mai abans del curs: `CLAUDE.md`).
 - [x] Apuntar el nom de l'acompanyant: **Sara López** (resposta de Leo del 2026-12-15, 22:57); ja és a `docs/control-cursos.md`.
 - [x] Factura: **no en volen** (confirmat per Leo el 2026-12-15).
 - [ ] Respondre a Leo — **esborrany fet** a `docs/correu/2026-12-15-leo-positivat-resposta-nom.md` (apuntat Sara López, sense factura, recordatori dels negatius).

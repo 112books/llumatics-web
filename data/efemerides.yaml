@@ -100,18 +100,19 @@
   boto: { ca: "M'interessa" }
   pestanya: { ca: "Recollida · des" }
 
+# 2026-12-16: activat a petició de Joan (finestra 9–16 de gener de 2027).
 - id: "film-swap"
-  actiu: false
+  actiu: true
   inici: "2027-01-09"
   fi: "2027-01-16"
   data: "2027-01-16"
   url: "/tallers/film-swap/"
-  imatge: ""
-  titol: { ca: "Film Swap Llumàtics" }
-  subtitol: { ca: "Gener · La Nau Bostik" }
-  descripcio: { ca: "Dobles exposicions a l'atzar entre dues persones." }
-  boto: { ca: "M'interessa" }
-  pestanya: { ca: "Film Swap · gen" }
+  imatge: "/images/tallers/film-swap-2027.webp"
+  titol: { ca: "Film Swap Llumàtics", es: "Film Swap Llumàtics", en: "Film Swap Llumàtics" }
+  subtitol: { ca: "Dissabte 16 de gener · Llumàtics (Nau Bostik)", es: "Sábado 16 de enero · Llumàtics (Nau Bostik)", en: "Saturday 16 January · Llumàtics (Nau Bostik)" }
+  descripcio: { ca: "Dobles exposicions a l'atzar entre dues persones.", es: "Dobles exposiciones al azar entre dos personas.", en: "Double exposures at random between two people." }
+  boto: { ca: "M'interessa", es: "Me interesa", en: "I'm interested" }
+  pestanya: { ca: "Film Swap · gen", es: "Film Swap · ene", en: "Film Swap · Jan" }
 
 - id: "anna-atkins"
   actiu: false

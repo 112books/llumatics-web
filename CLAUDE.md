@@ -461,6 +461,13 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-16 — Pop-up del Film Swap activat i PayPal fora del manual de pagaments
+
+- **Pop-up `film-swap` activat** — `data/efemerides.yaml`: `actiu: true` amb la finestra **9–16 de gener de 2027** (es tanca sol l'endemà del taller del 16/01). Afegida la imatge `/images/tallers/film-swap-2027.webp` i els textos en **CA/ES/EN** (títol, subtítol «Dissabte 16 de gener · Llumàtics (Nau Bostik)», descripció, botó i pestanya). Amb `hugo --clock 2027-01-10T12:00:00+01:00` surt a la portada i a la fitxa en els tres idiomes; amb el rellotge d'avui (16/12) encara no es mostra, que és el que toca.
+- **PayPal fora del manual de pagaments** — `docs/manuals/operacions-pagaments.md`: la secció 1 passa a «Com cobrar: **Bizum o transferència**» (número de Bizum 687 836 757, IBAN a demanda, pagament per avançat i data límit, actualització de `control-cursos.md`), i la secció 4 «Reemborsaments» explica com tornar els diners per Bizum o transferència. Nota nova que deixa clar que PayPal es va retirar el 14/12 i que només queda viu al **val-regal**.
+- **On és encara PayPal** — només al **val-regal** (`/regala/`): `gift.html` (botons + `onApprove`), `paypalClientID` de `hugo.toml`, la CSP de `static/.htaccess`, `form-handler.php` i `admin/vals.php` (camp `paypal_order`). Els plans de `docs/superpowers/` són històrics i es queden com eren.
+- **Verificat** — `hugo --minify` net (CA 545 / ES 441 / EN 449).
+
 ### 2026-12-15 (tancament de sessió)
 
 - **Film Swap Llumàtics, estat final del dia** — fitxa, agenda (3 trobades), blog i traduccions **publicats i en directe** a CA/ES/EN; 24 imatges de galeria; portada `film-swap-2027.jpg`; preu 50 € + material (A 10 € · B 30 €); `preu_nota` estrenat a la plantilla del taller. Tot desplegat amb Actions verdes.
@@ -894,7 +901,8 @@ python3 scripts/generate-thumbs.py
 ### Decisió pendent — política de devolució
 
 - [ ] La FAQ només diu que amb **més de 72 h** es pot **canviar la data** sense cost; no diu res de tornar els diners si algú cancel·la sense ajornar. Cal decidir-ho i afegir-ho a `content/{ca,es,en}/contacte/index.md` (àncora `#cancelacio`).
-- [ ] `docs/manuals/operacions-pagaments.md` (secció 1) encara descriu l'enllaç de pagament de **PayPal**, que ja no és una opció. Netejar-ho (Bizum o transferència).
+- [ ] `docs/manuals/operacions-pagaments.md` — **netejar-ho (Bizum o transferència) fet el 2026-12-16**: la secció 1 ja explica Bizum i transferència i la 4 com fer reemborsaments. PayPal queda només al **val-regal**.
+- [ ] Decidir si es retira **PayPal també del val-regal** (`/regala/`): avui és l'única via de cobrament que té (botons de PayPal → `onApprove` → codi + POST a `form-handler.php`). Retirar-lo vol un flux nou (Bizum i el codi enviat a mà) i tocar `gift.html`, `hugo.toml`, la CSP i `form-handler.php`.
 
 ### CMS per publicar tallers — PENDENT D'ESTUDIAR
 

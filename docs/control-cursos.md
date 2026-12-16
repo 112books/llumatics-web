@@ -116,14 +116,16 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
       (`docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`): pagament
       confirmat, adreça, accés trucant o per WhatsApp al 687 836 757 i què cal portar.
 - [ ] **Sessió del 21/12**: fer-los arribar l'accés al material
-      (/tallers/introduccio-al-positivat/privat/) abans del 21/12 — **no** es va
-      incloure al correu de confirmació.
+      (/tallers/introduccio-al-positivat/privat/) **després** de la sessió, amb el
+      correu de lliurament i el PDF nominal — no es va incloure al correu de
+      confirmació perquè el material no s'envia mai abans del curs (`CLAUDE.md`).
 - [x] **Sessió del 21/12**: apuntar el nom de l'acompanyant — **Sara López** (correu de Leo del 2026-12-15, 22:57). També confirma que **no cal factura**.
 - [ ] **Sessió del 21/12**: enviar la resposta a Leo — **esborrany fet**
       (`docs/correu/2026-12-15-leo-positivat-resposta-nom.md`).
 - [ ] **Sessió del 21/12**: la factura queda descartada (Leo no en vol).
 - [ ] Decidir la política de devolució quan algú cancel·la sense ajornar (l'actual
       només parla de canviar la data).
-- [ ] Netejar el PayPal del manual `docs/manuals/operacions-pagaments.md` (secció 1),
-      que ja no és una opció de pagament.
+- [x] Netejar el PayPal del manual `docs/manuals/operacions-pagaments.md` (secció 1),
+      que ja no és una opció de pagament — **fet el 2026-12-16**: Bizum o transferència
+      (i també els reemborsaments). PayPal queda només al val-regal.
 

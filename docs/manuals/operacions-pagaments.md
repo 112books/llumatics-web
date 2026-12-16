@@ -10,8 +10,8 @@ Els tallers de Llumàtics no tenen dates fixes. El flux és:
 
 1. L'alumne omple el formulari "Sol·licita una data" al web
 2. Tu reps el missatge i contactes per acordar dia, hora i nombre d'alumnes
-3. Un cop acordat, envies el link de pagament per email o WhatsApp
-4. L'alumne paga i tu reps confirmació de PayPal
+3. Un cop acordat, li dius com pagar (**Bizum** o **transferència**) i que la plaça es reserva amb el pagament per avançat
+4. L'alumne paga i t'envia el justificant
 5. El taller queda reservat
 
 ### Càlcul del preu
@@ -25,16 +25,26 @@ Els tallers de Llumàtics no tenen dates fixes. El flux és:
 
 Els preus de cada taller estan al seu frontmatter (`content/ca/tallers/[slug]/index.md`).
 
-### Com enviar el link de pagament (PayPal)
+### Com cobrar: Bizum o transferència
 
-1. Entra a **paypal.com** amb el compte de Llumàtics
-2. Menú → **Enviar i sol·licitar** → **Sol·licitar diners**
-3. Omple:
-   - **Import:** el total (ex: 250€ per 2 alumnes a 125€)
-   - **Nota:** ex: `Reserva taller Revelat B/N — 2 persones — 14 juny 2026`
-4. Copia el link generat i envia'l per email o WhatsApp a l'alumne
-5. L'alumne clica, paga amb targeta o compte PayPal
-6. Reps email de confirmació de PayPal a info@llumatics.com
+La plaça es reserva **sempre amb el pagament per avançat** — és el que diu la FAQ
+(`/contacte/#pagament`). Dues opcions, la que li vagi millor:
+
+**Bizum** — el més ràpid, sense comissions.
+- Número: **687 836 757**
+- Amb el justificant n'hi ha prou.
+
+**Transferència bancària** — per a qui no té Bizum.
+- Cal donar-li l'**IBAN complet** al correu (no és publicat al web).
+- Que posi el seu nom al concepte.
+
+Què ha de dur el correu: **import total**, **data límit** per pagar (72 h abans de la
+sessió, o els dies que convingui) i que, en rebre el pagament, se li confirma la plaça.
+En rebre'l, actualitzar `docs/control-cursos.md` i el registre del val si n'hi ha.
+
+> **PayPal fora** (des del 2026-12-14): es va retirar com a opció de pagament per la
+> comissió. Només queda viu al **val-regal** (`/regala/`), que es cobra amb els botons
+> de PayPal.
 
 ---
 
@@ -104,11 +114,15 @@ Si l'import del val no cobreix el preu actual del taller, es cobra la diferènci
 
 ## 4. Reemborsaments
 
-PayPal permet fer devolucions des del tauler:
+Depèn de com s'hagi cobrat. Abans de tornar res, mirar la política de cancel·lació que
+hi ha publicada a `/contacte/#cancelacio`.
 
-1. paypal.com → **Activitat** → cerca la transacció
-2. **Reembossar** → selecciona import parcial o total
-3. L'import torna a la targeta/compte de l'alumne en 3-5 dies hàbils
+- **Bizum** → des del mateix mòbil, al contacte amb què es va rebre (o tornant-li el
+  Bizum si n'has de demanar el número).
+- **Transferència** → fer una transferència de tornada al compte d'origen amb el
+  concepte «devolució [taller] [data]».
+- **Val-regal pagat amb PayPal** → paypal.com → **Activitat** → cerca la transacció →
+  **Reembossar** → import parcial o total (torna a la targeta/compte en 3-5 dies hàbils).
 
 ---
 
