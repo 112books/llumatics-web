@@ -10,6 +10,7 @@ location: "Cameras & Films, Barcelona"
 organizer: "Cameras & Films"
 duration: "3 horas"
 price: 55
+valid_from: "2026-11-05"
 max_places: 10
 status: "active"
 draft: false

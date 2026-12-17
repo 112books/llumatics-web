@@ -355,32 +355,147 @@
 
 {{/* JSON-LD — Event (entrada d'agenda). L'agenda té dates, horaris i preus reals i
      no tenia cap schema: una consulta del tipus "quan és el proper taller?" no
-     podia obtenir res estructurat. */}}
+     podia obtenir res estructurat.
+
+     Search Console (des. 2026) hi marcava 4 camps no greus a faltar, tots
+     resolts aquí amb dades que ja són al repositori:
+       · image            — la portada de la fitxa del taller enllaçat (course_ref)
+       · performer        — el professor (Person del @graph); .Params.performer el sobreescriu
+       · endDate          — time_end; si no n'hi ha, time_start + .Params.duration;
+                            si l'entrada no porta hores, la data sola (dia sencer),
+                            que és el que demana Google quan no se sap l'hora
+       · offers.validFrom — data d'obertura de reserves (.Params.valid_from)
+     A més, els llocs externs (Cameras & Films) porten adreça: Google exigeix
+     location.address i abans només hi havia el nom del lloc. */}}
 {{ if and (eq .Type "agenda") .IsPage }}
+{{/* La data de l'esdeveniment és .Date; si una traducció no la porta (n'hi havia
+     dues d'ES/EN sense `date`), es fa servir date_start perquè no es quedi sense
+     schema. */}}
 {{- $d := .Date -}}
+{{- if not $d -}}
+  {{- with .Params.date_start }}{{ $d = (. | time.AsTime) }}{{ end -}}
+{{- end -}}
 {{- if $d -}}
-{{- $isPast := lt ($d.Unix) (now.Unix) -}}
+{{- $page := . -}}
+{{- $tz := "Europe/Madrid" -}}
 {{- $locName := .Params.location | default "Llumàtics — Nau Bostik, La Sagrera, Barcelona" -}}
-{{- $loc := cond (or (strings.Contains $locName "Nau Bostik") (strings.Contains $locName "Llumàtics")) $napPlace (dict `@type` "Place" "name" $locName) -}}
+{{- $loc := $napPlace -}}
+{{- if not (or (strings.Contains $locName "Nau Bostik") (strings.Contains $locName "Llumàtics")) -}}
+  {{- if strings.Contains $locName "Cameras" -}}
+    {{- $loc = dict
+          `@type` "Place"
+          "name" "Cameras & Films"
+          "address" (dict
+            `@type` "PostalAddress"
+            "streetAddress" "Carrer d'en Rosic 3"
+            "addressLocality" "Barcelona"
+            "addressRegion" "Catalunya"
+            "postalCode" "08001"
+            "addressCountry" "ES") -}}
+  {{- else -}}
+    {{/* Lloc sense adreça coneguda (p. ex. el Festival de Blues): Google exigeix
+         location.address, i amb el nom de la ciutat n'hi ha prou quan
+         l'esdeveniment no té un lloc fix. */}}
+    {{- $loc = dict
+          `@type` "Place"
+          "name" $locName
+          "address" (dict
+            `@type` "PostalAddress"
+            "addressLocality" "Barcelona"
+            "addressRegion" "Catalunya"
+            "addressCountry" "ES") -}}
+  {{- end -}}
+{{- end -}}
+
+{{/* Dates: dia d'inici, dia de fi (date_end si n'hi ha) i hores.
+     Amb hora → DateTime amb fus horari (Europe/Madrid); sense hora → data sola. */}}
+{{- $dayStart := $d.Format "2006-01-02" -}}
+{{- $dayEnd := $dayStart -}}
+{{- with .Params.date_end }}{{ $dayEnd = (. | time.Format "2006-01-02") }}{{ end -}}
+{{- $startAt := false -}}
+{{- $startDate := $dayStart -}}
+{{- with .Params.time_start -}}
+  {{- $startAt = time.AsTime (printf "%sT%s:00" $dayStart .) $tz -}}
+  {{- $startDate = $startAt.Format "2006-01-02T15:04:05Z07:00" -}}
+{{- end -}}
+{{- $endAt := false -}}
+{{- with .Params.time_end -}}
+  {{- $endAt = time.AsTime (printf "%sT%s:00" $dayEnd .) $tz -}}
+{{- else -}}
+  {{- if and $startAt .Params.duration -}}
+    {{- with findRE "[0-9]+([.,][0-9]+)?" (printf "%v" .Params.duration) -}}
+      {{- $endAt = $startAt.Add (time.ParseDuration (printf "%sh" (replace (index . 0) "," "."))) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $endDate := $dayEnd -}}
+{{- if $endAt }}{{ $endDate = $endAt.Format "2006-01-02T15:04:05Z07:00" }}{{ end -}}
+
+{{- $status := .Params.status | default "active" -}}
+{{- $isPast := lt $d.Unix now.Unix -}}
+{{- if $endAt }}{{ $isPast = lt $endAt.Unix now.Unix }}{{ end -}}
+{{- $eventStatus := "https://schema.org/EventScheduled" -}}
+{{- if $isPast }}{{ $eventStatus = "https://schema.org/EventCompleted" }}{{ end -}}
+{{- if eq $status "cancelled" }}{{ $eventStatus = "https://schema.org/EventCancelled" }}{{ end -}}
+
+{{/* Fitxa del taller enllaçat (course_ref): d'aquí surten la imatge i, si
+     l'entrada no porta description, el lead del taller. */}}
+{{- $taller := false -}}
+{{- with .Params.course_ref -}}
+  {{- with site.GetPage (printf "/tallers/%s" .) }}{{ $taller = . }}{{ end -}}
+{{- end -}}
+{{- $img := "" -}}
+{{- with .Params.image }}{{ $img = . }}{{ end -}}
+{{- if not $img -}}
+  {{- with $taller }}{{ with .Params.image }}{{ $img = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- if not $img }}{{ $img = site.Params.defaultOgImage | default "/images/tallers/revelat-bn.jpg" }}{{ end -}}
+
+{{/* Performer: el professor (la mateixa Person del @graph, però amb el nom
+     en línia perquè el validador no hagi de resoldre la referència entre dos
+     blocs JSON-LD). .Params.performer el sobreescriu si un dia hi ha un altre
+     docent. */}}
+{{- $performer := dict `@type` "Person" `@id` $personID "name" (index $founder "name") -}}
+{{- with .Params.performer }}{{ $performer = dict `@type` "Person" "name" . }}{{ end -}}
+
 {{- $event := dict
       `@context` "https://schema.org"
       `@type` "Event"
       `@id` (printf "%s#event" .Permalink)
       "name" .Title
-      "startDate" (printf "%sT%s:00" ($d.Format "2006-01-02") (.Params.time_start | default "10:00"))
-      "eventStatus" (cond $isPast "https://schema.org/EventCompleted" "https://schema.org/EventScheduled")
+      "startDate" $startDate
+      "endDate" $endDate
+      "eventStatus" $eventStatus
       "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
       "inLanguage" .Language.Lang
       "url" .Permalink
+      "image" (slice ($img | absURL))
+      "performer" $performer
       "organizer" (dict `@id` $orgID)
       "location" $loc
       -}}
-{{- with .Params.time_end }}{{ $event = merge $event (dict "endTime" (printf "%s:00" .)) }}{{ end }}
-{{- $eventDesc := "" -}}
-{{- with .Params.organizer }}{{ $eventDesc = . }}{{ end }}
-{{- with .Description }}{{ $eventDesc = cond (ne $eventDesc "") (printf "%s. %s" $eventDesc .) . }}{{ end }}
+{{/* Descripció: la de l'entrada; si no en porta (entrades antigues), el lead de
+     la fitxa del taller. Abans s'hi anteposava el nom de l'organitzador, que ja
+     viatja al camp organizer i que a la descripció hi sobrava. */}}
+{{- $eventDesc := .Description -}}
+{{- if not $eventDesc -}}
+  {{/* Les entrades antigues de l'agenda no porten description: el lead de la
+       fitxa del taller en fa de descripció de l'esdeveniment. */}}
+  {{- with $taller }}{{ with .Params.lead }}{{ $eventDesc = (. | plainify) }}{{ end }}{{ end -}}
+{{- end -}}
 {{- with $eventDesc }}{{ $event = merge $event (dict "description" .) }}{{ end }}
-{{- with .Params.price }}{{ $event = merge $event (dict "offers" (dict `@type` "Offer" "price" (string .) "priceCurrency" "EUR" "availability" (cond $isPast "https://schema.org/SoldOut" "https://schema.org/InStock") "url" $.Permalink)) }}{{ end }}
+{{- with .Params.price -}}
+  {{- $offer := dict
+        `@type` "Offer"
+        "price" (string .)
+        "priceCurrency" "EUR"
+        "availability" (cond (or $isPast (eq $status "cancelled")) "https://schema.org/SoldOut" "https://schema.org/InStock")
+        "url" ($page.Params.purchase_url | default $page.Permalink) -}}
+  {{- with $page.Params.valid_from -}}
+    {{- $offer = merge $offer (dict "validFrom" ((time.AsTime . $tz).Format "2006-01-02T15:04:05Z07:00")) -}}
+  {{- end -}}
+  {{- $event = merge $event (dict "offers" $offer) -}}
+{{- end -}}
 {{- with .Params.max_places }}{{ $event = merge $event (dict "maximumAttendeeCapacity" .) }}{{ end }}
 <script type="application/ld+json">{{ $event | jsonify (dict "indent" "  ") | safeJS }}</script>
 {{- end }}

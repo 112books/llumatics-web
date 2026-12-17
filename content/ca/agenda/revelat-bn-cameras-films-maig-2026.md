@@ -9,6 +9,7 @@ location: "Cameras & Films, Barcelona"
 organizer: "Cameras & Films"
 duration: "3 hores"
 price: 55
+valid_from: "2026-04-19"
 max_places: 10
 status: "active"
 purchase_url: "https://checkout.square.site/merchant/MLC52XMRN5SZQ/checkout/TK535MZ74MNITA2WNXEODJQY"

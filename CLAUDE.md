@@ -244,22 +244,29 @@ python3 scripts/generate-doc-pdf.py --name "Nom Alumne"               # còpia n
 ```yaml
 ---
 title: ""
-course_ref: ""            # slug del taller relacionat
+course_ref: ""            # slug del taller relacionat (dona imatge i descripció al schema)
 date_start: "2026-05-10"
-date_end: ""              # opcional
+date: "2026-05-10"        # la data de l'esdeveniment (el schema Event la llegeix)
+date_end: ""              # opcional: sessions de més d'un dia
 time_start: "10:00"
-time_end: "14:00"
-lloc: "Llumàtics — Nau Bostik, La Sagrera, Barcelona"
-durada_hores: 0
-preu_1: 0
-preu_2: 0
-preu_3: 0
-preu_4: 0
+time_end: "14:00"         # si falta, es calcula amb duration; sense hores, dia sencer
+duration: "3 hores"       # text lliure; el schema en treu les hores si falta time_end
+location: "Llumàtics — Nau Bostik, La Sagrera, Barcelona"
+description: ""           # 1-2 frases; si falta, el schema agafa el lead del taller
+price: 50                 # € per persona (impostos inclosos)
+valid_from: "2026-05-01"  # data d'obertura de reserves → offers.validFrom del schema
 max_places: 4
-status: "active"          # active | full | soon | cancelled
+status: "active"          # active | full | soon | cancelled | past
 draft: false
 ---
 ```
+
+> **Schema Event (Search Console, des. 2026).** Cada entrada d'agenda emet un `Event`
+> a `head.html` amb `image` (la portada del taller de `course_ref`), `performer`
+> (la Person del `@graph`; `.Params.performer` el sobreescriu si un taller el porta
+> un altre docent), `endDate` i `offers.validFrom`. Els llocs externs porten adreça
+> pròpia (Cameras & Films, carrer d'en Rosic 3) i, si el lloc és genèric, la ciutat.
+> Les dates amb hora surten amb fus horari (`Europe/Madrid`).
 
 ---
 
@@ -460,6 +467,18 @@ python3 scripts/generate-thumbs.py
 > **Nota (2026-11-17).** El **butlletí s'ha retirat del web** i el proveïdor extern associat també:
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
+
+### 2026-12-17 — Search Console: dades estructurades de l'Event completes
+
+- **Avís de Search Console (4 problemes no greus a «Dades estructurades de Esdeveniments»)** — faltaven `performer`, `offers.validFrom`, `endDate` i `image` a les 96 pàgines d'agenda (CA/ES/EN). Tots quatre s'omplen ara a `themes/llumatics/layouts/partials/head.html` amb dades que ja eren al repositori:
+  - **`image`** — la portada de la fitxa del taller de `course_ref` (totes les entrades en resolen una); si no n'hi hagués, `defaultOgImage`.
+  - **`performer`** — la Person del `@graph` (Joan Linux Martínez), amb el nom en línia perquè el validador no hagi de resoldre la referència entre dos blocs JSON-LD. `.Params.performer` el sobreescriu si un taller el porta un altre docent.
+  - **`endDate`** — `time_end`; si falta, `time_start` + `duration`; si l'entrada no porta hores (les 68 antigues), **data sola** a `startDate` i `endDate`, que és el que demana Google quan l'hora no es coneix. Les dates amb hora surten amb fus horari `Europe/Madrid` (`time.AsTime … "Europe/Madrid"`), com recomana Google.
+  - **`offers.validFrom`** — `.Params.valid_from` nou: data d'obertura de reserves. **Retroactiu** a les 25 entrades amb `price` (data en què el fitxer es va afegir al repo, treta de `git log --diff-filter=A`: 2026-12-15 per al film swap, 2026-11-05 per a les postals, etc.).
+- **De pas, tres millores del mateix schema** — (1) el lloc extern **Cameras & Films** porta adreça (carrer d'en Rosic 3, 08001 Barcelona) i els llocs genèrics (Festival de Blues) la ciutat, perquè Google exigeix `location.address`; (2) les entrades antigues sense `description` fan servir el **lead** de la fitxa del taller, i la descripció ja no arrenca amb el nom de l'organitzador; (3) `eventStatus` passa a `EventCancelled` amb `status: cancelled`, i l'isPast mira l'hora de fi quan n'hi ha.
+- **Bug menor corregit** — les agendes ES/EN `revelat-bn-cameras-films-maig-2026.md` no portaven `date` i es quedaven sense cap schema; afegit el camp i, a la plantilla, `date_start` com a reserva.
+- **Verificat** — `hugo --minify` net (CA 545 / ES 441 / EN 449); 96 pàgines d'agenda amb `Event` complet (script de comprovació: cap camp a faltar, formats ISO i imatges absolutes) i 0 errors de parseig als 1.054 HTML del lloc (Course 102, FAQPage 97, Event 96, BlogPosting 91, Product 3).
+- **Pendent (manual)** — a Search Console, obrir **Dades estructurades → Esdeveniments** i clicar **Valida la correcció** un cop el desplegament sigui en directe.
 
 ### 2026-12-16 — Pop-up del Film Swap, política de devolució (opció A) i PayPal fora del manual
 

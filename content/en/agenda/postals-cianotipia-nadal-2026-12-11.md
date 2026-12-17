@@ -9,6 +9,7 @@ time_end: "21:00"
 location: "Llumàtics — Nau Bostik, La Sagrera, Barcelona"
 duration: "3 hours"
 price: 55
+valid_from: "2026-11-05"
 max_places: 4
 purchase_url: "https://llumatics.com/contacte/?taller=postals-cianotipia-nadal#formulari"
 cta_label: "Sign me up"
