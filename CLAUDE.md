@@ -468,6 +468,14 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-19 — Consulta web d'Òscar Javierre: regal creatiu (val-regal i Film Swap)
+
+- **Consulta rebuda** pel formulari de contacte (`Tipus: consulta-general`, idioma ca, 1 alumne) — **Òscar Javierre** (`oscar.javierre@gmail.com`) vol **regalar** a la seva noia alguna cosa «especial, creativa»: ella fa molt bones fotos amb l'iPhone (mirada, color, intenció) i fa temps va fer coses d'analògica. No vol un curs convencional.
+- **Resposta enviada el 2026-12-19** — `docs/correu/2026-12-19-oscar-javierre-val-regal.md`: s'aclareix d'entrada que **Llumàtics no fa formació de mòbil ni digital** (reconduït a «mirada» + processos), i després es donen (1) el **val-regal** de `/regala/` (mínim 20 €, 6 mesos, imprimible, ella tria taller i data, quiz de 4 preguntes) i (2) cinc blocs de propostes: **Film Swap** (16/01/2027, 50 € + material A 10 € / B 30 €, 8 places, **cal càmera pròpia de 35 mm**), processos sense càmera (fotogrames amb cianotípia 120 € · cianotípia 420 € · fotografia estenopeica 220 €), laboratori com a joc (caffenol 170 € · wineol/guinneol 120 €), mirada (tutoria 120 € · retrat amb Holga 220 €) i **Retrat en gran format** (30/01/2027, 55 €, 10 places, Cameras & Films).
+- **Matís de preus explicat al correu** — els tallers de 4 h **per a una sola persona són 220 €** (privats, sota demanda); els barats (50–55 €) són els col·lectius amb data publicada. Gairebé tot funciona sota demanda, i per això el val-regal hi encaixa.
+- **Decisió de Joan (19/12)** — el **val-regal es queda amb PayPal** a `/regala/` (compra impulsiva); no s'ofereix Bizum ni transferència llevat que ho demani.
+- **Pendent** — resposta d'Òscar; si compra un val, comprovar l'alta a `/admin/vals.php` i apuntar-la a `docs/control-cursos.md` (secció «Vals-regal»).
+
 ### 2026-12-17 — Search Console: dades estructurades de l'Event completes
 
 - **Avís de Search Console (4 problemes no greus a «Dades estructurades de Esdeveniments»)** — faltaven `performer`, `offers.validFrom`, `endDate` i `image` a les 96 pàgines d'agenda (CA/ES/EN). Tots quatre s'omplen ara a `themes/llumatics/layouts/partials/head.html` amb dades que ja eren al repositori:

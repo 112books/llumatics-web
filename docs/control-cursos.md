@@ -130,4 +130,5 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 - [x] Netejar el PayPal del manual `docs/manuals/operacions-pagaments.md` (secció 1),
       que ja no és una opció de pagament — **fet el 2026-12-16**: Bizum o transferència
       (i també els reemborsaments). PayPal queda només al val-regal.
+- [ ] **Òscar Javierre (consulta web, 2026-12-19)** — vol regalar alguna cosa creativa a la seva noia; resposta enviada el 19/12 (`docs/correu/2026-12-19-oscar-javierre-val-regal.md`). Si compra un **val-regal**: comprovar l'alta a `/admin/vals.php` i apuntar-la a la taula de «Vals-regal» d'aquest fitxer. Si tria un taller amb data (Film Swap 16/01/2027), confirmar plaça i càmera de 35 mm pròpia; si en tria un de sota demanda, pactar dia.
 
