@@ -93,16 +93,20 @@ function norm_items(array $items, string $name_field): array {
 }
 
 // ── Fetch ────────────────────────────────────────────────────────────────────
-$end         = date('Y-m-d');
+$end         = date('Y-m-d', strtotime('+1 day')); // GoatCounter: end es exclusiu -> +1 per incloure avui
 $start       = date('Y-m-d', strtotime('-365 days'));
-$base_params = ['start' => $start, 'end' => $end, 'limit' => 200];
+// /stats/total NO accepta 'limit' (retorna 400): es l'unica font del total i de la
+// serie diaria. /stats/hits mai no retorna mes de 100 pagines.
+$base_params = ['start' => $start, 'end' => $end];
+$hits_params = $base_params + ['limit' => 100];
 
-$hits_raw = gc_fetch('/stats/hits',      $base_params); usleep(400000);
+$hits_raw  = gc_fetch('/stats/hits',     $hits_params); usleep(400000);
+$total_raw = gc_fetch('/stats/total',    $base_params); usleep(400000);
 $refs_raw = gc_fetch('/stats/toprefs',   array_merge($base_params, ['limit' => 20])); usleep(400000);
 $brow_raw = gc_fetch('/stats/browsers',  array_merge($base_params, ['limit' => 10])); usleep(400000);
 $sys_raw  = gc_fetch('/stats/systems',   array_merge($base_params, ['limit' => 10])); usleep(400000);
 $size_raw = gc_fetch('/stats/sizes',     array_merge($base_params, ['limit' => 10])); usleep(400000);
-$camp_raw = gc_fetch('/stats/campaigns', $base_params); usleep(400000);
+$camp_raw = gc_fetch('/stats/campaigns', array_merge($base_params, ['limit' => 200])); usleep(400000);
 $loc_raw  = gc_fetch('/stats/locations', array_merge($base_params, ['limit' => 20]));
 
 // ── Processa hits ─────────────────────────────────────────────────────────────
@@ -150,6 +154,29 @@ usort($hits_list, fn($a, $b) => $b['count'] - $a['count']);
 $hbd_arr = [];
 foreach ($hits_by_day as $date => $count) {
     $hbd_arr[] = ['date' => $date, 'count' => $count];
+}
+
+// Total i serie diaria reals de /stats/total: /stats/hits nomes retorna les 100
+// pagines mes visitades i la seva suma queda curta (2662 en lloc de 3146).
+if (isset($total_raw['total'])) {
+    $total = (int)$total_raw['total'];
+    $days_total = [];
+    foreach (($total_raw['stats'] ?? []) as $st) {
+        $d = substr((string)($st['day'] ?? ''), 0, 10);
+        if (strlen($d) === 10) $days_total[$d] = (int)($st['daily'] ?? 0);
+    }
+    if ($days_total) {
+        ksort($days_total);
+        $today_str = date('Y-m-d');
+        $first = null;
+        foreach ($days_total as $d => $c) { if ($c > 0) { $first = $d; break; } }
+        $hbd_arr = [];
+        foreach ($days_total as $d => $c) {
+            if ($d > $today_str) continue;
+            if ($first === null || $d < $first) continue;
+            $hbd_arr[] = ['date' => $d, 'count' => $c];
+        }
+    }
 }
 
 // ── Processa refs ─────────────────────────────────────────────────────────────
@@ -211,6 +238,9 @@ $output = [
     'period'       => ['start' => $start, 'end' => $end],
     'total'        => $total,
     'total_unique' => $total_unique,
+    // /stats/hits retorna com a maxim 100 pagines: si n'arriben 100, els
+    // agregats per pagina/seccio/idioma queden curts.
+    'paths_capped' => count($hits_list) >= 100,
     'hits_by_day'  => $hbd_arr,
     'hits'         => array_slice($hits_list, 0, 300),
     'campaigns'    => $camp,
