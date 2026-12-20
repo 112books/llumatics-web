@@ -468,6 +468,15 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-20 — Tancament de sessió: dues consultes respostes, avís antic del val-regal fora, Guinneol sense tocar
+
+- **Dos correus de contacte resolts i enviats** (19/12): **Òscar Javierre** (vol regalar alguna cosa creativa a la seva noia; `docs/correu/2026-12-19-oscar-javierre-val-regal.md`) i **Adele Gussenhoven** (vol un **val-regal per a Guinneol**; `docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`). Tots dos amb les dades verificades al repo i el seguiment apuntat a `docs/control-cursos.md`.
+- **Retirat l'avís antic del quiz del val-regal** (CA/ES/EN) — «El sistema de pagament en línia està en preparació… ho gestionem a mà en menys de 24 h» contradeia el PayPal que ja funciona. Commit `01a0c714f`; verificat en directe i amb navegador headless (vegeu l'entrada del 19/12 tarda).
+- **Decisió: el val-regal es queda amb PayPal** (compra impulsiva); no s'ofereix Bizum ni transferència llevat que es demani.
+- **Guinneol es deixa tal com és (2 h, 120 €)** — hauria de ser de 3 h (170 / 97 / 73 / 61 € amb la fórmula, com Caffenol), però no es canvia: Adele el vol regalar i quedaria lleig. Es va plantejar fer-ho en una setmana i **es descarta** (20/12): queda **sense tocar i sense data prevista**, amb la recepta del canvi anotada a `docs/control-cursos.md`.
+- **No s'ha tocat** `static/admin/fetch-analytics.php` ni `static/admin/index.html`: són canvis locals d'una **sessió paral·lela** sobre el control de visites (KPI de mitjana per dia), i queden sense cometre.
+- **Sincronització** — `develop` i `main` alineats amb GitHub; deploys verds; arbre net tret dels dos fitxers de la sessió paral·lela. Control horari del 19–20/12 a `.taques/` i `.taques-central/`.
+
 ### 2026-12-19 (tarda) — Consulta d'Adele Gussenhoven (val-regal per a Guinneol) i fora l'avís antic del pagament en línia
 
 - **Consulta rebuda** pel formulari (`Tipus: sol·licitar-taller`, taller «Guinneol: develop with Guinness», 1 alumne, idioma **en**) — **Adele Gussenhoven** (`danse.adele@gmail.com`) pregunta si pot **comprar el val-regal del taller des del web**.
