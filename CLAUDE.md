@@ -475,7 +475,8 @@ python3 scripts/generate-thumbs.py
 - **Decisió: el val-regal es queda amb PayPal** (compra impulsiva); no s'ofereix Bizum ni transferència llevat que es demani.
 - **Guinneol es deixa tal com és (2 h, 120 €)** — hauria de ser de 3 h (170 / 97 / 73 / 61 € amb la fórmula, com Caffenol), però no es canvia: Adele el vol regalar i quedaria lleig. Es va plantejar fer-ho en una setmana i **es descarta** (20/12): queda **sense tocar i sense data prevista**, amb la recepta del canvi anotada a `docs/control-cursos.md`.
 - **No s'ha tocat** `static/admin/fetch-analytics.php` ni `static/admin/index.html`: són canvis locals d'una **sessió paral·lela** sobre el control de visites (KPI de mitjana per dia), i queden sense cometre.
-- **Sincronització** — `develop` i `main` alineats amb GitHub; deploys verds; arbre net tret dels dos fitxers de la sessió paral·lela. Control horari del 19–20/12 a `.taques/` i `.taques-central/`.
+- **Sincronització** — `develop` i `main` alineats amb GitHub (commit `e38987488`); deploys verds; arbre net. Control horari del 19–20/12 a `.taques/` i `.taques-central/`.
+- **Incident del desplegament (20/12, 19:52–20:00)** — **Deploy → Producció `50665752207` va fallar dues vegades** al pas *Setup SSH* (`ssh-keyscan -H $VPS_HOST` surt amb codi 1; el build de Hugo sí que passava). És **transitori**, com el del 16/12: el tercer intent (re-run) va passar sencer, amb *Deploy via rsync* inclòs. El push va arrossegar també el commit de la sessió paral·lela `f6f8060fa` (*«el dashboard d'estadístiques sumava només les 100 pàgines principals»*, `static/admin/*`). **Nota:** `admin/` està exclòs del rsync del workflow, així que els canvis de `static/admin/` **no arriben al VPS pel desplegament**: s'han de pujar a mà. Comprovat en directe després del re-run: portada, `/en/regala/` i `/tallers/guinneol/` a 200.
 
 ### 2026-12-19 (tarda) — Consulta d'Adele Gussenhoven (val-regal per a Guinneol) i fora l'avís antic del pagament en línia
 
