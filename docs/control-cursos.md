@@ -131,4 +131,5 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
       que ja no és una opció de pagament — **fet el 2026-12-16**: Bizum o transferència
       (i també els reemborsaments). PayPal queda només al val-regal.
 - [ ] **Òscar Javierre (consulta web, 2026-12-19)** — vol regalar alguna cosa creativa a la seva noia; resposta enviada el 19/12 (`docs/correu/2026-12-19-oscar-javierre-val-regal.md`). Si compra un **val-regal**: comprovar l'alta a `/admin/vals.php` i apuntar-la a la taula de «Vals-regal» d'aquest fitxer. Si tria un taller amb data (Film Swap 16/01/2027), confirmar plaça i càmera de 35 mm pròpia; si en tria un de sota demanda, pactar dia.
+- [ ] **Adele Gussenhoven (consulta web, 2026-12-19)** — vol **val-regal per al taller Guinneol** (2 h, 120 € 1 persona); resposta enviada el 19/12 amb el flux de `/en/regala/` (`docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`). Si compra el val: comprovar l'alta a `/admin/vals.php` i apuntar-la a la taula de «Vals-regal». Si el demana a mà, emetre'l i passar-li el codi. Si vol fer el taller, pactar dia (Guinneol és sota demanda).
 

@@ -468,6 +468,14 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-19 (tarda) — Consulta d'Adele Gussenhoven (val-regal per a Guinneol) i fora l'avís antic del pagament en línia
+
+- **Consulta rebuda** pel formulari (`Tipus: sol·licitar-taller`, taller «Guinneol: develop with Guinness», 1 alumne, idioma **en**) — **Adele Gussenhoven** (`danse.adele@gmail.com`) pregunta si pot **comprar el val-regal del taller des del web**.
+- **Verificat** — el flux del val-regal funciona de cap a cap: `/en/regala/` (200) amb PayPal actiu i `POST /form-handler.php` → `vals.db` + correus. El quiz de 2 preguntes recomana tallers i el botó *Gift this workshop* **preomple taller i `preu_1`**. **Guinneol** surt a la branca *analogue photographer looking for a new challenge* → *making their own developer from scratch`* (amb `reveladors-artesanals` i `copies-beers-developer`), a **120 €** per a 1 persona.
+- **Resposta enviada el 2026-12-19** (EN) — `docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`: com es compra el val (import des de 20 €, imprimible, 6 mesos, el destinatari tria taller i data), la branca del quiz per arribar a Guinneol, els preus (120 / 68 / 51 / 43 €) i que el taller és 2 h, sota demanda i de nivell intermedi.
+- **Avís antic retirat del quiz del val-regal** (CA/ES/EN) — el resultat del quiz mostrava *«El sistema de pagament en línia està en preparació… ho gestionem a mà en menys de 24 h»*, que contradeia el PayPal que ja funciona: fora el bloc `.gift-wip-notice` de `themes/llumatics/assets/js/main.js`, el seu CSS a `main.css`, les 3 claus `gift_quiz_wip_*` dels tres `i18n` i l'URL `gift_quiz_wip_link_url` de `partials/js-i18n.html`.
+- **Verificat** — `hugo --minify` net (CA 545 / ES 441 / EN 449); cap rastre del text antic al `public/`; recorregut del quiz en navegador headless a `/regala/` i `/en/regala/`: surt la targeta de Guinneol (`Des de 120€ per persona` / `Guinneol: develop with Guinness`), **0** `.gift-wip-notice`, el botó obre el formulari amb el taller i l'import preomplerts (120) i cap error de consola ni petició fallida.
+
 ### 2026-12-19 — Consulta web d'Òscar Javierre: regal creatiu (val-regal i Film Swap)
 
 - **Consulta rebuda** pel formulari de contacte (`Tipus: consulta-general`, idioma ca, 1 alumne) — **Òscar Javierre** (`oscar.javierre@gmail.com`) vol **regalar** a la seva noia alguna cosa «especial, creativa»: ella fa molt bones fotos amb l'iPhone (mirada, color, intenció) i fa temps va fer coses d'analògica. No vol un curs convencional.

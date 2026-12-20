@@ -3391,19 +3391,6 @@ a.recorregut-stop__name:hover {
 }
 .gift-restart:hover { color: var(--color-text); }
 
-.gift-wip-notice {
-  margin-top: var(--space-8);
-  padding: var(--space-4) var(--space-6);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: color-mix(in srgb, var(--color-accent) 8%, transparent);
-  text-align: center;
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-}
-.gift-wip-notice p { margin: 0 0 var(--space-1); }
-.gift-wip-notice a { color: var(--color-accent-dark); }
-
 /* Preview del val */
 .gift-preview-section { text-align: center; border-top: 1px solid var(--color-border); padding-top: var(--space-12); }
 .gift-info { font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-4); max-width: 400px; margin-left: auto; margin-right: auto; }
