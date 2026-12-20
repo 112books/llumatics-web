@@ -316,11 +316,6 @@ if (contactForm) {
 
       html += '</div>';
       html += '<button class="gift-restart">' + T('gift_quiz_restart') + '</button>';
-      html += '<div class="gift-wip-notice">'
-        + '<p>⚠️ ' + T('gift_quiz_wip_title') + '</p>'
-        + '<p>' + T('gift_quiz_wip_text').replace('{link}',
-             '<a href="' + T('gift_quiz_wip_link_url') + '">' + T('gift_quiz_wip_link') + '</a>') + '</p>'
-        + '</div>';
       giftResult.innerHTML = html;
 
       giftResult.querySelector('.gift-restart').addEventListener('click', function() {
