@@ -1,6 +1,6 @@
 <?php
 session_start();
-define('ADMIN_PASSWORD', 'LinuxBCN2026');
+require dirname(__DIR__, 2) . '/.llumatics-secrets.php';   // ADMIN_PASSWORD
 require_once __DIR__ . '/config.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['pwd'])) {
