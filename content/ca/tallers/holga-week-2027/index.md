@@ -12,7 +12,7 @@ minim: 4
 sense_doc: true
 blocs: ["mig-format", "practica"]
 date: "2027-10-02"
-tags: ["flash", "formacions flash", "holga-week"]
+tags: ["flash", "formacions flash", "holga week"]
 draft: true
 ---
 

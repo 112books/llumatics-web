@@ -57,7 +57,7 @@ target: "Anyone who wants to photograph without controlling the result and work 
 continua_aprenent:
   - "revelat-bn"
   - "revelats-experimentals"
-tags: ["flash", "formacions flash", "film-swap", "double exposure"]
+tags: ["flash", "formacions flash", "film swap", "double exposure"]
 draft: false
 ---
 

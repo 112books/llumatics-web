@@ -57,7 +57,7 @@ target: "Qui vol fotografiar sense controlar el resultat i treballar en grup: el
 continua_aprenent:
   - "revelat-bn"
   - "revelats-experimentals"
-tags: ["flash", "formacions flash", "film-swap", "doble exposició"]
+tags: ["flash", "formacions flash", "film swap", "doble exposició"]
 draft: false
 ---
 
