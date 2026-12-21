@@ -15,7 +15,7 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 | Data | Hora | Taller | Alumne | Origen | Codi | Import | Estat |
 |------|------|--------|--------|--------|------|--------|-------|
 | 2026-11-23 | 10:00–14:00 | Taller d'iniciació a la fotografia analògica | Alejandra Céspedes Antolin · alejandracean@gmail.com | val-regal | LLM-2026-0X2ZB | 220 € | Programada |
-| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + Sara López | directe (Bizum) | — | 194 € (97 € × 2) | **Pagat** (Bizum rebut el 15/12) |
+| 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + Sara López | directe (Bizum) | — | 194 € (97 € × 2) | **Pagat** (Bizum rebut el 15/12) · **Fet** (sessió del 21/12) |
 
 ### Notes de la sessió del 21/12/2026
 
@@ -53,6 +53,15 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 - Material: `content/ca/privat/introduccio-al-positivat-doc.md` — l'accés
   (/tallers/introduccio-al-positivat/privat/) queda pendent d'enviar (el pagament ja
   és cobrat i la plaça confirmada).
+- **2026-12-21 — sessió feta** (17–20 h, Leo + Sara López).
+- **2026-12-21 — lliurament del material ENVIAT** (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`):
+  enllaç de la pàgina privada (`/tallers/introduccio-al-positivat/privat/`), els dos
+  PDF nominals adjunts (`leo-positivat-ca.pdf` i `sara-lopez-positivat-ca.pdf`) i
+  l'enllaç de la ressenya de Google (`https://g.page/r/CRWgnPBp1N1uEBM/review`).
+  Substitueix l'esborrany del 15/12 de la resposta del nom de l'acompanyant.
+- **2026-12-21 — PDFs nominals**: `pdf/alumnes/2026-12-21/leo-positivat-ca.pdf` i
+  `…/sara-lopez-positivat-ca.pdf` (8 p. cadascun, coberta «Preparat per a: …»),
+  generats amb `python3 scripts/generate-doc-pdf.py introduccio-al-positivat --lang ca --name "…" --out <tmp>`.
 
 ### Notes de la sessió del 23/11/2026
 
@@ -115,13 +124,17 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 - [x] **Sessió del 21/12**: correu de confirmació **enviat** el 2026-12-15
       (`docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`): pagament
       confirmat, adreça, accés trucant o per WhatsApp al 687 836 757 i què cal portar.
-- [ ] **Sessió del 21/12**: fer-los arribar l'accés al material
+- [x] **Sessió del 21/12**: fer-los arribar l'accés al material
       (/tallers/introduccio-al-positivat/privat/) **després** de la sessió, amb el
-      correu de lliurament i el PDF nominal — no es va incloure al correu de
-      confirmació perquè el material no s'envia mai abans del curs (`CLAUDE.md`).
+      correu de lliurament i el PDF nominal — **ENVIAT el 2026-12-21**
+      (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`): enllaç de la
+      pàgina privada, els dos PDF nominals adjunts (`pdf/alumnes/2026-12-21/`) i
+      l'enllaç de la ressenya de Google (`https://g.page/r/CRWgnPBp1N1uEBM/review`).
 - [x] **Sessió del 21/12**: apuntar el nom de l'acompanyant — **Sara López** (correu de Leo del 2026-12-15, 22:57). També confirma que **no cal factura**.
-- [ ] **Sessió del 21/12**: enviar la resposta a Leo — **esborrany fet**
-      (`docs/correu/2026-12-15-leo-positivat-resposta-nom.md`).
+- [x] **Sessió del 21/12**: resposta a Leo del nom de l'acompanyant — **superada** pel
+      correu de lliurament del 2026-12-21
+      (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`), que ja dona Sara
+      López per apuntada i el «sense factura» per confirmat.
 - [x] **Sessió del 21/12**: la factura queda descartada (Leo no en vol, confirmat el 2026-12-15).
 - [x] Decidir la política de devolució quan algú cancel·la sense ajornar — **fet el
       2026-12-16**: opció A publicada a la FAQ `/contacte/#cancelacio` i al manual

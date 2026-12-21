@@ -8,8 +8,12 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 set_time_limit(90);
 
+// Secrets fora del repo i fora del webroot (/home/llumatics/.llumatics-secrets.php):
+// GC_TOKEN (API de GoatCounter), ADMIN_TOKEN (refresc de la cache) i ADMIN_PASSWORD.
+require dirname(__DIR__, 2) . '/.llumatics-secrets.php';
+
 $token = trim($_GET['token'] ?? '');
-if ($token !== 'LinuxBCN2026') {
+if (!defined('ADMIN_TOKEN') || $token !== ADMIN_TOKEN) {
     http_response_code(403);
     echo json_encode(['error' => 'Accés denegat']);
     exit;
@@ -21,7 +25,6 @@ if (!function_exists('curl_init')) {
     exit;
 }
 
-define('GC_TOKEN',  '1ocyv2uxc6caw1toqjtd0pqw231vj8tb843vpx611u5b0wkzm7dn');
 define('GC_BASE',   'https://llumatics.goatcounter.com/api/v0');
 define('CACHE_FILE', __DIR__ . '/analytics-cache.json');
 
