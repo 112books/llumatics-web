@@ -37,6 +37,8 @@ Joan — Llumàtics · hola@llumatics.com · llumatics.com
 
 ## Seguiment
 
-- [ ] Enviar l'esborrany (resposta al fil de Leo del 15/12).
-- [ ] Fer arribar l'accés al material (`/tallers/introduccio-al-positivat/privat/`) **després** de la sessió, amb el correu de lliurament i el PDF nominal.
-- [ ] Marcar la sessió del 21/12 com a feta a `docs/control-cursos.md`.
+- [x] **Superat el 2026-12-21**: no s'envia sol; el correu de lliurament del material
+      (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`) ja dona **Sara
+      López** per apuntada i el «sense factura» per confirmat.
+- [x] Fer arribar l'accés al material (`/tallers/introduccio-al-positivat/privat/`) **després** de la sessió, amb el correu de lliurament i el PDF nominal — **esborrany fet el 2026-12-21**.
+- [x] Sessió del 21/12 marcada com a feta a `docs/control-cursos.md`.
