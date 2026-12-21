@@ -468,13 +468,13 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
-### 2026-12-21 — Sessió del positivat feta: lliurament del material a Leo amb l'enllaç de la ressenya de Google
+### 2026-12-21 — Sessió del positivat feta: material lliurat a Leo amb l'enllaç de la ressenya de Google
 
 - **Sessió del 21/12 (17–20 h) feta** — Leo (Lleonard Avalos) + Sara López, 194 € cobrats per Bizum el 15/12. Fila de `docs/control-cursos.md` marcada **Fet**.
-- **Esborrany del correu de lliurament** — `docs/correu/2026-12-21-leo-positivat-material-lliurament.md`: dona la documentació **després** del curs, com mana la regla de `CLAUDE.md`, amb (1) l'enllaç de la pàgina privada `/tallers/introduccio-al-positivat/privat/` (nom + correu → confirmació → doc amb el nom), (2) els dos PDF nominals adjunts i (3) l'enllaç de la **ressenya de Google** `https://g.page/r/CRWgnPBp1N1uEBM/review` (mateix valor que `googleReviewURL` de `hugo.toml`).
+- **Correu de lliurament ENVIAT el 2026-12-21** (amb els dos PDF adjunts) — `docs/correu/2026-12-21-leo-positivat-material-lliurament.md`: dona la documentació **després** del curs, com mana la regla de `CLAUDE.md`, amb (1) l'enllaç de la pàgina privada `/tallers/introduccio-al-positivat/privat/` (nom + correu → confirmació → doc amb el nom), (2) els dos PDF nominals adjunts i (3) l'enllaç de la **ressenya de Google** `https://g.page/r/CRWgnPBp1N1uEBM/review` (mateix valor que `googleReviewURL` de `hugo.toml`).
 - **PDFs nominals** — `pdf/alumnes/2026-12-21/leo-positivat-ca.pdf` i `…/sara-lopez-positivat-ca.pdf` (8 p. cadascun, «Preparat per a: …»), generats amb `python3 scripts/generate-doc-pdf.py introduccio-al-positivat --lang ca --name "…" --out <tmp>` i renomenats; la carpeta `pdf/` és local i a `.gitignore`.
 - **Superat l'esborrany del 15/12** (`docs/correu/2026-12-15-leo-positivat-resposta-nom.md`): el correu de lliurament ja dona Sara López per apuntada i el «sense factura» per confirmat. Seguiment actualitzat als tres fitxers de correu de Leo i a `docs/control-cursos.md`.
-- **Pendent** — enviar el correu amb els dos PDF adjunts; quan estigui enviat, marcar-ho a `docs/control-cursos.md`.
+- **Pendent** — res: el correu és enviat i `docs/control-cursos.md` ho recull (sessió **Fet**, lliurament **ENVIAT**). Si en Leo o la Sara deixen una ressenya a Google i se'n vol publicar alguna al web, va a `data/ressenyes.yaml` (mai inventar-ne).
 
 ### 2026-12-20 — Tancament de sessió: dues consultes respostes, avís antic del val-regal fora, Guinneol sense tocar
 

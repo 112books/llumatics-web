@@ -54,9 +54,9 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
   (/tallers/introduccio-al-positivat/privat/) queda pendent d'enviar (el pagament ja
   és cobrat i la plaça confirmada).
 - **2026-12-21 — sessió feta** (17–20 h, Leo + Sara López).
-- **2026-12-21 — lliurament del material (esborrany fet)**: esborrany del correu a
-  `docs/correu/2026-12-21-leo-positivat-material-lliurament.md` — enllaç de la pàgina
-  privada (`/tallers/introduccio-al-positivat/privat/`), els dos PDF nominals i
+- **2026-12-21 — lliurament del material ENVIAT** (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`):
+  enllaç de la pàgina privada (`/tallers/introduccio-al-positivat/privat/`), els dos
+  PDF nominals adjunts (`leo-positivat-ca.pdf` i `sara-lopez-positivat-ca.pdf`) i
   l'enllaç de la ressenya de Google (`https://g.page/r/CRWgnPBp1N1uEBM/review`).
   Substitueix l'esborrany del 15/12 de la resposta del nom de l'acompanyant.
 - **2026-12-21 — PDFs nominals**: `pdf/alumnes/2026-12-21/leo-positivat-ca.pdf` i
@@ -124,12 +124,12 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 - [x] **Sessió del 21/12**: correu de confirmació **enviat** el 2026-12-15
       (`docs/correu/2026-12-15-leo-positivat-pagament-confirmat.md`): pagament
       confirmat, adreça, accés trucant o per WhatsApp al 687 836 757 i què cal portar.
-- [ ] **Sessió del 21/12**: fer-los arribar l'accés al material
+- [x] **Sessió del 21/12**: fer-los arribar l'accés al material
       (/tallers/introduccio-al-positivat/privat/) **després** de la sessió, amb el
-      correu de lliurament i el PDF nominal — **esborrany fet el 2026-12-21**
+      correu de lliurament i el PDF nominal — **ENVIAT el 2026-12-21**
       (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`): enllaç de la
-      pàgina privada, els dos PDF nominals (`pdf/alumnes/2026-12-21/`) i l'enllaç de la
-      ressenya de Google. **Pendent d'enviar.**
+      pàgina privada, els dos PDF nominals adjunts (`pdf/alumnes/2026-12-21/`) i
+      l'enllaç de la ressenya de Google (`https://g.page/r/CRWgnPBp1N1uEBM/review`).
 - [x] **Sessió del 21/12**: apuntar el nom de l'acompanyant — **Sara López** (correu de Leo del 2026-12-15, 22:57). També confirma que **no cal factura**.
 - [x] **Sessió del 21/12**: resposta a Leo del nom de l'acompanyant — **superada** pel
       correu de lliurament del 2026-12-21

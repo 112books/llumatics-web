@@ -60,15 +60,15 @@ Fins dilluns!
 ## Seguiment
 
 - [x] Enviat el **2026-12-15**.
-- [ ] Fer arribar l'accés al material del taller
+- [x] Fer arribar l'accés al material del taller
       (`/tallers/introduccio-al-positivat/privat/`) **després** de la sessió del 21/12
-      (el material no s'envia mai abans del curs: `CLAUDE.md`) — **esborrany fet el
-      2026-12-21**: `docs/correu/2026-12-21-leo-positivat-material-lliurament.md`.
+      — **enviats el 2026-12-21** amb els dos PDF nominals
+      (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`).
 - [x] Apuntar el nom de l'acompanyant: **Sara López** (resposta de Leo del 2026-12-15, 22:57); ja és a `docs/control-cursos.md`.
 - [x] Factura: **no en volen** (confirmat per Leo el 2026-12-15).
-- [ ] Respondre a Leo — **esborrany fet** a `docs/correu/2026-12-15-leo-positivat-resposta-nom.md` (apuntat Sara López, sense factura, recordatori dels negatius).
+- [x] Respondre a Leo — **superat** pel correu de lliurament del 2026-12-21 (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`), que ja dona Sara López per apuntada i el «sense factura» per confirmat.
 - [x] Després de la sessió: correu de lliurament amb el PDF nominal i enllaç a la
-      ressenya de Google — **esborrany fet el 2026-12-21**
-      (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`), amb els PDF
-      nominals a `pdf/alumnes/2026-12-21/`. Pendent d'enviar.
+      ressenya de Google — **enviat el 2026-12-21**
+      (`docs/correu/2026-12-21-leo-positivat-material-lliurament.md`), amb els dos PDF
+      nominals a `pdf/alumnes/2026-12-21/`.
 - [x] Sessió marcada com a feta a `docs/control-cursos.md` el 2026-12-21.

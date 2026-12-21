@@ -1,6 +1,6 @@
 # Correu — Leo (lleonard.avalos@gmail.com) — lliurament del material del positivat
 
-**Data:** 2026-12-21 · **Estat:** **esborrany** (per enviar)
+**Data:** 2026-12-21 · **Estat:** **enviat** el 2026-12-21 (amb els dos PDF adjunts)
 **Tema:** lliurament de la documentació d'*Introducció al positivat*, després de la
 sessió del 21/12, amb l'enllaç de la ressenya de Google
 **Fil:** respon al fil del 15/12 (*Introducció al positivat — dilluns 21 de desembre*).
@@ -58,9 +58,11 @@ Joan — Llumàtics · hola@llumatics.com · llumatics.com
 
 ## Seguiment
 
-- [ ] Enviar el correu (resposta al fil de Leo del 15/12), amb els dos PDF adjunts.
+- [x] Enviat el **2026-12-21** (resposta al fil de Leo del 15/12), amb els dos PDF adjunts.
 - [x] Generar els PDF nominals el 2026-12-21 (un per alumne) — inclouen l'enllaç de
       ressenya a la pàgina final.
-- [ ] Marcar la sessió del 21/12 com a feta i el material com a lliurat a
-      `docs/control-cursos.md` (fet en aquesta sessió: pendent de confirmar l'enviament).
+- [x] Sessió del 21/12 marcada com a feta i material com a lliurat a
+      `docs/control-cursos.md`.
+- [ ] Si algú dels dos deixa una **ressenya a Google**: no cal fer res al repo; les
+      ressenyes que es vulguin publicar al web van a `data/ressenyes.yaml` (mai inventar-ne).
 - [ ] Si algun dia demana factura: no en volia (confirmat el 15/12).
