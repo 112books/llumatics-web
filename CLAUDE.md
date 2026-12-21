@@ -475,6 +475,9 @@ python3 scripts/generate-thumbs.py
 - **PDFs nominals** — `pdf/alumnes/2026-12-21/leo-positivat-ca.pdf` i `…/sara-lopez-positivat-ca.pdf` (8 p. cadascun, «Preparat per a: …»), generats amb `python3 scripts/generate-doc-pdf.py introduccio-al-positivat --lang ca --name "…" --out <tmp>` i renomenats; la carpeta `pdf/` és local i a `.gitignore`.
 - **Superat l'esborrany del 15/12** (`docs/correu/2026-12-15-leo-positivat-resposta-nom.md`): el correu de lliurament ja dona Sara López per apuntada i el «sense factura» per confirmat. Seguiment actualitzat als tres fitxers de correu de Leo i a `docs/control-cursos.md`.
 - **Pendent** — res: el correu és enviat i `docs/control-cursos.md` ho recull (sessió **Fet**, lliurament **ENVIAT**). Si en Leo o la Sara deixen una ressenya a Google i se'n vol publicar alguna al web, va a `data/ressenyes.yaml` (mai inventar-ne).
+- **Sincronització develop → main (21/12, 22:22)** — `main` estava un commit enrere: li faltaven `32da5aa27` (*«treu del repo els secrets de llumatics»*, token de GoatCounter i contrasenya d'admin, d'una sessió paral·lela), `71bcf1c54` i `706625a98` (lliurament del positivat). Fusionat amb `--no-ff` → `43559bd1d`, push a `main` i `develop` alineats al mateix commit.
+- **Deploy → Producció `50902307344` verd al primer intent** (25 s; *Setup SSH* i *Deploy via rsync* inclosos). En directe a 200: `/`, `/tallers/`, `/tallers/introduccio-al-positivat/` i `/privat/`, `/agenda/`, `/regala/` i `/en/regala/`.
+- **⚠️ Nota dels secrets** — el workflow exclou `admin/` i `form-handler.php` del rsync: el canvi de `static/admin/*.php` (`32da5aa27`) **no arriba sol al VPS** (ha de pujar-se a mà; el codi antic, amb els secrets en línia, continua funcionant-hi). Els secrets viuen a `/home/llumatics/.llumatics-secrets.php` (600), fora del repo i del webroot.
 
 ### 2026-12-20 — Tancament de sessió: dues consultes respostes, avís antic del val-regal fora, Guinneol sense tocar
 
