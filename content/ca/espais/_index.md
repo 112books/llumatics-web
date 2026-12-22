@@ -216,7 +216,7 @@ La biblioteca és accessible als alumnes durant els tallers. No és una bibliote
 
 ## Aplicacions útils {#aplicacions}
 
-Hem desenvolupat amb [LinuxBCN](https://linuxbcn.com/ca/) unes quantes eines web per a les tasques del laboratori i la fotografia estenopeica. Són gratuïtes, funcionen al navegador i no cal instal·lar res.
+Hem desenvolupat amb la col·laboració de [LinuxBCN](https://linuxbcn.com/ca/) unes quantes eines web per a les tasques del laboratori i la fotografia estenopeica. Són gratuïtes, funcionen al navegador i no cal instal·lar res.
 
 - **[Positivador](https://linuxbcn.com/ca/projectes/app-positivador/)** — per veure els negatius en positiu amb la càmera del mòbil abans de passar-los a paper.
 - **[Rellotge de laboratori](https://linuxbcn.com/ca/projectes/rellotge-laboratori/)** — rellotge de cambra fosca amb llum vermella, amb els temps de revelat ja posats; funciona sense internet i també en iPads vells.

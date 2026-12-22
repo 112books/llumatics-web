@@ -10,21 +10,21 @@ draft: false
 
 Al laboratori hi ha moments que demanen una eina petita i precisa: mirar un negatiu abans de passar-lo a paper, controlar el temps de cubeta sense encendre la llum blanca, calcular l'exposició d'una estenopeica sense fer números a mà.
 
-Per això hem desenvolupat **tres aplicacions web amb [LinuxBCN](https://linuxbcn.com/ca/)**: el **Positivador**, el **Rellotge de laboratori** i l'**Estenop**. Són gratuïtes, funcionen al navegador i no cal instal·lar res. No són cursos ni substitueixen res del que es fa a la cubeta: són eines.
+Per això hem desenvolupat, amb la col·laboració de [LinuxBCN](https://linuxbcn.com/ca/), **tres aplicacions web**: el **Positivador**, el **Rellotge de laboratori** i l'**Estenop**. Són gratuïtes, funcionen al navegador i no cal instal·lar res. No són cursos ni substitueixen res del que es fa a la cubeta: són eines.
 
-## Positivador {#positivador}
+## <img class="post-ico" src="/images/utilitats/positivador.svg" alt="" width="28" height="28"> Positivador {#positivador}
 
 El [Positivador](https://linuxbcn.com/ca/projectes/app-positivador/) fa servir la càmera del mòbil per invertir el negatiu i mostrar-lo en positiu a la pantalla, en temps real. La imatge es pot girar (el negatiu està voltejat), rotar i congelar per mirar-la amb calma; la versió pro, a més, la desa al dispositiu.
 
 Va bé abans de decidir una còpia: veus si el negatiu està subrevelat o sobrerevelat i quina densitat tens a les zones fosques.
 
-## Rellotge de laboratori {#rellotge-de-laboratori}
+## <img class="post-ico" src="/images/utilitats/rellotge-laboratori.png" alt="" width="28" height="28"> Rellotge de laboratori {#rellotge-de-laboratori}
 
 El [Rellotge de laboratori](https://linuxbcn.com/ca/projectes/rellotge-laboratori/) és un rellotge de cambra fosca que només fa servir **negre i vermell**, com la llum de seguretat, i que es pot baixar fins al 15 % de lluminositat perquè el paper no es vetlli. Les xifres són grosses (fins a 200 px) i els botons també, per encertar-los amb les mans humides.
 
 Porta els temps típics a 20 °C ja posats (revelat de paper RC 1 min, fibra 3 min…), cicles i alarma. Funciona **sense internet** i també en iPads vells: si tens una tauleta jubilada, encara pots fer-la servir. És [programari lliure](https://112books.github.io/rellotge-laboratori).
 
-## Estenop {#estenop}
+## <img class="post-ico" src="/images/utilitats/estenop.svg" alt="" width="28" height="28"> Estenop {#estenop}
 
 L'[Estenop](https://linuxbcn.com/ca/projectes/app-estenop/) és una calculadora d'exposició per a càmeres estenopeiques: fa el càlcul i la reciprocitat per a més de vint emulsions. Encara és en desenvolupament, però ja estalvia la taula i la regla de càlcul.
 
@@ -32,4 +32,4 @@ L'[Estenop](https://linuxbcn.com/ca/projectes/app-estenop/) és una calculadora 
 
 Les tres eines són a la pàgina d'[espais](/espais/#aplicacions), amb la resta de l'equipament del laboratori. Del Positivador ja en vam parlar quan el vam enllestir: [Positivador WebApp, una petita eina per ajudar-nos al laboratori](/blog/positivador-app/).
 
-Les hem fet amb [LinuxBCN](https://linuxbcn.com/ca/): ells hi han posat la programació, i nosaltres les proves a la cubeta.
+Les hem fet amb la col·laboració de [LinuxBCN](https://linuxbcn.com/ca/): ells hi han posat la programació, i nosaltres les proves a la cubeta.

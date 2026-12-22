@@ -106,7 +106,7 @@ La biblioteca es accesible a los alumnos durante los talleres. No es una bibliot
 
 ## Aplicaciones útiles {#aplicacions}
 
-Hemos desarrollado con [LinuxBCN](https://linuxbcn.com/ca/) varias herramientas web para las tareas del laboratorio y la fotografía estenopeica. Son gratuitas, funcionan en el navegador y no hace falta instalar nada.
+Hemos desarrollado con la colaboración de [LinuxBCN](https://linuxbcn.com/ca/) varias herramientas web para las tareas del laboratorio y la fotografía estenopeica. Son gratuitas, funcionan en el navegador y no hace falta instalar nada.
 
 - **[Positivador](https://linuxbcn.com/ca/projectes/app-positivador/)** — para ver los negativos en positivo con la cámara del móvil antes de pasarlos a papel.
 - **[Rellotge de laboratori](https://linuxbcn.com/ca/projectes/rellotge-laboratori/)** — reloj de cuarto oscuro con luz roja, con los tiempos de revelado ya puestos; funciona sin internet y también en iPads viejos.
