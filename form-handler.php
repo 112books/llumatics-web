@@ -129,7 +129,7 @@ if ($type === 'avisa') {
 } elseif ($type === 'val') {
 
     $lang_val = preg_replace('/[^a-z]/', '', strtolower(trim($_POST['lang'] ?? 'ca')));
-    if (!in_array($lang_val, ['ca', 'es', 'en'], true)) { $lang_val = 'ca'; }
+    $lang_val = str_starts_with($lang_val, 'es') ? 'es' : (str_starts_with($lang_val, 'en') ? 'en' : 'ca');
 
     $codi           = trim($_POST['codi']            ?? '');
     $taller_nom     = trim($_POST['taller']          ?? '');
@@ -183,30 +183,25 @@ if ($type === 'avisa') {
             'Import'    => llum_e($import_val),
             'Comprador' => $email !== '' ? '<a href="mailto:' . llum_e($email) . '">' . llum_e($email) . '</a>' : '',
             'PayPal'    => llum_e($paypal_order),
+            'Idioma'    => strtoupper($lang_val),
             'Missatge'  => llum_e($missatge_val),
         ]);
         $subj_reg = 'Nou val-regal — ' . $codi;
         $body_reg = '<p style="' . $p . '">S\'ha emès un nou val-regal.</p>' . $rows_reg;
         $text_reg = "Nou val-regal\n\nCodi: $codi\nPer a: $per_a\nDe: $de_part_de\n"
-                  . "Taller: $taller_nom\nImport: $import_val\nComprador: $email\nPayPal: $paypal_order\n";
+                  . "Taller: $taller_nom\nImport: $import_val\nComprador: $email\nPayPal: $paypal_order\n"
+                  . "Idioma: " . strtoupper($lang_val) . "\n";
         llum_send_html(MAIL_TO, $subj_reg, $subj_reg, $body_reg, $text_reg,
                        llum_button('https://llumatics.com/admin/vals.php', 'Veure els vals'),
                        $email !== '' ? $email : '');
 
         if ($email !== '') {
-            $body_conf = '<p style="' . $p . '">Hola' . ($de_part_de !== '' ? ' ' . llum_e($de_part_de) : '') . ',</p>'
-                       . '<p style="' . $p . '">Gràcies per regalar un val de Llumàtics a <strong>' . llum_e($per_a) . '</strong>.</p>'
-                       . llum_rows([
-                             'Codi'     => '<strong>' . llum_e($codi) . '</strong>',
-                             'Taller'   => llum_e($taller_nom),
-                             'Import'   => llum_e($import_val),
-                             'Validesa' => '6 mesos des de la compra',
-                         ])
-                       . ($missatge_val !== '' ? '<p style="' . $p . '"><em>«' . llum_e($missatge_val) . '»</em></p>' : '');
-            $text_conf = "Gràcies per regalar un val de Llumàtics a $per_a.\n\nCodi: $codi\n"
-                       . "Taller: $taller_nom\nImport: $import_val\nValidesa: 6 mesos\n";
-            llum_send_html($email, 'El teu val-regal Llumàtics — ' . $codi, 'Gràcies pel teu val-regal',
-                           $body_conf, $text_conf, llum_button('https://llumatics.com/regala/', 'Veure els vals'), '', $lang_val);
+            // Confirmació al comprador en l'idioma de la pàgina on s'ha comprat
+            $vm = llum_val_buyer_mail($lang_val, $codi, $per_a, $de_part_de,
+                                      $taller_nom, $import_val, $data_caducitat,
+                                      $missatge_val, $p);
+            llum_send_html($email, $vm['subject'], $vm['title'], $vm['html'], $vm['text'],
+                           $vm['cta'], '', $lang_val);
         }
 
         echo json_encode(['ok' => true]);
