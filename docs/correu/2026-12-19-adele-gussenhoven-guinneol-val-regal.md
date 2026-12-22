@@ -82,6 +82,6 @@ Joan — Llumàtics · hola@llumatics.com · llumatics.com
 ## Seguiment
 
 - [x] Enviat el 2026-12-19.
-- [ ] Si compra el val: comprovar l'alta a `www/admin/vals.php` del VPS i apuntar-la a `docs/control-cursos.md` (secció «Vals-regal»).
+- [x] **Va comprar el val el 2026-12-22** (PayPal, 120 € per a Guinneol): `LLM-2026-M9LB5`, per a **Steve Gussenhoven**, missatge «Merry Christmas!», `id 37` a `www/admin/vals.db`, **actiu** fins al 2027-06-22. Apuntat a `docs/control-cursos.md` (taula «Vals-regal» i notes del val). Resposta de confirmació pendent d'enviar: `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`.
 - [ ] Si respon que ho vol a mà: emetre el val i passar-li el codi (i passar-ho a `docs/control-cursos.md`).
 - [ ] Decidir què es fa amb l'avís antic «online payment system is being prepared» de `/regala/` (treure'l o actualitzar-lo a CA/ES/EN).

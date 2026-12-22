@@ -480,6 +480,17 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-22 (vespre) — Val-regal LLM-2026-M9LB5: Adèle Gussenhoven regala un Guinneol per Nadal
+
+- **Venut per PayPal a `/en/regala/` el 2026-12-22, 16:45** — **Adèle Gussenhoven** (`danse.adele@gmail.com`) compra un **val-regal de 120 €** per al taller [guinneol](/tallers/guinneol/) (**Guinneol: develop with Guinness**), **per a Steve Gussenhoven**, amb el missatge **«Merry Christmas!»**. És el **regal de Nadal** d'una consulta del 19/12 (`docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`).
+- **Comprovat a `www/admin/vals.db`** (SSH, només lectura) — `id 37`, codi **`LLM-2026-M9LB5`**, `estat actiu`, `data_compra 2026-12-22`, `data_caducitat 2027-06-22` (6 mesos), `paypal_order 0P313013JR484972S`, `created_at 2026-12-22 16:45:46`, `notes` buides. L'avís de PayPal porta la transacció `6NT12667XG716712F` i 120,00 €. El val el va crear sol el flux del web (`onApprove` → `POST /form-handler.php` tipus `val`).
+- **Cobreix la plaça sencera** — 120 € = `preu_1` actual de Guinneol (2 h, màx. 4, **sota demanda**, intermedi). **No cal cobrar res**; la segona plaça serien 68 € (`preu_2`, no oferta).
+- **Adèle ja té el codi** (correu automàtic del formulari + pantalla d'èxit amb el **val imprimible**), **però el correu automàtic és en català**: `form-handler.php` L197–209 té l'assumpte i el cos escrits a mà en català i l'argument `$lang` de `llum_send_html()` només canvia l'`<html lang>` i el peu legal. **Pendent apuntat:** traduir-lo (CA/ES/EN).
+- **Esborrany de resposta (EN) a Adèle** — `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`: codi, taller, validesa fins al 22/06/2027 i com es demana dia. **Pendent d'enviar.**
+- **Registre** — `docs/control-cursos.md`: fila nova a la taula de **Vals-regal**, secció **Notes del val LLM-2026-M9LB5**, casella de la consulta d'Adèle tancada i tres pendents nous (enviar el correu, pactar dia quan escriguin, traduir el correu automàtic). La nota del canvi de Guinneol a 3 h ara avisa que **ja hi ha un val de 120 € emès**.
+- **Res tocat al web** (només documentació): cap fitxa, cap agenda, cap desplegament de contingut. El val és **actiu** i no hi ha data fins que el destinatari escrigui.
+- **Pendent** — enviar el correu a Adèle; quan escriguin, publicar la sessió com a privada (`status: "full"` + `max_places: 1` amb els `.ics` a mà) i marcar el val com a *bescanviat*; traduir el correu automàtic del val-regal.
+
 ### 2026-12-22 (tancament de sessió, tarda) — Val LLM-2026-OPUH9 tancat, pop-up de Nadal fora i llaunes de solargrafia apuntades
 
 - **Resum de la sessió (tarda)**: (1) consulta de **Natali Lisohurska** pel val-regal **`LLM-2026-OPUH9`** (*Introduction to darkroom printing*), verificat a `vals.db` i **sessió tancada per al dissabte 6 de febrer de 2027, 10:00–13:00**; (2) **agenda CA/ES/EN** publicada amb `status: full` + `.ics` estàtics; (3) correu de confirmació **enviat**; (4) **val marcat com a *bescanviat*** a `vals.db`; (5) `CLAUDE.md` al dia; (6) **pop-up de Nadal desactivat**; (7) apuntat el pendent de **les llaunes de solargrafia**; (8) repàs de tots els pendents.
@@ -1063,6 +1074,15 @@ python3 scripts/generate-thumbs.py
 - [x] **Val marcat com a *bescanviat* a `vals.db` el 2026-12-22** (backup previ `www/admin/vals.db.bak-20261222`). `notes`: «Sessió 06/02/2027 10:00-13:00 · lisohurska.n@gmail.com · val bescanviat en reservar la sessió». Comprovat amb `SELECT` a la taula `vals`: `id 2` → `estat bescanviat`.
 - [ ] Si contesta que prefereix la tarda: moure la sessió a 17:00–20:00 (`time_start`/`time_end` a les tres entrades d'agenda i als tres `.ics`).
 - [ ] Després de la sessió: correu de lliurament amb l'accés al material (`/tallers/introduccio-al-positivat/privat/`, versió EN) — **mai abans del curs**.
+
+### Val-regal LLM-2026-M9LB5 — Adèle i Steve Gussenhoven (Guinneol, regal de Nadal) — VENUT el 2026-12-22
+
+- [x] **Venut per PayPal a `/en/regala/` el 2026-12-22, 16:45**: **120 €** per a [guinneol](/tallers/guinneol/), **per a Steve Gussenhoven**, de part d'**Adèle Gussenhoven** (`danse.adele@gmail.com`), missatge «Merry Christmas!». Comprovat a `www/admin/vals.db` (SSH, només lectura): `id 37`, **`LLM-2026-M9LB5`**, `estat actiu`, `data_compra 2026-12-22`, `data_caducitat 2027-06-22`, `paypal_order 0P313013JR484972S`. La va crear sol el flux del web.
+- [x] **Registrat** a `docs/control-cursos.md`: fila a la taula «Vals-regal» + secció «Notes del val LLM-2026-M9LB5».
+- [ ] **Enviar el correu de resposta (EN) a Adèle** — esborrany a `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md` (codi, taller, validesa fins al 22/06/2027, com es demana dia). El correu automàtic del formulari ja li va arribar, però **en català**.
+- [ ] **Quan escriguin per fer el taller**: pactar dia, publicar la sessió com a privada (`status: "full"` + `max_places: 1` i els `.ics` a mà a `static/calendar/`) i marcar el val com a ***bescanviat*** a `vals.db`.
+- [ ] **Traduir el correu automàtic del val-regal** (`static/form-handler.php` L197–209, ara en català fix; l'argument `$lang` de `llum_send_html()` només canvia l'`<html lang>` i el peu legal).
+- **Nota**: la segona plaça de Guinneol serien **68 €** (`preu_2`) — no oferta al correu. I si algun dia es fa el canvi de Guinneol a 3 h (170/97/73/61 €), **aquest val de 120 € ja és emès** (respectar-lo o demanar la diferència).
 
 ### Solargrafia — llaunes per acabar de preparar (sessió 21/06/2027)
 
