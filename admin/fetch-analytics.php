@@ -1,21 +1,25 @@
 <?php
 /**
  * Genera analytics-cache.json a partir de la API de GoatCounter.
- * Ús: GET /admin/fetch-analytics.php?token=llumatics
+ * Ús: GET /admin/fetch-analytics.php (amb la sessió del panell oberta)
  * Requereix: PHP + cURL + permisos d'escriptura al directori /admin/
  */
+require __DIR__ . '/_auth.php';
+llum_admin_boot();
+llum_admin_headers();
 header('Content-Type: application/json; charset=utf-8');
-header('Cache-Control: no-store');
 set_time_limit(90);
 
-// Secrets fora del repo i fora del webroot (/home/llumatics/.llumatics-secrets.php):
-// GC_TOKEN (API de GoatCounter), ADMIN_TOKEN (refresc de la cache) i ADMIN_PASSWORD.
-require dirname(__DIR__, 2) . '/.llumatics-secrets.php';
-
-$token = trim($_GET['token'] ?? '');
-if (!defined('ADMIN_TOKEN') || $token !== ADMIN_TOKEN) {
-    http_response_code(403);
-    echo json_encode(['error' => 'Accés denegat']);
+// El token de GoatCounter viu a ~/.llumatics-secrets.php (fora del repo i del webroot).
+if (!llum_admin_ok()) {
+    http_response_code(401);
+    echo json_encode(['error' => 'Cal iniciar sessió', 'login' => 'login.php']);
+    exit;
+}
+llum_admin_secrets();
+if (!defined('GC_TOKEN') || GC_TOKEN === '') {
+    http_response_code(500);
+    echo json_encode(['error' => 'Falta GC_TOKEN al fitxer de secrets']);
     exit;
 }
 

@@ -43,50 +43,6 @@
       clip: rect(0,0,0,0); white-space: nowrap; border: 0;
     }
 
-    /* ── LOGIN ──────────────────────────────────────── */
-    #login {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      background: var(--bg);
-    }
-    .login-box {
-      width: 320px;
-      padding: 2.5rem;
-      border: 1px solid var(--border);
-    }
-    .login-logo {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: .3rem;
-    }
-    .login-logo span {
-      color: var(--accent);
-    }
-    .login-sub {
-      font-size: 11px;
-      color: var(--ink3);
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      margin-bottom: 2rem;
-    }
-    #pwd {
-      width: 100%;
-      background: transparent;
-      border: none;
-      border-bottom: 1px solid var(--border);
-      padding: .5rem 0;
-      font-family: inherit;
-      font-size: 15px;
-      color: var(--ink);
-      outline: none;
-      margin-bottom: 1.5rem;
-      letter-spacing: .1em;
-    }
-    #pwd:focus { border-bottom-color: var(--accent); }
     .btn {
       background: var(--accent);
       color: var(--ink);
@@ -100,12 +56,6 @@
     }
     .btn:hover { background: var(--accent2); }
     .btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-    #login-err {
-      min-height: 1.4em;
-      color: var(--warn);
-      font-size: 11px;
-      margin-top: .75rem;
-    }
 
     /* ── TOPBAR ─────────────────────────────────────── */
     #dashboard { display: none; }
@@ -432,19 +382,8 @@
 </head>
 <body>
 
-<!-- ═══ LOGIN ════════════════════════════════════════════ -->
-<div id="login" role="main" aria-label="Accés a les estadístiques">
-  <form id="login-form" class="login-box" novalidate>
-    <div class="login-logo">Llum<span>à</span>tics</div>
-    <div class="login-sub">Estadístiques</div>
-    <label for="pwd" class="visually-hidden">Contrasenya d'accés</label>
-    <input id="pwd" type="password" placeholder="·····" autocomplete="current-password" autofocus>
-    <button type="submit" class="btn">→ entrar</button>
-    <div id="login-err" role="alert" aria-live="assertive" aria-atomic="true"></div>
-  </form>
-</div>
-
 <!-- ═══ DASHBOARD ════════════════════════════════════════ -->
+<!-- L'accés el tanca index.php + login.php (sessió de servidor): aquí no hi ha cap contrasenya. -->
 <div id="dashboard">
 
   <!-- Topbar -->
@@ -621,8 +560,7 @@
 /* ═══════════════════════════════════════════════════════════
    CONFIG
 ═══════════════════════════════════════════════════════════ */
-const PASSWORD    = 'LinuxBCN2026';
-const CACHE_URL   = 'analytics-cache.json';
+const CACHE_URL   = 'cache.php';   // analytics-cache.json protegit per sessió
 const FETCH_URL   = 'fetch-analytics.php';
 const SECTION_NAMES = {
   tallers: 'Tallers', espais: 'Espais', contacte: 'Contacte',
@@ -647,44 +585,26 @@ let pagesPeriod = 'all';
 const pieCharts = {};
 
 /* ═══════════════════════════════════════════════════════════
-   AUTH
+   ACCÉS
+   La sessió la valida el servidor (index.php / login.php): aquí ja s'hi arriba
+   amb la sessió oberta, i si caduca el fetch de cache.php retorna 401.
 ═══════════════════════════════════════════════════════════ */
-document.getElementById('login-form').addEventListener('submit', e => {
-  e.preventDefault();
-  const v = document.getElementById('pwd').value;
-  if (v === PASSWORD) {
-    sessionStorage.setItem('gc_ok', '1');
-    showDashboard();
-  } else {
-    const err = document.getElementById('login-err');
-    err.textContent = 'contrasenya incorrecta';
-    document.getElementById('pwd').value = '';
-    document.getElementById('pwd').focus();
-  }
-});
-
 document.getElementById('btn-logout').addEventListener('click', () => {
-  sessionStorage.removeItem('gc_ok');
   if (visitsChart) { visitsChart.destroy(); visitsChart = null; }
   globalData = null;
-  document.getElementById('dashboard').style.display = 'none';
-  document.getElementById('login').style.display     = 'flex';
-  document.getElementById('pwd').value = '';
-  document.getElementById('pwd').focus();
+  window.location.href = 'login.php?logout=1';
 });
 
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => {
-    if (sessionStorage.getItem('gc_ok')) showDashboard();
-  });
-} else if (sessionStorage.getItem('gc_ok')) {
+  document.addEventListener('DOMContentLoaded', showDashboard);
+} else {
   showDashboard();
 }
 
 function showDashboard() {
-  document.getElementById('login').style.display     = 'none';
   document.getElementById('dashboard').style.display = 'block';
-  document.getElementById('dash-main').focus();
+  const main = document.getElementById('dash-main');
+  if (main) main.focus();
   loadCache();
 }
 
@@ -742,7 +662,8 @@ document.querySelectorAll('.pg-btn').forEach(btn => {
 async function loadCache() {
   setBanner('loading', 'carregant estadístiques…');
   try {
-    const r = await fetch(CACHE_URL + '?t=' + Date.now());
+    const r = await fetch(CACHE_URL + '?t=' + Date.now(), { credentials: 'same-origin' });
+    if (r.status === 401) { window.location.href = 'login.php'; return; }
     if (!r.ok) throw new Error('cache_missing');
     const data = await r.json();
     globalData = data;
@@ -772,7 +693,7 @@ document.getElementById('btn-refresh').addEventListener('click', async () => {
   clearBanner();
   setBanner('loading', 'Obtenint dades de GoatCounter… (~5 segons)');
   try {
-    const r = await fetch(FETCH_URL + '?token=' + PASSWORD + '&t=' + Date.now());
+    const r = await fetch(FETCH_URL + '?t=' + Date.now(), { credentials: 'same-origin' });
     const result = await r.json();
     if (!r.ok || result.error) throw new Error(result.error || 'Error al servidor');
     clearBanner();
