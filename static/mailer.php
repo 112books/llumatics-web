@@ -135,6 +135,103 @@ function llum_send(string $to, string $subject, string $text, string $html, stri
     return mail($to, $enc_subject, $body, $headers, '-f ' . LLUM_MAIL_FROM);
 }
 
+/**
+ * Correu de confirmació del val-regal al comprador, en l'idioma de la pàgina
+ * on s'ha comprat (/regala/, /es/regala/, /en/regala/).
+ * Retorna ['subject' => ..., 'title' => ..., 'html' => ..., 'text' => ..., 'cta' => ...].
+ */
+function llum_val_buyer_mail(string $lang, string $codi, string $per_a, string $de_part_de,
+                             string $taller_nom, string $import_val, string $caducitat,
+                             string $missatge = '', string $p = 'margin:0 0 16px;font-size:16px;line-height:1.7;'): array {
+    if (!in_array($lang, ['ca', 'es', 'en'], true)) { $lang = 'ca'; }
+    $base = LLUM_SITE_URL . ($lang === 'es' ? '/es' : ($lang === 'en' ? '/en' : ''));
+    $mail = '<a href="mailto:' . LLUM_MAIL_FROM . '" style="color:#1a1a1a;">' . LLUM_MAIL_FROM . '</a>';
+
+    $L = [
+        'ca' => [
+            'subj'   => 'El teu val-regal Llumàtics — ',
+            'title'  => 'Gràcies pel teu val-regal',
+            'greet'  => 'Hola',
+            'thanks' => 'Gràcies per regalar un val de Llumàtics a',
+            'code'   => 'Codi',  'sh' => 'Taller',  'amt' => 'Import',  'valid' => 'Vàlid fins',
+            'redeem' => 'Per fer servir el val, escriu-nos a ' . $mail . ' dient el codi i acordarem el dia del taller.',
+            'cta'    => 'Veure els vals',
+            'q0'     => '«', 'q1' => '»',
+            't_intro'  => "Gràcies per regalar un val de Llumàtics a %s.\n\n",
+            't_redeem' => "Per fer servir el val, escriu-nos a " . LLUM_MAIL_FROM . " dient el codi i acordarem el dia del taller.\n\n",
+        ],
+        'es' => [
+            'subj'   => 'Tu vale-regalo Llumàtics — ',
+            'title'  => 'Gracias por tu vale-regalo',
+            'greet'  => 'Hola',
+            'thanks' => 'Gracias por regalar un vale de Llumàtics a',
+            'code'   => 'Código', 'sh' => 'Taller', 'amt' => 'Importe', 'valid' => 'Válido hasta',
+            'redeem' => 'Para usar el vale, escríbenos a ' . $mail . ' indicando el código y acordaremos el día del taller.',
+            'cta'    => 'Ver los vales',
+            'q0'     => '«', 'q1' => '»',
+            't_intro'  => "Gracias por regalar un vale de Llumàtics a %s.\n\n",
+            't_redeem' => "Para usar el vale, escríbenos a " . LLUM_MAIL_FROM . " indicando el código y acordaremos el día del taller.\n\n",
+        ],
+        'en' => [
+            'subj'   => 'Your Llumàtics gift voucher — ',
+            'title'  => 'Thanks for your gift voucher',
+            'greet'  => 'Hello',
+            'thanks' => 'Thanks for giving a Llumàtics voucher to',
+            'code'   => 'Code', 'sh' => 'Workshop', 'amt' => 'Amount', 'valid' => 'Valid until',
+            'redeem' => 'To use the voucher, write to ' . $mail . ' quoting the code and we will agree a date for the workshop.',
+            'cta'    => 'See the vouchers',
+            'q0'     => '“', 'q1' => '”',
+            't_intro'  => "Thanks for giving a Llumàtics voucher to %s.\n\n",
+            't_redeem' => "To use the voucher, write to " . LLUM_MAIL_FROM . " quoting the code and we will agree a date for the workshop.\n\n",
+        ],
+    ];
+    $t = $L[$lang];
+
+    // Data de caducitat en format llegible (2027-06-22 → «22 de juny de 2027» / «22 June 2027»)
+    $mesos = [
+        'ca' => ['gener','febrer','març','abril','maig','juny','juliol','agost','setembre','octubre','novembre','desembre'],
+        'es' => ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
+        'en' => ['January','February','March','April','May','June','July','August','September','October','November','December'],
+    ];
+    $dt = DateTime::createFromFormat('Y-m-d', $caducitat);
+    if ($dt) {
+        $mes = $mesos[$lang][(int)$dt->format('n') - 1];
+        $caducitat = $lang === 'en'
+            ? $dt->format('j') . ' ' . $mes . ' ' . $dt->format('Y')
+            : $dt->format('j') . ' de ' . $mes . ' de ' . $dt->format('Y');
+    }
+    // «120€» → «120 €»
+    $import_disp = preg_replace('/\s*€$/u', ' €', $import_val);
+
+    $rows = llum_rows([
+        $t['code']  => '<strong>' . llum_e($codi) . '</strong>',
+        $t['sh']    => llum_e($taller_nom),
+        $t['amt']   => llum_e($import_disp),
+        $t['valid'] => llum_e($caducitat),
+    ]);
+    $html = '<p style="' . $p . '">' . $t['greet'] . ($de_part_de !== '' ? ' ' . llum_e($de_part_de) : '') . ',</p>'
+          . '<p style="' . $p . '">' . llum_e($t['thanks']) . ' <strong>' . llum_e($per_a) . '</strong>.</p>'
+          . $rows
+          . '<p style="' . $p . '">' . $t['redeem'] . '</p>'
+          . ($missatge !== '' ? '<p style="' . $p . '"><em>' . $t['q0'] . llum_e($missatge) . $t['q1'] . '</em></p>' : '');
+
+    $text = sprintf($t['t_intro'], $per_a)
+          . $t['code']  . ': ' . $codi . "\n"
+          . $t['sh']    . ': ' . $taller_nom . "\n"
+          . $t['amt']   . ': ' . $import_disp . "\n"
+          . $t['valid'] . ': ' . $caducitat . "\n\n"
+          . $t['t_redeem']
+          . "Llumàtics — llumatics.com\n";
+
+    return [
+        'subject' => $t['subj'] . $codi,
+        'title'   => $t['title'],
+        'html'    => $html,
+        'text'    => $text,
+        'cta'     => llum_button($base . '/regala/', $t['cta']),
+    ];
+}
+
 /** Drecera: embolcalla en la plantilla corporativa i envia. */
 function llum_send_html(string $to, string $subject, string $title, string $bodyHtml,
                         string $text, string $ctaHtml = '', string $replyTo = '', string $lang = 'ca', bool $commercial = false): bool {

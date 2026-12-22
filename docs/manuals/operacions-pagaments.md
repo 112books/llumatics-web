@@ -50,41 +50,37 @@ En rebre'l, actualitzar `docs/control-cursos.md` i el registre del val si n'hi h
 
 ## 2. Gestionar un val-regal venut
 
-Quan algú compra un val-regal a `/regala/`, reps dos emails a info@llumatics.com:
+Quan algú compra un val-regal a `/regala/`, el web envia **dos correus** sol (no cal fer res a mà):
 
-**Email 1 — Notificació de venda:**
+**Email 1 — Notificació de venda** (a hola@llumatics.com, sempre en català):
 ```
-Codi: LLM-2026-XXXXX
-Per a: [nom destinatari]
-De: [nom comprador]
-Taller: [taller escollit]
-Import: [import]€
-Email comprador: [email]
-PayPal order: [ID]
+Nou val-regal — LLM-2026-XXXXX
+
+Codi / Per a / De / Taller / Import / Comprador / PayPal / Idioma / Missatge
 ```
 
-**Email 2 — Text de confirmació per al comprador** (web3forms no l'envia automàticament al comprador, ho fas tu manualment):
-
-1. Copia l'email del comprador de l'Email 1
-2. Envia'ls el codi i les instruccions:
-
+**Email 2 — Confirmació al comprador** (a l'adreça de compra), **en l'idioma de la pàgina on
+s'ha comprat** (CA a `/regala/`, ES a `/es/regala/`, EN a `/en/regala/`):
 ```
-Assumpte: El teu val-regal Llumàtics — [CODI]
+Assumpte: El teu val-regal Llumàtics — [CODI]   (o «Tu vale-regalo…» / «Your Llumàtics gift voucher…»)
 
 Hola [nom comprador],
 
-Gràcies per la teva compra! El val-regal per a [nom destinatari] ja és vàlid.
+Gràcies per regalar un val de Llumàtics a [nom destinatari].
 
-Codi del val: [CODI]
-Taller: [taller]
-Import: [import]€
-Vàlid 6 mesos a partir d'avui.
-
-Per fer efectiu el val, contacta'ns a hola@llumatics.com indicant el codi
-i coordinarem una data.
-
-Llumàtics — llumatics.com
+Codi: [CODI] · Taller: [taller] · Import: [import] € · Vàlid fins: [data de caducitat]
+Per fer servir el val, escriu-nos a hola@llumatics.com dient el codi i acordarem el dia.
 ```
+
+- **Idioma:** surt del camp `lang` que envia el formulari (`document.documentElement.lang`).
+  Els textos són a `llum_val_buyer_mail()` de `mailer.php`; si se n'ha d'afegir un altre, va allà.
+- **Repetició manual:** si cal reenviar la confirmació, es fa amb un `POST` a
+  `/form-handler.php` (`type=val`, mateixes dades i `lang`) amb capçalera `Origin:
+  https://llumatics.com`: la fila de `vals.db` **no es duplica** (`INSERT OR IGNORE`) i els
+  dos correus tornen a sortir.
+- **`form-handler.php` no el desplega el workflow** (està exclòs del rsync): si es toca, s'ha
+  de pujar a mà per `scp` a `www/form-handler.php` — i **primer `mailer.php`** (l'handler nou
+  en depèn), després l'handler.
 
 ### Registre de vals emesos
 
