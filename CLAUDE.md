@@ -480,6 +480,17 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-22 (tancament de sessió, tarda) — Val LLM-2026-OPUH9 tancat, pop-up de Nadal fora i llaunes de solargrafia apuntades
+
+- **Resum de la sessió (tarda)**: (1) consulta de **Natali Lisohurska** pel val-regal **`LLM-2026-OPUH9`** (*Introduction to darkroom printing*), verificat a `vals.db` i **sessió tancada per al dissabte 6 de febrer de 2027, 10:00–13:00**; (2) **agenda CA/ES/EN** publicada amb `status: full` + `.ics` estàtics; (3) correu de confirmació **enviat**; (4) **val marcat com a *bescanviat*** a `vals.db`; (5) `CLAUDE.md` al dia; (6) **pop-up de Nadal desactivat**; (7) apuntat el pendent de **les llaunes de solargrafia**; (8) repàs de tots els pendents.
+- **El repo local era 36 commits enrere** — la feina es va refer sobre `origin/develop` amb un *cherry-pick*, amb **un conflicte resolt** a `docs/control-cursos.md` (es conserven la fila de la sessió de Leo marcada *Fet* i les notes del lliurament del material).
+- **Commits del dia (tarda)**: `5fdcc654a` + `27fc50674` (sessió, agenda, `.ics`, registre), `a0a87221a` + `c6b1cf330` (CLAUDE.md i docs), `b7978053d` + `9b8526daf` (val bescanviat), `881359d3a` + `491df7151` (pop-up de Nadal fora i llaunes de solargrafia).
+- **Deploys → Producció** (tots verds al primer intent): `51047699977` · `51052035543` · `51059828192` · `51064202274`. Verificat en directe: 200 a `/agenda/introduccio-al-positivat-2027-02-06/` (CA/ES/EN) i als tres `.ics` de `/calendar/`, `/agenda/` amb la insígnia *Complet*, i la portada amb el pop-up del film-swap (el de Nadal ja no surt).
+- **Decisions preses**: una sessió privada de val-regal s'publica a l'agenda amb `status: "full"` i `max_places: 1` i el `.ics` es posa a mà a `static/calendar/`; **no s'ofereix la segona plaça** d'un val que només en cobreix una; el pop-up d'una efemèride passada es queda a `actiu: false`.
+- **Pendent obert**: si Natali prefereix la tarda, moure la sessió a 17–20 h; el lliurament del material, **després** del curs (06/02/2027); la cua de sempre (doc d'esperits, traducció de la doc de les postals, camps del formulari als flash, imatges de la cianotípia, CMS de tallers, Tally, `data/ressenyes.yaml`); **llaunes de solargrafia per acabar de preparar** (secció pròpia a *Pendent / Properes sessions*).
+- **Control horari** — `.taques/llumatics/2026-12-22.md` i `.taques-central/2026-12-22.md`: **9 tasques, ~2 h 15 min** (la sessió del matí, en una altra còpia del repo, suma 8 tasques i ~2,5 h). Log de la sessió a `MEMORY.md`.
+- **Avisat per Telegram** amb `tgb send`.
+
 ### 2026-12-22 (tarda) — Val LLM-2026-OPUH9 (Natali Lisohurska): sessió el dissabte 6 de febrer de 2027
 
 - **Consulta rebuda el 2026-12-21** pel formulari de contacte (en anglès, des de **lisohurska.n@gmail.com**): vol fer servir el val-regal **`LLM-2026-OPUH9`** (*Introduction to darkroom printing*) i pregunta **quan el pot fer servir**. El codi arriba amb espais: `L LM - 2 0 2 6 - O P U H 9`.
