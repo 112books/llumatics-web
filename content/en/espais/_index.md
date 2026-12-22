@@ -102,6 +102,15 @@ A small but carefully chosen library. No decoration: every book here has been re
 
 The library is available to students during workshops. It is not a public reference library.
 
+---
+
+## Handy apps {#aplicacions}
+
+We have built a few web tools with [LinuxBCN](https://linuxbcn.com/en/) for darkroom work and pinhole photography. They are free, they run in the browser and there is nothing to install.
+
+- **[Positivador](https://linuxbcn.com/en/projectes/app-positivador/)** — to see negatives as positives with your phone's camera before printing them.
+- **[Darkroom timer](https://linuxbcn.com/en/projectes/rellotge-laboratori/)** — a darkroom clock in red light, with the developing times already set; it works offline and on old iPads too.
+- **[Estenop](https://linuxbcn.com/en/projectes/app-estenop/)** — exposure calculator for pinhole cameras, with reciprocity worked out for more than twenty films (still in development).
 
 ---
 
