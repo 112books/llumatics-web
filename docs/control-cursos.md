@@ -38,8 +38,9 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
   (l'ICS automàtic del tema només es genera per a les dates `active` de la fitxa).
 - Material: negatius de 35 mm revelats si en té (si no, negatius de mostra). Paper,
   químics i ampliadora inclosos.
-- **Pendent**: marcar el val com a *bescanviat* al panell `/admin/vals.php` (a `vals.db`
-  encara és `actiu`).
+- **2026-12-22 — val marcat com a *bescanviat* a `vals.db`** (backup previ
+  `www/admin/vals.db.bak-20261222`), amb `notes`: «Sessió 06/02/2027 10:00-13:00 ·
+  lisohurska.n@gmail.com · val bescanviat en reservar la sessió».
 
 ### Notes de la sessió del 21/12/2026
 
@@ -135,7 +136,7 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 | Codi | Taller | Import | Per a | Comprador | Compra | Caduca | Estat |
 |------|--------|--------|-------|-----------|--------|--------|-------|
 | LLM-2026-0X2ZB | Taller d'iniciació a la fotografia analògica | 220 € | Alejandra Céspedes Antolin · alejandracean@gmail.com | elenavigoolivan@gmail.com | 2026-07-17 | 2027-01-17 | **Bescanviat** (sessió 23/11/2026) |
-| LLM-2026-OPUH9 | Introduction to darkroom printing | 170 € | Nataliia Lisohurska | mdkisselgof@gmail.com | 2026-08-11 | 2027-02-11 | **Bescanviat** (sessió 06/02/2027) — *pendent de marcar al panell* |
+| LLM-2026-OPUH9 | Introduction to darkroom printing | 170 € | Nataliia Lisohurska | mdkisselgof@gmail.com | 2026-08-11 | 2027-02-11 | **Bescanviat** (sessió 06/02/2027) — marcat a `vals.db` el 2026-12-22 |
 
 ### Notes del val LLM-2026-OPUH9
 
@@ -174,9 +175,9 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
       taula de sessions posada i agenda publicada (`status: full`).
 - [x] **Val LLM-2026-OPUH9** — **confirmació enviada el 2026-12-22** (dissabte 6 de febrer de
       2027, 10:00–13:00, adreça, accés i enllaç del calendari).
-- [ ] **Val LLM-2026-OPUH9** — **marcar el val com a *bescanviat*** al panell `/admin/vals.php`
-      (a `vals.db` encara consta `actiu`). A `notes`: «Sessió 06/02/2027 10:00–13:00 ·
-      lisohurska.n@gmail.com».
+- [x] **Val LLM-2026-OPUH9** — **marcat com a *bescanviat* a `vals.db` el 2026-12-22**
+      (backup previ `www/admin/vals.db.bak-20261222`). `notes`: «Sessió 06/02/2027 10:00-13:00 ·
+      lisohurska.n@gmail.com · val bescanviat en reservar la sessió».
 - [ ] Enviar el correu de lliurament amb el PDF adjunt, després de la sessió.
 - [ ] Enganxar el full de contactes quan es reveli el carret.
 - [x] **Sessió del 21/12**: correu de resposta enviat el 2026-12-14 amb l'IBAN i el
