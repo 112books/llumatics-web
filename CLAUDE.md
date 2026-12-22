@@ -470,6 +470,14 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-22 (tarda) — Muntat l'apartat «Aplicacions útils» a Espais (CA/ES/EN)
+
+- **Subsecció nova a la pàgina d'Espais**: `## Aplicacions útils {#aplicacions}` (ES *Aplicaciones útiles* · EN *Handy apps*), **entre «La biblioteca» i «Com arribar-hi»**, a `content/{ca,es,en}/espais/_index.md`. Un paràgraf curt («Hem desenvolupat amb LinuxBCN unes quantes eines web per a les tasques del laboratori i la fotografia estenopeica. Són gratuïtes, funcionen al navegador i no cal instal·lar res.») i una llista de tres enllaços:
+  - **Positivador** (veure els negatius en positiu amb la càmera del mòbil) · **Rellotge de laboratori** (rellotge de cambra fosca amb llum vermella, amb els temps de revelat ja posats) · **Estenop** (calculadora d'exposició per a estenopeiques, «encara en desenvolupament»).
+- **Enllaços per idioma**: cada versió apunta a la pàgina de LinuxBCN del seu idioma — `/ca/`, `/es/` i `/en/` `/projectes/...` (comprovats a 200 els nou: tres apps × tres idiomes, més les portades `/ca/`, `/es/`, `/en/`).
+- **Verificat**: `hugo --minify` net (CA 545 / ES 441 / EN 449); amb navegador headless sobre `hugo server`: la secció surt a `/espais/`, `/es/espais/` i `/en/espais/`, amb l'àncora `#aplicacions`, el paràgraf i la llista de tres enllaços, **0 errors de consola i 0 peticions fallides**. No s'ha tocat `description` ni el `title` de la pàgina.
+- **Pendent donat per fet** a `CLAUDE.md` (*Pendent / Properes sessions* → «Secció de webapps de laboratori i estenopeica — FET el 2026-12-22»).
+
 ### 2026-12-22 — Apuntat (sense fer): apartat «Aplicacions útils» amb les webapps de laboratori i estenopeica
 
 - **Pendent nou a `CLAUDE.md`** (*Pendent / Properes sessions* → «Secció de webapps de laboratori i estenopeica»): **fer un apartat amb les webapps desenvolupades amb LinuxBCN.com** per a les tasques de laboratori i la fotografia estenopèica. **Només apuntat el 2026-12-22, sense començar.**
@@ -967,16 +975,16 @@ python3 scripts/generate-thumbs.py
 
 > **Convenció (2026-10-02):** els pendents completats es marquen `[x]` i es conserven amb la data de resolució. **Mai s'esborren**: la llista és un registre acumulatiu de tot el que s'ha fet i del que queda.
 
-### Secció de webapps de laboratori i estenopeica — PENDENT (on? → candidat: `/espais/`)
+### Secció de webapps de laboratori i estenopeica — FET el 2026-12-22
 
-- [ ] **Fer un apartat amb les webapps que hem desenvolupat amb LinuxBCN.com** per a les tasques de
-      laboratori i la fotografia estenopèica. **Només apuntat el 2026-12-22, sense començar.**
-  - **Candidat de Joan (2026-12-22): a sota de la pàgina d'Espais (`/espais/`), una subsecció
-    «Aplicacions útils»** — encaixa perquè la pàgina ja llista equipament
-    (fotòmetres, mesuradors de pH, termòmetres…). Lloc natural dins la pàgina: després de
-    «La biblioteca» i abans de «Com arribar-hi» (`content/{ca,es,en}/espais/_index.md`).
-    Falta decidir si és una subsecció de text amb enllaços o unes targetes amb imatge, i
-    fer-lo als **tres idiomes** (CA/ES/EN) i actualitzar `description` si cal.
+- [x] **Fer un apartat amb les webapps que hem desenvolupat amb LinuxBCN.com** per a les tasques de
+      laboratori i la fotografia estenopèica — **[x] 2026-12-22**: subsecció **«Aplicacions útils»
+      a `/espais/`**, en **CA/ES/EN**, entre «La biblioteca» i «Com arribar-hi»
+      (`content/{ca,es,en}/espais/_index.md`, àncora `#aplicacions`). És un títol, un paràgraf
+      curt i una llista de tres enllaços (sense imatges ni targetes). Els enllaços van a la versió
+      de LinuxBCN de cada idioma (`/ca/`, `/es/`, `/en/`).
+  - Es va apuntar el 2026-12-22 al matí, amb el candidat d'Espais proposat per Joan; muntat el
+    mateix dia quan el Rellotge de laboratori va passar a estar en línia.
   - **Positivador** (invertir negatius en temps real amb la càmera del dispositiu):
     https://linuxbcn.com/ca/projectes/app-positivador/ — ja té post al blog
     (`content/ca/blog/positivador-app.md`).
