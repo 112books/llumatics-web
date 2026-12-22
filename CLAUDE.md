@@ -1049,7 +1049,7 @@ python3 scripts/generate-thumbs.py
 - [x] **Data tancada amb Joan**: **dissabte 6 de febrer de 2027, 10:00–13:00** — l'únic dissabte dins de la validesa (ella és fora tot el gener i li va bé dissabte).
 - [x] **Agenda CA/ES/EN publicada** amb `status: full` i `max_places: 1`, més els `.ics` estàtics a `static/calendar/`; desplegat a producció el 2026-12-22 (commits `5fdcc654a` a `develop` i `27fc50674` a `main`).
 - [x] **Correu de confirmació enviat el 2026-12-22** (`docs/correu/2026-12-21-natali-lisohurska-val-opuh9.md`).
-- [ ] **Marcar el val com a *bescanviat* al panell** `/admin/vals.php` — a `vals.db` encara consta `actiu`. A `notes`: «Sessió 06/02/2027 10:00–13:00 · lisohurska.n@gmail.com».
+- [x] **Val marcat com a *bescanviat* a `vals.db` el 2026-12-22** (backup previ `www/admin/vals.db.bak-20261222`). `notes`: «Sessió 06/02/2027 10:00-13:00 · lisohurska.n@gmail.com · val bescanviat en reservar la sessió». Comprovat amb `SELECT` a la taula `vals`: `id 2` → `estat bescanviat`.
 - [ ] Si contesta que prefereix la tarda: moure la sessió a 17:00–20:00 (`time_start`/`time_end` a les tres entrades d'agenda i als tres `.ics`).
 - [ ] Després de la sessió: correu de lliurament amb l'accés al material (`/tallers/introduccio-al-positivat/privat/`, versió EN) — **mai abans del curs**.
 
