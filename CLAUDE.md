@@ -479,7 +479,8 @@ python3 scripts/generate-thumbs.py
 - **Sincronització i tancament (22/12, 01:37–01:45)** — commit `acb9f2bd3` a `develop` (només `CLAUDE.md`: `MEMORY.md` és `.gitignore` i queda local), merge `--no-ff` a `main` → `34e903636`, push i **Deploy → Producció `50936773972` verd al primer intent**. En directe a 200: `/`, `/espais/`, `/en/espais/` i `/tallers/`. **Cap canvi de contingut al web**: tot el del dia és documentació.
 - **Segon push (la nota de tancament) — *Setup SSH* un altre cop** — `36e7d5e32` a `develop` i merge a `main` → `e4f56a657`; el **Deploy → Producció `50937219199` va fallar a *Setup SSH*** (el mateix símptoma transitori del 16, 20 i 21/12; el build de Hugo passava). **Re-run de l'intent fallit** (`gh run rerun 50937219199 --failed`) → **verd a l'intent #2**. Comprovat en directe a 200: `/`, `/espais/`, `/en/espais/`, `/tallers/` i `/regala/`. **Pauta:** re-run de l'intent fallit, no cal re-llançar res.
 - **Control horari** — `.taques/llumatics/2026-12-22.md` i `.taques-central/2026-12-22.md`: **3 tasques, ~0,75 h** (apuntar el pendent 15 min · tancament i sincronització 20 min · re-run del deploy 10 min).
-- **Estat final del dia (22/12)** — `origin/develop` = `origin/main` = `e4f56a657`, arbre net, cap run pendent ni fallida; el pendent de l'apartat «Aplicacions útils» queda obert i apuntat.
+- **Tercer push (aquesta nota) — *Setup SSH* sí** — `0355eb0fb` a `develop`, merge a `main` → `ebe702cd9`; **Deploy → Producció `50937857883` verd al primer intent**.
+- **Estat final del dia (22/12)** — `origin/develop` = `origin/main` al darrer commit de tancament (merge a `main`, deploy `50937857883` verd), arbre net, cap run pendent ni fallida; el pendent de l'apartat «Aplicacions útils» queda obert i apuntat.
 
 ### 2026-12-21 — Sessió del positivat feta: material lliurat a Leo amb l'enllaç de la ressenya de Google
 
