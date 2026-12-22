@@ -1,26 +1,21 @@
 <?php
-session_start();
+require __DIR__ . '/_auth.php';
+llum_admin_boot();
+llum_admin_require();
 
-require dirname(__DIR__, 2) . '/.llumatics-secrets.php';   // ADMIN_PASSWORD
 define('DB_PATH',        __DIR__ . '/vals.db');
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/../mailer.php';
 
 /* ── Auth ─────────────────────────────────────────────── */
-if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['pwd'])) {
-    if ($_POST['pwd'] === ADMIN_PASSWORD) {
-        $_SESSION['vals_ok'] = true;
-    } else {
-        $login_error = true;
-    }
-}
+/* La sessió ja la comprova llum_admin_require() (login.php). */
 if (isset($_POST['logout'])) {
-    session_destroy();
-    header('Location: vals.php');
+    llum_admin_logout();
+    header('Location: login.php');
     exit;
 }
 
-$authed = !empty($_SESSION['vals_ok']);
+$authed = true;
 
 /* ── DB ───────────────────────────────────────────────── */
 function db(): PDO {
@@ -324,7 +319,7 @@ function caducitat_class(string $data): string {
     <div class="topbar-logo">Llum<span style="color:var(--accent)">à</span>tics</div>
     <div class="topbar-title">Vals-regal</div>
     <div class="topbar-links">
-      <a href="index.html">Stats</a>
+      <a href="index.php">Stats</a>
       <a href="alumnes.php">Alumnes</a>
     </div>
     <form method="post" style="margin:0">
