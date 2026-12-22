@@ -1,6 +1,6 @@
 # Correu — Natali Lisohurska (val-regal LLM-2026-OPUH9)
 
-**Data:** 2026-12-21 · **Estat:** sessió tancada — **dissabte 6 de febrer de 2027, 10:00–13:00** · pendent d'enviar la confirmació
+**Data:** 2026-12-21 (consulta) · **Estat:** **correu de confirmació ENVIAT el 2026-12-22** — sessió tancada: **dissabte 6 de febrer de 2027, 10:00–13:00**
 **Origen:** formulari de contacte del web — «Contacte web — Natali Lisohurska»
 **Tema:** vol bescanviar el val-regal — *Introduction to darkroom printing*, i pregunta **quan el pot fer servir**
 **Idioma:** anglès · **Alumnes:** 1 · **Horari:** indiferent
@@ -107,12 +107,14 @@ Llumàtics · Nau Bostik, La Sagrera · llumatics.com
 - **Agenda del web**: `content/{ca,es,en}/agenda/introduccio-al-positivat-2027-02-06.md`
   amb `status: "full"` i `max_places: 1` (sessió privada de val: surt a /agenda/ amb la
   insígnia *Complet*, no ofereix inscripció i no apareix al bloc de dates de la fitxa, que
-  només llista les entrades `active`). Genera el `.ics` a `/calendar/`.
+  només llista les entrades `active`). L'`.ics` és estàtic a
+  `static/calendar/introduccio-al-positivat-2027-02-06-{ca,es,en}.ics`.
 - **Registre**: fila a la taula **Sessions** de `docs/control-cursos.md`.
 
 ## Pendents
 
-- [ ] Enviar la confirmació (esborrany de dalt).
+- [x] **Confirmació ENVIADA el 2026-12-22** per Joan, amb el text de l'esborrany de dalt
+      (sense el paràgraf dels 97 €, que ja s'havia tret).
 - [ ] **Marcar el val com a *bescanviat*** al panell `/admin/vals.php` (a `vals.db` encara és
       `actiu`); opcionalment posar a `notes`: «Sessió 06/02/2027 10:00–13:00 · lisohurska.n@gmail.com».
 - [ ] Si no li va bé la franja de matí: moure-la a 17:00–20:00 (canviar `time_start`/`time_end`

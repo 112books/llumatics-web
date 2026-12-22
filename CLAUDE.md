@@ -270,6 +270,14 @@ draft: false
 > pròpia (Cameras & Films, carrer d'en Rosic 3) i, si el lloc és genèric, la ciutat.
 > Les dates amb hora surten amb fus horari (`Europe/Madrid`).
 
+> **Sessions privades (val-regal, places pactades).** Es publiquen amb **`status: "full"`** i
+> **`max_places: 1`**: surten a `/agenda/` amb la insígnia *Complet*, no ofereixen cap botó
+> d'inscripció i **no apareixen al bloc «Properes dates» de la fitxa** (que només llista les
+> `active`). Com que el `.ics` automàtic del tema només es genera des de `tallers/single.html`
+> i només per a les dates `active`, per a aquestes sessions el calendari es posa **a mà** a
+> `static/calendar/<slug>-<data>-{ca,es,en}.ics` (mateix format que el partial
+> `agenda-calendar-links.html`). Exemple: `introduccio-al-positivat-2027-02-06` (2026-12-22).
+
 ---
 
 ### Post de blog
@@ -418,6 +426,8 @@ python3 scripts/generate-thumbs.py
 - Ressenyes: `data/ressenyes.yaml` (nom, valoracions 1–5, text, data, font i URL). El bloc de `/regala/` (partial `ressenyes.html`) i el JSON-LD `aggregateRating`/`review` es calculen **només** d'aquest fitxer; si és buit no es mostra res ni s'emet cap valoració. **Mai inventar ressenyes.**
 - Flux actual: email a `info@llumatics.com`
 - Flux futur: generació automàtica de codis únics (quan hi hagi VPS)
+- **Registre operatiu:** panell `/admin/vals.php` (SQLite `admin/vals.db` al VPS: `actiu` / `bescanviat` / `cancel·lat`, amb `data_compra`, `data_caducitat` i `notes`). La vista de conjunt (sessions, vals i seguiment dels correus) és `docs/control-cursos.md`. El procediment per bescanviar-ne un és a `docs/manuals/operacions-pagaments.md` (§3).
+- **Sessions privades de val-regal a l'agenda:** es publiquen amb `status: "full"` i `max_places: 1` (vegeu *Entrada d'agenda*), perquè surtin a `/agenda/` sense oferir inscripció ni aparèixer al bloc de dates de la fitxa.
 
 ---
 
@@ -469,6 +479,19 @@ python3 scripts/generate-thumbs.py
 > **Nota (2026-11-17).** El **butlletí s'ha retirat del web** i el proveïdor extern associat també:
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
+
+### 2026-12-22 (tarda) — Val LLM-2026-OPUH9 (Natali Lisohurska): sessió el dissabte 6 de febrer de 2027
+
+- **Consulta rebuda el 2026-12-21** pel formulari de contacte (en anglès, des de **lisohurska.n@gmail.com**): vol fer servir el val-regal **`LLM-2026-OPUH9`** (*Introduction to darkroom printing*) i pregunta **quan el pot fer servir**. El codi arriba amb espais: `L LM - 2 0 2 6 - O P U H 9`.
+- **El val, verificat a `vals.db`** (SSH, només lectura; `id 2`): taller **Introduction to darkroom printing** = [introduccio-al-positivat](/tallers/introduccio-al-positivat/), **170 €** (= `preu_1`, que no ha canviat des de l'abril de 2026 → **no cal cobrar res**), comprat el **2026-08-11**, **caduca l'11/02/2027**, `estat actiu` i `paypal_order` buit, amb `created_at 2026-08-11 14:00:40` (els dos primers vals es van precarregar a mà el dia que es va muntar `/admin/vals.php`). És un **regal d'aniversari** de **Michael Kisselgof** (`mdkisselgof@gmail.com`). Si vol venir amb algú, la segona plaça són 97 € — **no se li ha ofert** (tret del correu per decisió de Joan).
+- **Només hi havia un dissabte possible**: ella serà fora de Barcelona tot el gener, i amb el val fins a l'11/02 els dissabtes de febrer (6, 13, 20 i 27) deixen **un sol dia dins de la validesa**, el **dissabte 6 de febrer de 2027**. (El 20/02, a més, hi ha el Film Swap · intercanvi de rodets.)
+- **Sessió tancada (Joan, 2026-12-21)**: **dissabte 6 de febrer de 2027, 10:00–13:00**, 3 h, 1 plaça, sessió privada (u a u) a Llumàtics (Nau Bostik). A la carta s'ofereix la tarda (17–20 h) si li va millor.
+- **Correu enviat el 2026-12-22** — `docs/correu/2026-12-21-natali-lisohurska-val-opuh9.md` (dades verificades, text final i seguiment): val bo fins l'11/02, taller sota demanda, data acordada, adreça de la Nau Bostik, accés trucant o per WhatsApp al 687 836 757, què cal portar (negatius de 35 mm revelats o negatius de mostra) i l'enllaç del calendari.
+- **Agenda del web (CA/ES/EN)** — `content/{ca,es,en}/agenda/introduccio-al-positivat-2027-02-06.md`, `max_places: 1` i **`status: "full"`**: surt a `/agenda/` amb la insígnia *Complet*, **no ofereix inscripció** i **no apareix al bloc de dates de la fitxa** (que només llista les `active`). És el patró per a les sessions privades de val-regal.
+- **`.ics` estàtics** — `static/calendar/introduccio-al-positivat-2027-02-06-{ca,es,en}.ics` (mateix format que el partial `agenda-calendar-links.html`). **Per què a mà:** el `.ics` automàtic del tema només es genera des de `tallers/single.html` i només per a les dates `active` de la fitxa; una entrada `full` no en tindria cap.
+- **Registre** — `docs/control-cursos.md`: fila nova a la taula de **Sessions** (2027-02-06, 10:00–13:00, val-regal, `LLM-2026-OPUH9`, 170 €, **Programada**), notes de la sessió, taula de **Vals-regal** amb el val **Bescanviat** (sessió 06/02/2027) i pendents.
+- **Pendent** — marcar el val com a *bescanviat* al panell `/admin/vals.php` (a `vals.db` encara consta `actiu`) i, després de la sessió, el correu de lliurament amb l'accés a `/tallers/introduccio-al-positivat/privat/` (versió EN).
+- **Verificat i desplegat** — `hugo --minify` net (CA 553 / ES 451 / EN 461); commit `5fdcc654a` a `develop` i merge `--no-ff` a `main` → `27fc50674`. El repo local estava **36 commits enrere**: la feina es va refer sobre `origin/develop` amb un *cherry-pick*, amb **un conflicte resolt** a `docs/control-cursos.md` (es conserven la fila de la sessió de Leo marcada com a *Fet* i el seu lliurament del material). **Deploy → Staging** `51047662089` i **Deploy → Producció** `51047699977`, tots dos verds al primer intent. En directe, 200 a les tres pàgines d'agenda i als tres `.ics`; `/agenda/` amb la insígnia *Complet*.
 
 ### 2026-12-22 (tancament de sessió, 11:05) — Dia de les tres apps: d'apuntar el pendent a tenir-les a portada, a Espais i al blog
 
@@ -1019,6 +1042,16 @@ python3 scripts/generate-thumbs.py
   - **Les tres URLs ja són vives (2026-12-22)**, així que l'apartat es pot muntar quan es vulgui.
   - **Alternatives si no acaba d'encaixar a Espais:** pàgina pròpia (tipus `/apps/`), secció de
     `/laboratori-fotografic-barcelona/`, bloc a la portada o fitxa de `fotografia-estenopeica`.
+
+### Val-regal LLM-2026-OPUH9 — Natali (Introduction to darkroom printing) — SESSIÓ EL 06/02/2027
+
+- [x] **Val verificat a `vals.db`** (2026-12-21): 170 € = `preu_1` d'`introduccio-al-positivat`, comprat el 2026-08-11 i **caduca l'11/02/2027**; regal d'aniversari de Michael Kisselgof. No cal cobrar res.
+- [x] **Data tancada amb Joan**: **dissabte 6 de febrer de 2027, 10:00–13:00** — l'únic dissabte dins de la validesa (ella és fora tot el gener i li va bé dissabte).
+- [x] **Agenda CA/ES/EN publicada** amb `status: full` i `max_places: 1`, més els `.ics` estàtics a `static/calendar/`; desplegat a producció el 2026-12-22 (commits `5fdcc654a` a `develop` i `27fc50674` a `main`).
+- [x] **Correu de confirmació enviat el 2026-12-22** (`docs/correu/2026-12-21-natali-lisohurska-val-opuh9.md`).
+- [ ] **Marcar el val com a *bescanviat* al panell** `/admin/vals.php` — a `vals.db` encara consta `actiu`. A `notes`: «Sessió 06/02/2027 10:00–13:00 · lisohurska.n@gmail.com».
+- [ ] Si contesta que prefereix la tarda: moure la sessió a 17:00–20:00 (`time_start`/`time_end` a les tres entrades d'agenda i als tres `.ics`).
+- [ ] Després de la sessió: correu de lliurament amb l'accés al material (`/tallers/introduccio-al-positivat/privat/`, versió EN) — **mai abans del curs**.
 
 ### Infraestructura i deploy
 - [x] VPS: `/admin/` té `chmod 777` — PHP pot escriure `analytics-cache.json`

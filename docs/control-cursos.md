@@ -172,9 +172,11 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 - [x] **Val LLM-2026-OPUH9** — **data tancada el 2026-12-21**: **dissabte 6 de febrer de
       2027, 10:00–13:00** (l'únic dissabte abans de la caducitat, 11/02/2027). Fila a la
       taula de sessions posada i agenda publicada (`status: full`).
-- [ ] **Val LLM-2026-OPUH9** — enviar la confirmació a Natali (esborrany fet) i **marcar el
-      val com a *bescanviat*** al panell `/admin/vals.php` (a `vals.db` encara consta
-      `actiu`).
+- [x] **Val LLM-2026-OPUH9** — **confirmació enviada el 2026-12-22** (dissabte 6 de febrer de
+      2027, 10:00–13:00, adreça, accés i enllaç del calendari).
+- [ ] **Val LLM-2026-OPUH9** — **marcar el val com a *bescanviat*** al panell `/admin/vals.php`
+      (a `vals.db` encara consta `actiu`). A `notes`: «Sessió 06/02/2027 10:00–13:00 ·
+      lisohurska.n@gmail.com».
 - [ ] Enviar el correu de lliurament amb el PDF adjunt, després de la sessió.
 - [ ] Enganxar el full de contactes quan es reveli el carret.
 - [x] **Sessió del 21/12**: correu de resposta enviat el 2026-12-14 amb l'IBAN i el
