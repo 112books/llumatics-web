@@ -269,6 +269,7 @@ Cada fitxa té la mateixa estructura:
 ### 5.5 Solargrafia: sis mesos en una llauna
 
 - **Estat:** parlat amb Jesús Joglar (dues reunions, desembre de 2026). Hi ha llaunes preparades per col·locar. **Canviat al cicle estiu → hivern de 2027** (2026-12-15): un mes d'exposició no dona cap arc de sol, i el cicle juny → desembre és el del recorregut més ample.
+  - **Pendent (recordatori de Joan, 2026-12-22): acabar de preparar la resta de llaunes** per poder-les posar a **diversos punts** (Nou Barris, la Sagrera i la resta de la ciutat). Apuntat també a `CLAUDE.md` (*Pendent / Properes sessions* → «Solargrafia — llaunes per acabar de preparar»).
 - **Dates:**
   - **Sessió 1 (instal·lació):** al voltant del solstici d'estiu (dilluns 21 de juny de 2027, o el cap de setmana més proper: ds 19 / dg 20), en lloc del 21 de desembre de 2026.
   - **Sessió 2 (recollida):** al voltant del solstici d'hivern (dimarts 21 de desembre de 2027, o ds 18 / dg 19).

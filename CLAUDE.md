@@ -1053,6 +1053,14 @@ python3 scripts/generate-thumbs.py
 - [ ] Si contesta que prefereix la tarda: moure la sessió a 17:00–20:00 (`time_start`/`time_end` a les tres entrades d'agenda i als tres `.ics`).
 - [ ] Després de la sessió: correu de lliurament amb l'accés al material (`/tallers/introduccio-al-positivat/privat/`, versió EN) — **mai abans del curs**.
 
+### Solargrafia — llaunes per acabar de preparar (sessió 21/06/2027)
+
+- [ ] **Acabar de preparar la resta de llaunes de solargrafia**, per poder-les posar a **diversos punts** (Joan, recordatori del 2026-12-22).
+  - Context: la solargrafia és un **flash en dues sessions** — **instal·lació el dilluns 21 de juny de 2027** (alternativa ds 19 / dg 20) i **recollida el dimarts 21 de desembre de 2027** (alternativa ds 18 / dg 19); vegeu `docs/cursos-flash/llumatics-formacions-flash-efemerides.md` §5.5.
+  - Les llaunes ja col·locades el novembre de 2026 arribaran al juny amb **set mesos** d'exposició i serveixen per **escanejar i llegir solargrafies reals** davant del grup a la sessió 1.
+  - Material: llaunes, planxa d'alumini per fer el forat, cinta, paper fotogràfic, bossa de canvi o laboratori i escàner. Col·labora **Jesús Joglar** (dues reunions fetes el desembre de 2026).
+  - També pendent quan s'acosti la data: desenvolupar la **fitxa** (ara en esborrany), el **mapa compartit dels punts** on hi ha llaunes (Nou Barris, la Sagrera, la resta de la ciutat) i el **seguiment per correu** durant els sis mesos (solstici, equinocci).
+
 ### Infraestructura i deploy
 - [x] VPS: `/admin/` té `chmod 777` — PHP pot escriure `analytics-cache.json`
 - [x] Dashboard `/admin/` funciona — clicar "↻ actualitzar" per regenerar dades
