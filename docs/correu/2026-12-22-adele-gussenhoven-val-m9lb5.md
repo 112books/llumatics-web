@@ -23,15 +23,14 @@ Comprovat a `www/admin/vals.db` (SSH, només lectura, 2026-12-22):
 
 - `id 37` · `created_at 2026-12-22 16:45:46` · `estat actiu` · `notes` buides.
 - El val el va crear sol el flux del web: formulari de `/en/regala/` → **PayPal** (`onApprove`) →
-  `POST /form-handler.php` (tipus `val`) → `INSERT` a `vals` + avís intern a info@llumatics.com
+  `POST /form-handler.php` (tipus `val`) → `INSERT` a `vals` + avís intern a hola@llumatics.com
   + correu de confirmació al comprador amb el codi.
 - **Adèle ja té el codi**: el correu automàtic del formulari li va arribar el mateix 22/12 i la
   pantalla d'èxit li va donar el **val imprimible** (`window.print()`).
-- **OJO — el correu automàtic és en català**: `form-handler.php` L197–209 té l'assumpte i el cos
-  escrits a mà en català («El teu val-regal Llumàtics — …» / «Gràcies per regalar un val de
-  Llumàtics a …»); l'argument `$lang` de `llum_send_html()` només canvia l'`<html lang>` i
-  l'enllaç del peu legal. Adèle va rebre, doncs, un correu amb el títol i el cos en català.
-  → **Pendent:** traduir el cos del correu de val-regal (CA/ES/EN).
+- **El correu automàtic era en català** — `form-handler.php` tenia l'assumpte i el cos escrits a
+  mà en català i l'argument `$lang` de `llum_send_html()` només canviava l'`<html lang>` i el
+  peu legal: Adèle va rebre la confirmació en català tot i comprar des de `/en/regala/`.
+  **Corregit el mateix 2026-12-22** i **reenviat en anglès** (vegeu el seguiment).
 - A l'avís de PayPal hi consta l'**adreça postal de la compradora** (23 Rue Emile Zola,
   92240 Malakoff, França) — per si es vol enviar el val imprès per correu ordinari (el flux
   normal és imprimir-lo des del navegador; el web no envia res físic).
@@ -90,8 +89,17 @@ Llumàtics · Nau Bostik, La Sagrera · hola@llumatics.com · llumatics.com
 - [x] Val verificat a `vals.db` (2026-12-22): `id 37`, actiu, 120 €, per a Steve Gussenhoven,
       comprat per Adèle Gussenhoven, caduca el 2027-06-22.
 - [x] Apuntat a `docs/control-cursos.md` (taula «Vals-regal» i notes del val).
-- [ ] Enviar aquest correu a Adèle (o el text que decideixi Joan).
+- [x] **Correu automàtic de confirmació traduït** (2026-12-22, vespre): `llum_val_buyer_mail()`
+      a `mailer.php` construeix l'assumpte, el títol, el cos i el text pla en **CA/ES/EN** segons
+      el camp `lang` de la pàgina de compra; la caducitat surt com a data llegible («22 June
+      2027») i el botó apunta al `/regala/` de l'idioma. L'avís intern a hola@llumatics.com
+      continua en català i ara porta el camp `Idioma`.
+- [x] **Reenviat en anglès el 2026-12-22, 18:30** — `POST` a `/form-handler.php` (`type=val`,
+      `lang=en`, mateixes dades): `{"ok":true}` i **cap fila nova** a `vals.db`
+      (`INSERT OR IGNORE`; el val segueix sent `id 37`, actiu).
+- [x] **Pujat al VPS a mà** (`form-handler.php` està exclòs del rsync): `scp` primer de
+      `mailer.php` i després de `form-handler.php`, amb còpies `*.bak-20261222`.
+- [ ] Si es vol, enviar també el **text personal** d'aquest document (explica el taller i com es
+      demana dia amb més detall que el correu automàtic).
 - [ ] Si algú escriu per bescanviar-lo: acordar dia amb Steve → agenda (sessió privada,
       `status: full` + `max_places: 1`) i marcar el val com a *bescanviat* a `vals.db`.
-- [ ] Traduir el cos del correu automàtic de val-regal (`form-handler.php` L197–209), ara en català
-      fix.

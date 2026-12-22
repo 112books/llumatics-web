@@ -185,11 +185,17 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 - **Cap data programada**: Guinneol és sota demanda, així que el destinatari ha d'escriure
   per pactar dia (sense agenda fins que hi hagi data).
 - **Adèle ja té el codi**: el correu automàtic de `form-handler.php` li va arribar el mateix
-  22/12 i la pantalla d'èxit li va ensenyar el **val imprimible**. **Però el correu automàtic
-  és en català** (assumpte i cos escrits a mà a `form-handler.php` L197–209; l'argument
-  `$lang` només canvia l'`<html lang>` i el peu legal) → pendent de traduir.
-- **Esborrany de resposta a Adèle**: `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`
-  (en anglès: codi, taller, validesa i com es demana dia). **Pendent d'enviar.**
+  22/12 i la pantalla d'èxit li va ensenyar el **val imprimible**. El correu automàtic **li va
+  arribar en català** (l'assumpte i el cos eren escrits a mà en català) tot i comprar des de
+  `/en/regala/`.
+- **2026-12-22 (vespre) — correu traduït i reenviat en anglès**: `llum_val_buyer_mail()`
+  (`mailer.php`) fa l'assumpte, el títol, el cos i el text pla en **CA/ES/EN** segons el camp
+  `lang` de la pàgina de compra, amb la caducitat com a data llegible i el botó cap al
+  `/regala/` de l'idioma; l'avís intern continua en català i ara porta `Idioma`. Pujat a mà
+  al VPS (`mailer.php` i `form-handler.php`, còpies `*.bak-20261222`) i **reenviat a Adèle
+  amb un `POST` a `/form-handler.php`** (`type=val`, `lang=en`): `{"ok":true}`, cap fila nova.
+- **Esborrany del text personal per a Adèle** (opcional, explica el taller i com es demana dia
+  amb més detall): `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`, en anglès.
 - **Adreça postal de la compradora** (a l'avís de PayPal): 23 Rue Emile Zola, 92240
   Malakoff, França — només per si es vol enviar el val imprès per correu ordinari; el flux
   normal és imprimir-lo des del navegador.
@@ -238,8 +244,8 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
       (i també els reemborsaments). PayPal queda només al val-regal.
 - [ ] **Òscar Javierre (consulta web, 2026-12-19)** — vol regalar alguna cosa creativa a la seva noia; resposta enviada el 19/12 (`docs/correu/2026-12-19-oscar-javierre-val-regal.md`). Si compra un **val-regal**: comprovar l'alta a `/admin/vals.php` i apuntar-la a la taula de «Vals-regal» d'aquest fitxer. Si tria un taller amb data (Film Swap 16/01/2027), confirmar plaça i càmera de 35 mm pròpia; si en tria un de sota demanda, pactar dia.
 - [x] **Adèle Gussenhoven (consulta web, 2026-12-19)** — volia un **val-regal per al taller Guinneol** (2 h, 120 € 1 persona); resposta enviada el 19/12 amb el flux de `/en/regala/` (`docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`). **Va comprar el val el 2026-12-22** (PayPal, 120 €) → codi **`LLM-2026-M9LB5`**, per a **Steve Gussenhoven**, missatge «Merry Christmas!», **actiu** a `vals.db` (`id 37`), caduca el **2027-06-22**. Fila a la taula de «Vals-regal» i notes del val. **Regal de Nadal.**
-- [ ] **Val LLM-2026-M9LB5** — **enviar el correu de resposta a Adèle** amb el codi, el taller i com es demana dia: esborrany a `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md` (en anglès). El correu automàtic del formulari ja li va arribar, però **en català**.
+- [x] **Val LLM-2026-M9LB5** — **confirmació reenviada en anglès el 2026-12-22 (18:30)**: Adèle havia rebut el correu automàtic **en català** tot i comprar des de `/en/regala/`. Es va traduir el correu (vegeu el pendent de sota) i es va reenviar amb un `POST` a `/form-handler.php` (`type=val`, `lang=en`): `{"ok":true}`, cap fila nova a `vals.db`. Esborrany del text personal (opcional) a `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`.
 - [ ] **Val LLM-2026-M9LB5** — quan Steve (o Adèle) escrigui per fer el taller: pactar dia, publicar la sessió a l'agenda com a **sessió privada** (`status: "full"` + `max_places: 1`, amb els `.ics` a mà) i **marcar el val com a *bescanviat*** a `vals.db`.
-- [ ] **Correu automàtic del val-regal en català** — `form-handler.php` L197–209 té l'assumpte i el cos escrits a mà en català; l'argument `$lang` de `llum_send_html()` només canvia l'`<html lang>` i el peu legal. Traduir-lo (CA/ES/EN) perquè qui compra des de `/en/regala/` o `/es/regala/` el rebi en el seu idioma.
+- [x] **Correu automàtic del val-regal en català** — **FET el 2026-12-22**: `llum_val_buyer_mail()` a `mailer.php` construeix assumpte, títol, cos i text pla en **CA/ES/EN** segons el camp `lang` de la pàgina (`/regala/`, `/es/regala/`, `/en/regala/`), amb la caducitat com a data llegible i el botó cap al `/regala/` de l'idioma. L'avís intern continua en català i ara porta el camp `Idioma`. Pujat a mà al VPS (`mailer.php` i `form-handler.php`, còpies `*.bak-20261222`). Manual actualitzat: `docs/manuals/operacions-pagaments.md` §2.
 - [ ] **Canvi pendent: Guinneol hauria de ser de 3 h, no de 2 h** — **es deixa sense tocar, sense data prevista** (Joan, 2026-12-19: no es fa ara perquè Adele Gussenhoven el vol regalar i quedaria lleig canviar-lo després d'haver-li dit 2 h i 120 €; 2026-12-20: es planteja fer-ho en una setmana i es descarta). Quan es faci: `durada_hores: 3` a `content/{ca,es,en}/tallers/guinneol/index.md` i preus nous amb la fórmula (3 × 50 + 20 = 170 €): **170 / 97 / 73 / 61 €**. El cos de la fitxa no diu cap durada, així que només cal tocar el frontmatter. Val a dir què es fa amb un val de 120 € ja emès (respectar-lo o demanar la diferència). **Nota (2026-12-22):** ja n'hi ha un de venut — **`LLM-2026-M9LB5`** (120 €, Guinneol, per a Steve Gussenhoven, actiu fins al 2027-06-22).
 
