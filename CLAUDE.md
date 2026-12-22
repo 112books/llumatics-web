@@ -470,6 +470,13 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-22 — Apuntat (sense fer): apartat «Aplicacions útils» amb les webapps de laboratori i estenopeica
+
+- **Pendent nou a `CLAUDE.md`** (*Pendent / Properes sessions* → «Secció de webapps de laboratori i estenopeica»): **fer un apartat amb les webapps desenvolupades amb LinuxBCN.com** per a les tasques de laboratori i la fotografia estenopèica. **Només apuntat el 2026-12-22, sense començar.**
+- **Webapps** (pàgines comprovades el 2026-12-22): **Positivador** `https://linuxbcn.com/ca/projectes/app-positivador/` (200; invertir negatius en temps real; ja té post al blog `content/ca/blog/positivador-app.md`) · **Rellotge de laboratori** `https://linuxbcn.com/ca/projectes/rellotge-laboratori/` (**en construcció: fa 404 avui**; no enllaçar-hi fins que hi sigui) · **Estenop** `https://linuxbcn.com/ca/projectes/app-estenop/` (200; calculadora d'exposició pinhole, «en desenvolupament» a la seva pàgina).
+- **Candidat de Joan per a la ubicació (2026-12-22): a sota de la pàgina d'Espais (`/espais/`), una subsecció «Aplicacions útils»** — encaixa amb el to de la pàgina, que ja llista equipament (fotòmetres, mesuradors de pH, termòmetres…). Lloc natural: després de «La biblioteca» i abans de «Com arribar-hi» (`content/{ca,es,en}/espais/_index.md`). Per decidir: text amb enllaços o targetes amb imatge, i fer-ho en **CA/ES/EN**.
+- **Alternatives:** pàgina pròpia tipus `/apps/`, secció de `/laboratori-fotografic-barcelona/`, bloc a la portada o la fitxa de `fotografia-estenopeica`.
+
 ### 2026-12-21 — Sessió del positivat feta: material lliurat a Leo amb l'enllaç de la ressenya de Google
 
 - **Sessió del 21/12 (17–20 h) feta** — Leo (Lleonard Avalos) + Sara López, 194 € cobrats per Bizum el 15/12. Fila de `docs/control-cursos.md` marcada **Fet**.
@@ -953,6 +960,26 @@ python3 scripts/generate-thumbs.py
 ## Pendent / Properes sessions
 
 > **Convenció (2026-10-02):** els pendents completats es marquen `[x]` i es conserven amb la data de resolució. **Mai s'esborren**: la llista és un registre acumulatiu de tot el que s'ha fet i del que queda.
+
+### Secció de webapps de laboratori i estenopeica — PENDENT (on? → candidat: `/espais/`)
+
+- [ ] **Fer un apartat amb les webapps que hem desenvolupat amb LinuxBCN.com** per a les tasques de
+      laboratori i la fotografia estenopèica. **Només apuntat el 2026-12-22, sense començar.**
+  - **Candidat de Joan (2026-12-22): a sota de la pàgina d'Espais (`/espais/`), una subsecció
+    «Aplicacions útils»** — encaixa perquè la pàgina ja llista equipament
+    (fotòmetres, mesuradors de pH, termòmetres…). Lloc natural dins la pàgina: després de
+    «La biblioteca» i abans de «Com arribar-hi» (`content/{ca,es,en}/espais/_index.md`).
+    Falta decidir si és una subsecció de text amb enllaços o unes targetes amb imatge, i
+    fer-lo als **tres idiomes** (CA/ES/EN) i actualitzar `description` si cal.
+  - **Positivador** (invertir negatius en temps real amb la càmera del dispositiu):
+    https://linuxbcn.com/ca/projectes/app-positivador/ — ja té post al blog
+    (`content/ca/blog/positivador-app.md`).
+  - **Rellotge de laboratori**: https://linuxbcn.com/ca/projectes/rellotge-laboratori/ —
+    **la pàgina és en construcció ara mateix** (la URL feia 404 el 2026-12-22; no enllaçar-hi fins que hi sigui).
+  - **Estenop** (calculadora d'exposició pinhole: càlcul i reciprocitat per a més de 20 emulsions):
+    https://linuxbcn.com/ca/projectes/app-estenop/ — la seva pàgina encara diu «en desenvolupament».
+  - **Alternatives si no acaba d'encaixar a Espais:** pàgina pròpia (tipus `/apps/`), secció de
+    `/laboratori-fotografic-barcelona/`, bloc a la portada o fitxa de `fotografia-estenopeica`.
 
 ### Infraestructura i deploy
 - [x] VPS: `/admin/` té `chmod 777` — PHP pot escriure `analytics-cache.json`
