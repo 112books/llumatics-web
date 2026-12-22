@@ -137,6 +137,7 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 |------|--------|--------|-------|-----------|--------|--------|-------|
 | LLM-2026-0X2ZB | Taller d'iniciació a la fotografia analògica | 220 € | Alejandra Céspedes Antolin · alejandracean@gmail.com | elenavigoolivan@gmail.com | 2026-07-17 | 2027-01-17 | **Bescanviat** (sessió 23/11/2026) |
 | LLM-2026-OPUH9 | Introduction to darkroom printing | 170 € | Nataliia Lisohurska | mdkisselgof@gmail.com | 2026-08-11 | 2027-02-11 | **Bescanviat** (sessió 06/02/2027) — marcat a `vals.db` el 2026-12-22 |
+| LLM-2026-M9LB5 | Guinneol: develop with Guinness | 120 € | Steve Gussenhoven | Adèle Gussenhoven · danse.adele@gmail.com | 2026-12-22 | 2027-06-22 | **Actiu** (regal de Nadal) |
 
 ### Notes del val LLM-2026-OPUH9
 
@@ -163,6 +164,35 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
   fins l'11/02/2027, que el taller és sota demanda, que **a partir de l'11 de gener de 2027**
   ens hi adaptem, i se li pregunta **setmana o dissabte** i **matí o tarda**.
   **No se li ha ofert la segona plaça de 97 €** (tret del correu per decisió de Joan).
+
+### Notes del val LLM-2026-M9LB5
+
+- **2026-12-22, 16:45 — venut per PayPal a `/en/regala/`**: **Adèle Gussenhoven**
+  (`danse.adele@gmail.com`) compra un val-regal de **120 €** per al taller
+  [guinneol](/tallers/guinneol/) (**Guinneol: develop with Guinness**), **per a
+  Steve Gussenhoven** i amb el missatge **«Merry Christmas!»** — és un **regal de Nadal**.
+  La mateixa Adèle havia escrit el 19/12 preguntant com es comprava el val
+  (`docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`).
+- **El val el va crear el flux del web** (formulari → PayPal `onApprove` →
+  `POST /form-handler.php` tipus `val`), comprovat a `www/admin/vals.db` (SSH, només
+  lectura): `id 37`, `estat actiu`, `data_compra 2026-12-22`, `data_caducitat 2027-06-22`,
+  `paypal_order 0P313013JR484972S`, `created_at 2026-12-22 16:45:46`, `notes` buides.
+  L'avís de PayPal porta la transacció `6NT12667XG716712F` i l'import de 120,00 €.
+- **Cobreix la plaça sencera**: 120 € = `preu_1` actual de Guinneol (2 h, màx. 4, **sota
+  demanda**, intermedi). **No cal cobrar res**; si vol venir amb algú, la segona plaça són
+  68 € (`preu_2`) — **no s'ha ofert al correu**.
+- **Caduca el 2027-06-22** (6 mesos des del 22/12/2026): té tot el 2027 per endavant.
+- **Cap data programada**: Guinneol és sota demanda, així que el destinatari ha d'escriure
+  per pactar dia (sense agenda fins que hi hagi data).
+- **Adèle ja té el codi**: el correu automàtic de `form-handler.php` li va arribar el mateix
+  22/12 i la pantalla d'èxit li va ensenyar el **val imprimible**. **Però el correu automàtic
+  és en català** (assumpte i cos escrits a mà a `form-handler.php` L197–209; l'argument
+  `$lang` només canvia l'`<html lang>` i el peu legal) → pendent de traduir.
+- **Esborrany de resposta a Adèle**: `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`
+  (en anglès: codi, taller, validesa i com es demana dia). **Pendent d'enviar.**
+- **Adreça postal de la compradora** (a l'avís de PayPal): 23 Rue Emile Zola, 92240
+  Malakoff, França — només per si es vol enviar el val imprès per correu ordinari; el flux
+  normal és imprimir-lo des del navegador.
 
 ## Pendent
 
@@ -207,6 +237,9 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
       que ja no és una opció de pagament — **fet el 2026-12-16**: Bizum o transferència
       (i també els reemborsaments). PayPal queda només al val-regal.
 - [ ] **Òscar Javierre (consulta web, 2026-12-19)** — vol regalar alguna cosa creativa a la seva noia; resposta enviada el 19/12 (`docs/correu/2026-12-19-oscar-javierre-val-regal.md`). Si compra un **val-regal**: comprovar l'alta a `/admin/vals.php` i apuntar-la a la taula de «Vals-regal» d'aquest fitxer. Si tria un taller amb data (Film Swap 16/01/2027), confirmar plaça i càmera de 35 mm pròpia; si en tria un de sota demanda, pactar dia.
-- [ ] **Adele Gussenhoven (consulta web, 2026-12-19)** — vol **val-regal per al taller Guinneol** (2 h, 120 € 1 persona); resposta enviada el 19/12 amb el flux de `/en/regala/` (`docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`). Si compra el val: comprovar l'alta a `/admin/vals.php` i apuntar-la a la taula de «Vals-regal». Si el demana a mà, emetre'l i passar-li el codi. Si vol fer el taller, pactar dia (Guinneol és sota demanda).
-- [ ] **Canvi pendent: Guinneol hauria de ser de 3 h, no de 2 h** — **es deixa sense tocar, sense data prevista** (Joan, 2026-12-19: no es fa ara perquè Adele Gussenhoven el vol regalar i quedaria lleig canviar-lo després d'haver-li dit 2 h i 120 €; 2026-12-20: es planteja fer-ho en una setmana i es descarta). Quan es faci: `durada_hores: 3` a `content/{ca,es,en}/tallers/guinneol/index.md` i preus nous amb la fórmula (3 × 50 + 20 = 170 €): **170 / 97 / 73 / 61 €**. El cos de la fitxa no diu cap durada, així que només cal tocar el frontmatter. Val a dir què es fa amb un val de 120 € ja emès (respectar-lo o demanar la diferència).
+- [x] **Adèle Gussenhoven (consulta web, 2026-12-19)** — volia un **val-regal per al taller Guinneol** (2 h, 120 € 1 persona); resposta enviada el 19/12 amb el flux de `/en/regala/` (`docs/correu/2026-12-19-adele-gussenhoven-guinneol-val-regal.md`). **Va comprar el val el 2026-12-22** (PayPal, 120 €) → codi **`LLM-2026-M9LB5`**, per a **Steve Gussenhoven**, missatge «Merry Christmas!», **actiu** a `vals.db` (`id 37`), caduca el **2027-06-22**. Fila a la taula de «Vals-regal» i notes del val. **Regal de Nadal.**
+- [ ] **Val LLM-2026-M9LB5** — **enviar el correu de resposta a Adèle** amb el codi, el taller i com es demana dia: esborrany a `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md` (en anglès). El correu automàtic del formulari ja li va arribar, però **en català**.
+- [ ] **Val LLM-2026-M9LB5** — quan Steve (o Adèle) escrigui per fer el taller: pactar dia, publicar la sessió a l'agenda com a **sessió privada** (`status: "full"` + `max_places: 1`, amb els `.ics` a mà) i **marcar el val com a *bescanviat*** a `vals.db`.
+- [ ] **Correu automàtic del val-regal en català** — `form-handler.php` L197–209 té l'assumpte i el cos escrits a mà en català; l'argument `$lang` de `llum_send_html()` només canvia l'`<html lang>` i el peu legal. Traduir-lo (CA/ES/EN) perquè qui compra des de `/en/regala/` o `/es/regala/` el rebi en el seu idioma.
+- [ ] **Canvi pendent: Guinneol hauria de ser de 3 h, no de 2 h** — **es deixa sense tocar, sense data prevista** (Joan, 2026-12-19: no es fa ara perquè Adele Gussenhoven el vol regalar i quedaria lleig canviar-lo després d'haver-li dit 2 h i 120 €; 2026-12-20: es planteja fer-ho en una setmana i es descarta). Quan es faci: `durada_hores: 3` a `content/{ca,es,en}/tallers/guinneol/index.md` i preus nous amb la fórmula (3 × 50 + 20 = 170 €): **170 / 97 / 73 / 61 €**. El cos de la fitxa no diu cap durada, així que només cal tocar el frontmatter. Val a dir què es fa amb un val de 120 € ja emès (respectar-lo o demanar la diferència). **Nota (2026-12-22):** ja n'hi ha un de venut — **`LLM-2026-M9LB5`** (120 €, Guinneol, per a Steve Gussenhoven, actiu fins al 2027-06-22).
 
