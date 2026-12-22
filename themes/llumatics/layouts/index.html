@@ -160,7 +160,7 @@
       {{ if eq $lang "es" }}{{ $nom = .nom_es }}{{ $desc = .desc_es }}{{ end }}
       {{ if eq $lang "en" }}{{ $nom = .nom_en }}{{ $desc = .desc_en }}{{ end }}
       <a href="{{ printf "%s#%s" $urlEines .slug }}" class="utilitat-tile">
-        <span class="utilitat-tile__icon" aria-hidden="true">{{ .icon }}</span>
+        {{ with .icona }}<img class="utilitat-tile__icon" src="{{ printf "%s%s" site.BaseURL (strings.TrimPrefix "/" .) }}" alt="" width="32" height="32" loading="lazy">{{ end }}
         <h3 class="utilitat-tile__name">{{ $nom }}</h3>
         <p class="utilitat-tile__desc">{{ $desc }}</p>
         <span class="utilitat-tile__arrow" aria-hidden="true">→</span>

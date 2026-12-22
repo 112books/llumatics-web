@@ -1,16 +1,20 @@
-# Eines pròpies de Llumàtics (desenvolupades amb LinuxBCN.com).
+# Eines pròpies de Llumàtics (amb la col·laboració de LinuxBCN.com).
 #
 # ORDRE: el d'aquesta llista és el de la portada (/ bloc "Utilitats") i el de
 # les seccions del post del blog content/{ca,es,en}/blog/eines-propies.md.
 # El camp `slug` ha de coincidir amb l'àncora de la secció del post
 # (#positivador, #rellotge-de-laboratori, #estenop).
 #
-# Els noms són els de linuxbcn.com i NO es tradueixen. Les pàgines de LinuxBCN
-# existeixen en CA i EN; en ES no hi són (linuxbcn.com/es/... cau a la portada
-# en català), per això url_es apunta a la versió CA.
+# Els noms són els de linuxbcn.com i NO es tradueixen.
+# `icona`: la icona pròpia de cada app (descarregada dels seus webs):
+#   positivador -> https://positivador.linuxbcn.com/icon.svg
+#   rellotge    -> https://112books.github.io/rellotge-laboratori/icones/icona-192.png
+#   estenop     -> https://estenop.linuxbcn.com/icon.svg
+# Les pàgines de LinuxBCN existeixen en CA i EN; en ES no hi són
+# (linuxbcn.com/es/... cau a la portada en català), per això url_es apunta a /ca/.
 
 - slug: positivador
-  icon: "◐"
+  icona: "/images/utilitats/positivador.svg"
   nom: "Positivador"
   nom_es: "Positivador"
   nom_en: "Positivador"
@@ -22,7 +26,7 @@
   url_en: "https://linuxbcn.com/en/projectes/app-positivador/"
 
 - slug: rellotge-de-laboratori
-  icon: "◷"
+  icona: "/images/utilitats/rellotge-laboratori.png"
   nom: "Rellotge de laboratori"
   nom_es: "Rellotge de laboratori"
   nom_en: "Darkroom Timer"
@@ -34,7 +38,7 @@
   url_en: "https://linuxbcn.com/en/projectes/rellotge-laboratori/"
 
 - slug: estenop
-  icon: "◎"
+  icona: "/images/utilitats/estenop.svg"
   nom: "Estenop"
   nom_es: "Estenop"
   nom_en: "Estenop"

@@ -106,7 +106,7 @@ The library is available to students during workshops. It is not a public refere
 
 ## Handy apps {#aplicacions}
 
-We have built a few web tools with [LinuxBCN](https://linuxbcn.com/en/) for darkroom work and pinhole photography. They are free, they run in the browser and there is nothing to install.
+We have built a few web tools with the collaboration of [LinuxBCN](https://linuxbcn.com/en/) for darkroom work and pinhole photography. They are free, they run in the browser and there is nothing to install.
 
 - **[Positivador](https://linuxbcn.com/en/projectes/app-positivador/)** — to see negatives as positives with your phone's camera before printing them.
 - **[Darkroom timer](https://linuxbcn.com/en/projectes/rellotge-laboratori/)** — a darkroom clock in red light, with the developing times already set; it works offline and on old iPads too.

@@ -2233,10 +2233,20 @@ a.recorregut-stop__name:hover {
 }
 
 .utilitat-tile__icon {
-  font-size: 1.15rem;
-  line-height: 1;
-  color: var(--color-accent-dark);
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
   margin-bottom: var(--space-1);
+}
+
+/* Icona de cada app dins del títol d'una secció del post (markdown inline) */
+.post-ico {
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.18em;
+  margin-right: 0.45em;
+  border-radius: 4px;
 }
 
 .utilitat-tile__name {
