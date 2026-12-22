@@ -39,6 +39,11 @@ section_blocs_cta: "Veure totes les línies"
 section_blog_eyebrow: "Blog"
 section_blog_title: "Del laboratori"
 
+section_utilitats_eyebrow: "Utilitats"
+section_utilitats_title: "Eines pròpies"
+section_utilitats_subtitle: "Tres aplicacions web que hem desenvolupat amb LinuxBCN per al laboratori i la fotografia estenopeica. No són cursos: són eines."
+section_utilitats_cta: "Com funcionen"
+
 see_all_courses: "Veure tots els tallers"
 see_full_agenda: "Veure agenda completa"
 read_more: "Llegir més"

@@ -1,0 +1,46 @@
+# Eines pròpies de Llumàtics (desenvolupades amb LinuxBCN.com).
+#
+# ORDRE: el d'aquesta llista és el de la portada (/ bloc "Utilitats") i el de
+# les seccions del post del blog content/{ca,es,en}/blog/eines-propies.md.
+# El camp `slug` ha de coincidir amb l'àncora de la secció del post
+# (#positivador, #rellotge-de-laboratori, #estenop).
+#
+# Els noms són els de linuxbcn.com i NO es tradueixen. Les pàgines de LinuxBCN
+# existeixen en CA i EN; en ES no hi són (linuxbcn.com/es/... cau a la portada
+# en català), per això url_es apunta a la versió CA.
+
+- slug: positivador
+  icon: "◐"
+  nom: "Positivador"
+  nom_es: "Positivador"
+  nom_en: "Positivador"
+  desc: "Els negatius, en positiu i en temps real amb la càmera del mòbil."
+  desc_es: "Los negativos, en positivo y en tiempo real con la cámara del móvil."
+  desc_en: "Negatives as positives, live, with your phone's camera."
+  url: "https://linuxbcn.com/ca/projectes/app-positivador/"
+  url_es: "https://linuxbcn.com/ca/projectes/app-positivador/"
+  url_en: "https://linuxbcn.com/en/projectes/app-positivador/"
+
+- slug: rellotge-de-laboratori
+  icon: "◷"
+  nom: "Rellotge de laboratori"
+  nom_es: "Rellotge de laboratori"
+  nom_en: "Darkroom Timer"
+  desc: "Rellotge de cambra fosca amb llum vermella i els temps de revelat ja posats."
+  desc_es: "Reloj de cuarto oscuro con luz roja y los tiempos de revelado ya puestos."
+  desc_en: "A darkroom clock in red light, with the developing times already set."
+  url: "https://linuxbcn.com/ca/projectes/rellotge-laboratori/"
+  url_es: "https://linuxbcn.com/ca/projectes/rellotge-laboratori/"
+  url_en: "https://linuxbcn.com/en/projectes/rellotge-laboratori/"
+
+- slug: estenop
+  icon: "◎"
+  nom: "Estenop"
+  nom_es: "Estenop"
+  nom_en: "Estenop"
+  desc: "Calculadora d'exposició per a càmeres estenopeiques."
+  desc_es: "Calculadora de exposición para cámaras estenopeicas."
+  desc_en: "Exposure calculator for pinhole cameras."
+  url: "https://linuxbcn.com/ca/projectes/app-estenop/"
+  url_es: "https://linuxbcn.com/ca/projectes/app-estenop/"
+  url_en: "https://linuxbcn.com/en/projectes/app-estenop/"

@@ -2205,6 +2205,66 @@ a.recorregut-stop__name:hover {
   flex: 1;
 }
 
+/* ── Utilitats (home) — eines pròpies ───────────────────────────────────── */
+.utilitats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin-block: var(--space-6);
+}
+
+.utilitat-tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: inherit;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.utilitat-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.07);
+  border-color: var(--color-accent);
+}
+
+.utilitat-tile__icon {
+  font-size: 1.15rem;
+  line-height: 1;
+  color: var(--color-accent-dark);
+  margin-bottom: var(--space-1);
+}
+
+.utilitat-tile__name {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  line-height: 1.25;
+  margin: 0;
+}
+
+.utilitat-tile__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.55;
+  margin: 0;
+  flex: 1;
+}
+
+.utilitat-tile__arrow {
+  font-size: var(--text-sm);
+  color: var(--color-accent-dark);
+  margin-top: var(--space-2);
+  transition: transform var(--transition);
+}
+
+.utilitat-tile:hover .utilitat-tile__arrow {
+  transform: translateX(4px);
+}
+
 /* ── Breadcrumb ──────────────────────────────────────────────────────────── */
 .breadcrumb {
   display: flex;
@@ -2345,6 +2405,7 @@ a.recorregut-stop__name:hover {
 @media (max-width: 768px) {
   .blocs-grid { grid-template-columns: repeat(2, 1fr); }
   .blog-preview-grid { grid-template-columns: 1fr; }
+  .utilitats-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {

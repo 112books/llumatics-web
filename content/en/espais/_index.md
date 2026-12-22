@@ -112,6 +112,8 @@ We have built a few web tools with [LinuxBCN](https://linuxbcn.com/en/) for dark
 - **[Darkroom timer](https://linuxbcn.com/en/projectes/rellotge-laboratori/)** — a darkroom clock in red light, with the developing times already set; it works offline and on old iPads too.
 - **[Estenop](https://linuxbcn.com/en/projectes/app-estenop/)** — exposure calculator for pinhole cameras, with reciprocity worked out for more than twenty films (still in development).
 
+We wrote about all three on the blog: **[Our own tools](/en/blog/eines-propies/)**.
+
 ---
 
 ## Getting here
