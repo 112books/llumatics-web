@@ -59,8 +59,10 @@
 
 # Activat el 5 de novembre per començar la difusió del taller de postals
 # (finestra 5 nov – 11 des; es tanca sol l'endemà del taller).
+# 2026-12-22: desactivat (la finestra ja havia passat; el pop-up actiu és el
+# del film-swap, 16 des – 16 gen).
 - id: "nadal"
-  actiu: true
+  actiu: false
   inici: "2026-11-05"
   fi: "2026-12-11"
   data: "2026-12-11"
