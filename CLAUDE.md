@@ -473,14 +473,15 @@ python3 scripts/generate-thumbs.py
 ### 2026-12-22 — Apuntat (sense fer): apartat «Aplicacions útils» amb les webapps de laboratori i estenopeica
 
 - **Pendent nou a `CLAUDE.md`** (*Pendent / Properes sessions* → «Secció de webapps de laboratori i estenopeica»): **fer un apartat amb les webapps desenvolupades amb LinuxBCN.com** per a les tasques de laboratori i la fotografia estenopèica. **Només apuntat el 2026-12-22, sense començar.**
-- **Webapps** (pàgines comprovades el 2026-12-22): **Positivador** `https://linuxbcn.com/ca/projectes/app-positivador/` (200; invertir negatius en temps real; ja té post al blog `content/ca/blog/positivador-app.md`) · **Rellotge de laboratori** `https://linuxbcn.com/ca/projectes/rellotge-laboratori/` (**en construcció: fa 404 avui**; no enllaçar-hi fins que hi sigui) · **Estenop** `https://linuxbcn.com/ca/projectes/app-estenop/` (200; calculadora d'exposició pinhole, «en desenvolupament» a la seva pàgina).
+- **Webapps** (pàgines comprovades el 2026-12-22): **Positivador** `https://linuxbcn.com/ca/projectes/app-positivador/` (200; invertir negatius en temps real; ja té post al blog `content/ca/blog/positivador-app.md`) · **Rellotge de laboratori** `https://linuxbcn.com/ca/projectes/rellotge-laboratori/` (el 22/12 al matí feia 404 — **ja publicat el mateix dia**, vegeu més avall) · **Estenop** `https://linuxbcn.com/ca/projectes/app-estenop/` (200; calculadora d'exposició pinhole, «en desenvolupament» a la seva pàgina).
 - **Candidat de Joan per a la ubicació (2026-12-22): a sota de la pàgina d'Espais (`/espais/`), una subsecció «Aplicacions útils»** — encaixa amb el to de la pàgina, que ja llista equipament (fotòmetres, mesuradors de pH, termòmetres…). Lloc natural: després de «La biblioteca» i abans de «Com arribar-hi» (`content/{ca,es,en}/espais/_index.md`). Per decidir: text amb enllaços o targetes amb imatge, i fer-ho en **CA/ES/EN**.
 - **Alternatives:** pàgina pròpia tipus `/apps/`, secció de `/laboratori-fotografic-barcelona/`, bloc a la portada o la fitxa de `fotografia-estenopeica`.
 - **Sincronització i tancament (22/12, 01:37–01:45)** — commit `acb9f2bd3` a `develop` (només `CLAUDE.md`: `MEMORY.md` és `.gitignore` i queda local), merge `--no-ff` a `main` → `34e903636`, push i **Deploy → Producció `50936773972` verd al primer intent**. En directe a 200: `/`, `/espais/`, `/en/espais/` i `/tallers/`. **Cap canvi de contingut al web**: tot el del dia és documentació.
 - **Segon push (la nota de tancament) — *Setup SSH* un altre cop** — `36e7d5e32` a `develop` i merge a `main` → `e4f56a657`; el **Deploy → Producció `50937219199` va fallar a *Setup SSH*** (el mateix símptoma transitori del 16, 20 i 21/12; el build de Hugo passava). **Re-run de l'intent fallit** (`gh run rerun 50937219199 --failed`) → **verd a l'intent #2**. Comprovat en directe a 200: `/`, `/espais/`, `/en/espais/`, `/tallers/` i `/regala/`. **Pauta:** re-run de l'intent fallit, no cal re-llançar res.
 - **Control horari** — `.taques/llumatics/2026-12-22.md` i `.taques-central/2026-12-22.md`: **3 tasques, ~0,75 h** (apuntar el pendent 15 min · tancament i sincronització 20 min · re-run del deploy 10 min).
 - **Tercer push (aquesta nota) — *Setup SSH* sí** — `0355eb0fb` a `develop`, merge a `main` → `ebe702cd9`; **Deploy → Producció `50937857883` verd al primer intent**.
-- **Estat final del dia (22/12)** — `origin/develop` = `origin/main` al darrer commit de tancament (merge a `main`, deploy `50937857883` verd), arbre net, cap run pendent ni fallida; el pendent de l'apartat «Aplicacions útils» queda obert i apuntat.
+- **Rellotge de laboratori JA ÉS EN LÍNIA (22/12, 07:10)** — Joan avisa que la pàgina ja existeix (el matí del 22/12). Comprovat a 200: `https://linuxbcn.com/ca/projectes/rellotge-laboratori/`, *«Rellotge de laboratori: rellotge de cambra fosca amb llum vermella»* — només negre i vermell, lluminositat fins al 15 %, xifres de fins a 200 px, temps típics a 20 °C (RC 1 min, fibra 3 min…), funciona sense internet i també en iPads vells, **programari lliure**; l'app és a `https://112books.github.io/rellotge-laboratori`. Actualitzat el pendent: **les tres webapps ja són vives**, així que el bloc «Aplicacions útils» es pot muntar quan es vulgui.
+- **Estat final del dia (22/12)** — `origin/develop` = `origin/main` al darrer commit de tancament (merge a `main`, deploy verd), arbre net, cap run pendent ni fallida; el pendent de l'apartat «Aplicacions útils» queda obert i apuntat.
 
 ### 2026-12-21 — Sessió del positivat feta: material lliurat a Leo amb l'enllaç de la ressenya de Google
 
@@ -979,10 +980,13 @@ python3 scripts/generate-thumbs.py
   - **Positivador** (invertir negatius en temps real amb la càmera del dispositiu):
     https://linuxbcn.com/ca/projectes/app-positivador/ — ja té post al blog
     (`content/ca/blog/positivador-app.md`).
-  - **Rellotge de laboratori**: https://linuxbcn.com/ca/projectes/rellotge-laboratori/ —
-    **la pàgina és en construcció ara mateix** (la URL feia 404 el 2026-12-22; no enllaçar-hi fins que hi sigui).
+  - **Rellotge de laboratori** (rellotge de cambra fosca amb llum vermella per al revelat de paper:
+    només negre i vermell, lluminositat fins al 15 %, funciona sense internet i també en iPads vells,
+    programari lliure): https://linuxbcn.com/ca/projectes/rellotge-laboratori/ — **ja està publicat**
+    (200 el 2026-12-22; el 22/12 al matí encara feia 404). L'app: https://112books.github.io/rellotge-laboratori
   - **Estenop** (calculadora d'exposició pinhole: càlcul i reciprocitat per a més de 20 emulsions):
     https://linuxbcn.com/ca/projectes/app-estenop/ — la seva pàgina encara diu «en desenvolupament».
+  - **Les tres URLs ja són vives (2026-12-22)**, així que l'apartat es pot muntar quan es vulgui.
   - **Alternatives si no acaba d'encaixar a Espais:** pàgina pròpia (tipus `/apps/`), secció de
     `/laboratori-fotografic-barcelona/`, bloc a la portada o fitxa de `fotografia-estenopeica`.
 
