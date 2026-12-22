@@ -222,6 +222,8 @@ Hem desenvolupat amb [LinuxBCN](https://linuxbcn.com/ca/) unes quantes eines web
 - **[Rellotge de laboratori](https://linuxbcn.com/ca/projectes/rellotge-laboratori/)** — rellotge de cambra fosca amb llum vermella, amb els temps de revelat ja posats; funciona sense internet i també en iPads vells.
 - **[Estenop](https://linuxbcn.com/ca/projectes/app-estenop/)** — calculadora d'exposició per a càmeres estenopeiques, amb càlcul de reciprocitat per a més de vint emulsions (encara en desenvolupament).
 
+Al blog hi hem dedicat una entrada: **[Eines pròpies](/blog/eines-propies/)**.
+
 ---
 
 ## Com arribar-hi

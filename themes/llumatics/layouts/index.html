@@ -140,4 +140,39 @@
 </section>
 {{ end }}
 
+{{/* ── Utilitats — eines pròpies (data/utilitats.yaml) ──────────────────── */}}
+{{ $eines := hugo.Data.utilitats }}
+{{ if $eines }}
+{{ $postEines := site.GetPage "/blog/eines-propies" }}
+{{ $urlEines := printf "%s%s/blog/eines-propies/" $siteRoot $lp }}
+{{ with $postEines }}{{ $urlEines = .RelPermalink }}{{ end }}
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__header">
+      <p class="section__eyebrow">{{ i18n "section_utilitats_eyebrow" }}</p>
+      <h2 class="section__title">{{ i18n "section_utilitats_title" }}</h2>
+      <p class="section__subtitle">{{ i18n "section_utilitats_subtitle" }}</p>
+    </div>
+    <div class="utilitats-grid">
+      {{ $lang := site.Language.Lang }}
+      {{ range $eines }}
+      {{ $nom := .nom }}{{ $desc := .desc }}
+      {{ if eq $lang "es" }}{{ $nom = .nom_es }}{{ $desc = .desc_es }}{{ end }}
+      {{ if eq $lang "en" }}{{ $nom = .nom_en }}{{ $desc = .desc_en }}{{ end }}
+      <a href="{{ printf "%s#%s" $urlEines .slug }}" class="utilitat-tile">
+        <span class="utilitat-tile__icon" aria-hidden="true">{{ .icon }}</span>
+        <h3 class="utilitat-tile__name">{{ $nom }}</h3>
+        <p class="utilitat-tile__desc">{{ $desc }}</p>
+        <span class="utilitat-tile__arrow" aria-hidden="true">→</span>
+      </a>
+      {{ end }}
+    </div>
+    <div style="text-align:center; margin-top:var(--space-8);">
+      <a href="{{ $urlEines }}" class="btn btn--secondary">{{ i18n "section_utilitats_cta" }}</a>
+    </div>
+  </div>
+</section>
 {{ end }}
+
+{{ end }}
+
