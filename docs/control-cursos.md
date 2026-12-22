@@ -16,6 +16,30 @@ Quan es fa una sessió, s'anota aquí i es marca el val com a bescanviat al pane
 |------|------|--------|--------|--------|------|--------|-------|
 | 2026-11-23 | 10:00–14:00 | Taller d'iniciació a la fotografia analògica | Alejandra Céspedes Antolin · alejandracean@gmail.com | val-regal | LLM-2026-0X2ZB | 220 € | Programada |
 | 2026-12-21 | 17:00–20:00 | Introducció al positivat | Leo (Lleonard Avalos) · lleonard.avalos@gmail.com + Sara López | directe (Bizum) | — | 194 € (97 € × 2) | **Pagat** (Bizum rebut el 15/12) · **Fet** (sessió del 21/12) |
+| 2027-02-06 | 10:00–13:00 | Introducció al positivat | Nataliia Lisohurska · lisohurska.n@gmail.com | val-regal | LLM-2026-OPUH9 | 170 € | **Programada** (val) |
+
+### Notes de la sessió del 06/02/2027
+
+- Alumna: **Nataliia Lisohurska** (signa *Natalia*), correu **lisohurska.n@gmail.com**.
+  1 plaça, sessió privada (u a u).
+- Taller [introduccio-al-positivat](/tallers/introduccio-al-positivat/), 3 h,
+  **dissabte 6 de febrer de 2027, 10:00–13:00**, a Llumàtics (Nau Bostik).
+- **Val-regal LLM-2026-OPUH9** (regal d'aniversari de Michael Kisselgof, comprat el
+  2026-08-11, **caduca l'11/02/2027**): 170 € = `preu_1` → **no cal cobrar res**.
+- El 6 de febrer és **l'únic dissabte dins de la validesa del val** (els altres dissabtes
+  de febrer —13, 20 i 27— ja són després de l'11/02). Ella serà fora de Barcelona tot el gener.
+- **2026-12-21 — data acordada** per Joan. Resposta de confirmació en esborrany a
+  `docs/correu/2026-12-21-natali-lisohurska-val-opuh9.md` (matí 10–13 h; s'ofereix la
+  tarda 17–20 h com a alternativa).
+- **Agenda del web** — `content/{ca,es,en}/agenda/introduccio-al-positivat-2027-02-06.md`,
+  `status: "full"` i `max_places: 1`: surt a /agenda/ amb la insígnia *Complet*, no ofereix
+  inscripció i no apareix al bloc de dates de la fitxa (que només llista les `active`).
+  L'`.ics` és estàtic: `static/calendar/introduccio-al-positivat-2027-02-06-{ca,es,en}.ics`
+  (l'ICS automàtic del tema només es genera per a les dates `active` de la fitxa).
+- Material: negatius de 35 mm revelats si en té (si no, negatius de mostra). Paper,
+  químics i ampliadora inclosos.
+- **Pendent**: marcar el val com a *bescanviat* al panell `/admin/vals.php` (a `vals.db`
+  encara és `actiu`).
 
 ### Notes de la sessió del 21/12/2026
 
@@ -111,10 +135,46 @@ https://g.page/r/CRWgnPBp1N1uEBM/review
 | Codi | Taller | Import | Per a | Comprador | Compra | Caduca | Estat |
 |------|--------|--------|-------|-----------|--------|--------|-------|
 | LLM-2026-0X2ZB | Taller d'iniciació a la fotografia analògica | 220 € | Alejandra Céspedes Antolin · alejandracean@gmail.com | elenavigoolivan@gmail.com | 2026-07-17 | 2027-01-17 | **Bescanviat** (sessió 23/11/2026) |
-| LLM-2026-OPUH9 | Introduction to darkroom printing | 170 € | Nataliia Lisohurska | mdkisselgof@gmail.com | 2026-08-11 | 2027-02-11 | Actiu |
+| LLM-2026-OPUH9 | Introduction to darkroom printing | 170 € | Nataliia Lisohurska | mdkisselgof@gmail.com | 2026-08-11 | 2027-02-11 | **Bescanviat** (sessió 06/02/2027) — *pendent de marcar al panell* |
+
+### Notes del val LLM-2026-OPUH9
+
+- **2026-12-21 — escriu la destinatària** pel formulari de contacte (en anglès, des de
+  **lisohurska.n@gmail.com**, la compradora és mdkisselgof@gmail.com): *«I have a gift
+  certificate and wanted to use it — Introduction to darkroom printing —
+  LLM-2026-OPUH9 — could you please let me know when I can use it?»*. 1 alumne, horari
+  indiferent.
+- El val **cobreix la plaça sencera**: 170 € = `preu_1` actual de
+  [introduccio-al-positivat](/tallers/introduccio-al-positivat/) (3 h, màx. 4,
+  sota demanda). **No cal cobrar res.** Si vol venir amb algú, la segona plaça són 97 €.
+- **Caduca el 2027-02-11** (6 mesos des del 2026-08-11): queden ~7 setmanes.
+- Cap data programada del taller al web (és sota demanda) → cal oferir-li dates.
+- **Dates (decidit el 2026-12-21)**: a partir del gener, **des de l'11 de gener de 2027**
+  (dilluns); ens hi adaptem. Cal preguntar-li **setmana i/o dissabte** i **matí o tarda**.
+- **2026-12-21 — resposta de l'alumna**: **el gener és fora** (serà fora de Barcelona) i
+  demana si pot ser **al febrer**; **dissabte li va bé, a qualsevol hora**.
+  Com que el val caduca l'**11/02**, l'**únic dissabte dins de la validesa és el 6 de febrer
+  de 2027**. Esborrany de resposta amb aquesta data:
+  `docs/correu/2026-12-21-natali-lisohurska-val-opuh9.md`. Si el 6/02 no li va bé, cal
+  decidir si s'allarga el val.
+- **2026-12-21 — respost** (en anglès). Esborrany i text enviat:
+  `docs/correu/2026-12-21-natali-lisohurska-val-opuh9.md`. Se li diu que el val és bo
+  fins l'11/02/2027, que el taller és sota demanda, que **a partir de l'11 de gener de 2027**
+  ens hi adaptem, i se li pregunta **setmana o dissabte** i **matí o tarda**.
+  **No se li ha ofert la segona plaça de 97 €** (tret del correu per decisió de Joan).
 
 ## Pendent
 
+- [x] **Val LLM-2026-OPUH9 (Natali Lisohurska)** — **respost el 2026-12-21**: val vàlid
+      fins l'11/02/2027, taller sota demanda, sessions a partir de l'11/01/2027; se li
+      pregunten dia (setmana o dissabte) i franja (matí o tarda).
+      Detall a `docs/correu/2026-12-21-natali-lisohurska-val-opuh9.md`.
+- [x] **Val LLM-2026-OPUH9** — **data tancada el 2026-12-21**: **dissabte 6 de febrer de
+      2027, 10:00–13:00** (l'únic dissabte abans de la caducitat, 11/02/2027). Fila a la
+      taula de sessions posada i agenda publicada (`status: full`).
+- [ ] **Val LLM-2026-OPUH9** — enviar la confirmació a Natali (esborrany fet) i **marcar el
+      val com a *bescanviat*** al panell `/admin/vals.php` (a `vals.db` encara consta
+      `actiu`).
 - [ ] Enviar el correu de lliurament amb el PDF adjunt, després de la sessió.
 - [ ] Enganxar el full de contactes quan es reveli el carret.
 - [x] **Sessió del 21/12**: correu de resposta enviat el 2026-12-14 amb l'IBAN i el
