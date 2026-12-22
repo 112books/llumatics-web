@@ -1,14 +1,12 @@
 <?php
-session_start();
-require dirname(__DIR__, 2) . '/.llumatics-secrets.php';   // ADMIN_PASSWORD
+require __DIR__ . '/_auth.php';
+llum_admin_boot();
+llum_admin_require();
 require_once __DIR__ . '/config.php';
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['pwd'])) {
-    if ($_POST['pwd'] === ADMIN_PASSWORD) $_SESSION['impacte_ok'] = true;
-    else $login_error = true;
-}
-if (isset($_POST['logout'])) { session_destroy(); header('Location: impacte.php'); exit; }
-$authed = !empty($_SESSION['impacte_ok']);
+/* La sessió ja la comprova llum_admin_require() (login.php). */
+if (isset($_POST['logout'])) { llum_admin_logout(); header('Location: login.php'); exit; }
+$authed = true;
 
 $cache = null; $err = '';
 $cacheFile = __DIR__ . '/analytics-cache.json';
@@ -136,7 +134,7 @@ function pct(int $n, int $total): string { return $total > 0 ? round(100*$n/$tot
   <div class="topbar-logo">Llum<span style="color:var(--accent)">à</span>tics</div>
   <div class="topbar-title">Impacte / Campanyes</div>
   <div class="topbar-links">
-    <a href="index.html">Stats</a>
+    <a href="index.php">Stats</a>
     <a href="vals.php">Vals-regal</a>
     <a href="alumnes.php">Alumnes</a>
     <a href="subscriptors.php">Subscriptors</a>
