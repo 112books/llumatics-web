@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:introduccio-al-positivat-2027-02-06-20270206@llumatics.com
+DTSTAMP:20261221T172217Z
+DTSTART:20270206T100000
+DTEND:20270206T130000
+SUMMARY:Introducción al positivado
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:Sesión de 3 h para hacer la primera copia en papel con ampliadora: proyección del negativo\, tira de prueba\, revelado y secado. Sábado 6 de febrero\, 10–13 h\, en Llumàtics (Nau Bostik).
+END:VEVENT
+END:VCALENDAR

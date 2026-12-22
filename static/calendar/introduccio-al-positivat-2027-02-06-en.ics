@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Llumatics//Agenda//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:introduccio-al-positivat-2027-02-06-20270206@llumatics.com
+DTSTAMP:20261221T172217Z
+DTSTART:20270206T100000
+DTEND:20270206T130000
+SUMMARY:Introduction to darkroom printing
+LOCATION:Llumàtics — Nau Bostik\, La Sagrera\, Barcelona
+DESCRIPTION:3-hour session to make your first paper print with an enlarger: projecting the negative\, test strip\, development and drying. Saturday 6 February\, 10 am–1 pm\, at Llumàtics (Nau Bostik).
+END:VEVENT
+END:VCALENDAR
