@@ -482,6 +482,18 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-24 (matinada) — Pendents tancats: formulari amb sortida, FAQ dels vals i instruccions dels DM per Telegram
+
+- **Formulari de contacte — investigat i reforçat**. Als logs del VPS (`~/logs/apache.log` només arriba fins al 21/12 a la nit: rotació diària; cap bloqueig de ModSecurity sobre `form-handler.php`) **no hi ha cap rastre del POST d'en Lukas**, així que del seu «em dona error» no se'n pot saber la causa. Especialment perquè no torni a quedar-se sense sortida:
+  - `themes/llumatics/assets/js/main.js`: en cas d'error, a més del missatge surt **`hola@llumatics.com` enllaçat** com a sortida, i el detall de la resposta del servidor va a `console.warn`.
+  - Claus i18n noves `contact_error_help` a **ca/es/en** i **afegida a la llista de claus de `partials/js-i18n.html`** (sense això, a ES/EN sortia en català).
+  - `static/form-handler.php`: si `mail()` falla en un contacte → `error_log()` i **502** `{"ok":false,"error":"mail_failed"}` en lloc d'un 200 amb `ok:false`. Pujat a mà al VPS (còpia a `~/admin-backups/20261224/`, `sha1sum` coincident).
+  - **Provat amb navegador headless** sobre `hugo server` amb `/contacte/?taller=film-swap`: el preomplert deixa el taller `film-swap`, els camps de taller visibles i el radio triat; un POST interceptat amb 502 mostra «Error enviant el formulari Torna-ho a provar o escriu-nos directament a hola@llumatics.com» amb l'enllaç `mailto:`; amb 200 redirigeix a `/gracies/?from=contacte`.
+- **FAQ dels vals-regal** — a `/contacte/#pagament` (CA/ES/EN): 6 mesos des de la compra i **només per als tallers de Llumàtics** (no per als de Cameras & Films, que es gestionen directament amb ells). Arran de la consulta d'en Brendan.
+- **Instagram — com obrir els DM** enviat per Telegram (`tgb send --plain`): app (perfil → ☰ → Configuració i privacitat → Missatges i respostes a les històries → Controls dels missatges → Altres persones → «Bústia de sol·licituds i bústia general») i web (Missatges → «Sol·licituds»), amb el recordatori de mirar **Sol·licituds ocultes**.
+- **Verificat en directe**: FAQ als tres idiomes, `contact_error_help` als tres idiomes, `form-handler.php` viu (405 al GET) i el JS nou publicat. Commits `0db48b23f` i `37d3fd2de` (develop) → `main`, **Deploy → Producció verd**.
+- **Control horari** — `.taques/llumatics/2026-12-24.md` i `.taques-central/2026-12-24.md`: **3 tasques, ~0,67 h** (més la tasca 10 del 23/12: la investigació del formulari, 30 min).
+
 ### 2026-12-23 (nit) — Galeria del taller Introducció al positivat: 10 imatges noves
 
 - **Joan deixa a l'arrel** la carpeta `-noves-imatges-taller-Introducció al positivat` amb **10 fotos HEIC** (iPhone, 4032×2268 / 2268×4032, 9,1 MB en total).
