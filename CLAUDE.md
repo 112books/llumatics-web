@@ -482,6 +482,16 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-23 (nit) — Galeria del taller Introducció al positivat: 10 imatges noves
+
+- **Joan deixa a l'arrel** la carpeta `-noves-imatges-taller-Introducció al positivat` amb **10 fotos HEIC** (iPhone, 4032×2268 / 2268×4032, 9,1 MB en total).
+- **Convertides** amb `magick`: **JPG** de 1600 px de costat llarg, qualitat 82, `-strip` (sense EXIF/GPS), totes entre **67 i 156 KB** (límit 500 KB). Noms seguits: **`introduccio-al-positivat-16.jpg` … `-25.jpg`** a `static/images/tallers/` (8 horitzontals i 2 verticals: la 18 i la 22).
+- **Afegides** al camp `images:` de les **tres fitxes** (CA/ES/EN) darrere de les cinc que hi havia → la galeria passa de **5 a 15** imatges. La portada (`image:`) no es toca: continua `-10.jpg`.
+- **Miniatures** amb `python3 scripts/generate-thumbs.py` (jpg + webp a `static/images/tallers/thumbs/`) i **`data/image_dimensions.yaml`** actualitzat amb `scripts/update-image-dimensions.py`. Descartats els canvis que el generador va fer a `thumbs/retrat-gran-format-2027-*`, que no venien d'aquesta feina.
+- **Els HEIC originals surten del repo** (`git rm --cached`): 9,1 MB i metadades EXIF que no cal versionar; es queden al disc. Nova regla a `.gitignore`: `/-noves-imatges-*/` perquè una carpeta així a l'arrel no torni a entrar sola en un `git add -A`. (Els HEIC van entrar al repo per error al commit de tancament `154224123`.)
+- **Verificat**: `hugo --minify` net (CA 553 / ES 451 / EN 461); el HTML de la fitxa té **15** `.gallery__item` i les miniatures són al `<picture>`. En directe (deploy verd): la pàgina a **200** amb 15 imatges, `-16`, `-18` i `-25` a **200** i la miniatura de la 16 a **200**.
+- **Commits** — `b09bf83d2` (develop) → merge a `main` `cb2d2b365`; Deploy → Staging i Deploy → Producció verds.
+
 ### 2026-12-23 (tancament de sessió) — Panell /admin assegurat, token rotat i tres correus de SPAM contestats
 
 - **Resum del dia**: (1) sincronitzat el repo (`develop` 7 commits enrere, `main` 14); (2) **contrasenya nova del panell /admin** fora de l'HTML (`scripts/admin-set-password.sh`, només el hash bcrypt al fitxer de secrets); (3) **autenticació de servidor** (`_auth.php`, `login.php`, `reset.php` amb enllaç d'un sol ús de 20 min per correu, `index.php`, `cache.php`, `.htaccess` amb 403, panells i `fetch-analytics.php` amb sessió) i `.bak` fora del webroot; (4) **`GC_TOKEN` rotat** (`scripts/admin-set-token.sh`) i verificat; (5) contestats **tres correus que eren a SPAM**: Lukas Calefice (dues places al Film Swap), Brendan Maen (dubtes d'un val-regal) i Negative Feed (prospecció de kits de cianotípia).
