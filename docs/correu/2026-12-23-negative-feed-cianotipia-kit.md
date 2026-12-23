@@ -37,9 +37,10 @@ Hi Ričards,
 Thanks for the three messages — and sorry for not getting back to you: they had
 all landed in our spam folder and I have only just seen them.
 
-We are not going to take the kits. At Llumàtics we prepare the cyanotype
-chemistry ourselves for the workshops, and it is included in the price, so there
-is no gap we need to fill there, and we do not sell materials or kits.
+We are not going to take the kits: at Llumàtics we teach people to prepare the
+cyanotype chemistry themselves — that is part of what they come to learn, and
+the chemistry is included in the price of the workshop. Selling a kit goes
+against that, so it is not a fit for what we do.
 
 If that ever changes, I will write to you. Good luck with the project.
 
