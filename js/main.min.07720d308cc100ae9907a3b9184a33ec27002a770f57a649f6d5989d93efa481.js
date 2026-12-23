@@ -158,12 +158,27 @@ if (contactForm) {
         const base = lang === 'ca' ? '' : '/' + lang;
         window.location.href = base + '/gracies/?from=contacte';
       } else {
-        throw new Error('submit error');
+        /* El servidor diu per què (massa sol·licituds, correu que no surt…):
+           ho deixem al console per poder-ho diagnosticar. */
+        console.warn('form-handler.php ha respost:', res.status, data);
+        throw new Error(data && data.error ? data.error : 'submit error');
       }
 
     } catch (err) {
+      /* Sempre ha de quedar una sortida: si el formulari no pot enviar
+         (correu que falla, bloqueig del navegador, xarxa…), l'adreça de correu. */
+      console.warn('Error enviant el formulari de contacte:', err);
       const errEl = document.getElementById('contact-form-error');
-      if (errEl) { errEl.textContent = T('contact_error', 'Error enviant el formulari'); errEl.removeAttribute('hidden'); }
+      if (errEl) {
+        errEl.textContent = T('contact_error', 'Error enviant el formulari') + ' ';
+        const help = document.createElement('span');
+        help.textContent = T('contact_error_help', 'Torna-ho a provar o escriu-nos directament a ');
+        const mail = document.createElement('a');
+        mail.href = 'mailto:hola@llumatics.com';
+        mail.textContent = 'hola@llumatics.com';
+        errEl.append(help, mail);
+        errEl.removeAttribute('hidden');
+      }
       btn.disabled = false;
       btn.textContent = T('contact_send', 'Enviar');
     }

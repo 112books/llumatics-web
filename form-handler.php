@@ -240,7 +240,15 @@ if ($type === 'avisa') {
             . ($taller_c !== '' ? "Taller: $taller_c\n" : '') . "Tipus: $tipus\n";
     $ok = llum_send_html(MAIL_TO, $assumpte, $assumpte, $body_c, $text_c,
                          llum_button('mailto:' . $email, 'Respondre'), $email);
-    echo json_encode(['ok' => $ok]);
+    if (!$ok) {
+        // El MTA no ha acceptat el correu: ho deixem al log i ho diem al navegador
+        // (l'usuari veu «no s'ha pogut enviar» i l'adreça de correu com a sortida).
+        error_log('form-handler.php: mail() ha fallat en un contacte de ' . $email);
+        http_response_code(502);
+        echo json_encode(['ok' => false, 'error' => 'mail_failed']);
+        exit;
+    }
+    echo json_encode(['ok' => true]);
 
 } else {
     // newsletter — avís intern (el formulari públic viu a subscribe.php)
