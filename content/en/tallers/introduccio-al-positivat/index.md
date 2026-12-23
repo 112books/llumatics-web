@@ -11,6 +11,16 @@ images:
   - "/images/tallers/introduccio-al-positivat-11.jpg"
   - "/images/tallers/introduccio-al-positivat-13.jpg"
   - "/images/tallers/introduccio-al-positivat-14.jpg"
+  - "/images/tallers/introduccio-al-positivat-16.jpg"
+  - "/images/tallers/introduccio-al-positivat-17.jpg"
+  - "/images/tallers/introduccio-al-positivat-18.jpg"
+  - "/images/tallers/introduccio-al-positivat-19.jpg"
+  - "/images/tallers/introduccio-al-positivat-20.jpg"
+  - "/images/tallers/introduccio-al-positivat-21.jpg"
+  - "/images/tallers/introduccio-al-positivat-22.jpg"
+  - "/images/tallers/introduccio-al-positivat-23.jpg"
+  - "/images/tallers/introduccio-al-positivat-24.jpg"
+  - "/images/tallers/introduccio-al-positivat-25.jpg"
 
 # Classification
 tipus: "taller"
