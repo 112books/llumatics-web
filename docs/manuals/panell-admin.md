@@ -53,6 +53,23 @@ del repo.)
 | `~/admin-set-password.sh` | script per posar contrasenya nova sense eco. |
 | `~/admin-backups/<data>/` | còpies dels fitxers de `admin/` i dels `.bak` antics (fora de `www/`). |
 
+## Token de GoatCounter (`GC_TOKEN`)
+
+Les estadístiques es demanen a l'API de GoatCounter amb `GC_TOKEN`, que viu a
+`~/.llumatics-secrets.php`. Per canviar-lo (rotació, per exemple si s'ha filtrat):
+
+```bash
+ssh llumatics@vl28359.dinaserver.com
+bash ~/admin-set-token.sh        # demana el token sense eco (no queda a l'historial)
+```
+
+- Comprova que no tingui espais i que tingui 20+ caràcters, fa còpia `.bak-<data>` i
+  substitueix només la línia `GC_TOKEN` (la resta del fitxer queda igual).
+- Després de canviar-lo: entrar al panell i prémer **«↻ actualitzar»** per veure que
+  `fetch-analytics.php` torna dades (si el token no és bo, surt error).
+- El token vell s'esborra a GoatCounter (Settings → API tokens).
+- El script és `scripts/admin-set-token.sh` del repo.
+
 ## Què queda tancat (i com)
 
 L'`.htaccess` de `www/admin/` (versionat a `static/admin/.htaccess`) fa:
