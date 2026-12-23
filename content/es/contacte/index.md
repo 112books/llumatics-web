@@ -68,7 +68,7 @@ subtitle: "Escríbenos para reservar un taller, hacer una consulta o proponer un
 <details class="faq-item" id="pagament">
 <summary class="faq-question">¿Cómo se hace el pago? ¿Necesito factura? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>El pago se hace por <strong>transferencia bancaria</strong> o <strong>Bizum</strong>, previa confirmación de la fecha. La plaza se reserva con el <strong>pago por adelantado</strong>. Los talleres de formación tienen <strong>los impuestos incluidos</strong>. Si necesitáis factura, indicadlo cuando contactéis y os la preparamos con todos los datos fiscales. Los <strong>vales regalo</strong> se pueden usar durante 6 meses desde la compra.</p>
+<p>El pago se hace por <strong>transferencia bancaria</strong> o <strong>Bizum</strong>, previa confirmación de la fecha. La plaza se reserva con el <strong>pago por adelantado</strong>. Los talleres de formación tienen <strong>los impuestos incluidos</strong>. Si necesitáis factura, indicadlo cuando contactéis y os la preparamos con todos los datos fiscales. Los <strong>vales regalo</strong> se pueden usar durante 6 meses desde la compra y <strong>solo para los talleres de Llumàtics</strong> (no para los talleres en colaboración con Cameras & Films, que se gestionan directamente con ellos).</p>
 </div>
 </details>
 

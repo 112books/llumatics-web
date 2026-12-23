@@ -68,7 +68,7 @@ subtitle: "Write to us to book a workshop, ask a question or propose a collabora
 <details class="faq-item" id="pagament">
 <summary class="faq-question">How does payment work? Can I get an invoice? <span class="faq-icon" aria-hidden="true">+</span></summary>
 <div class="faq-answer">
-<p>Payment is by <strong>bank transfer</strong> or <strong>Bizum</strong> once a date is confirmed. The place is booked with <strong>payment in advance</strong>. Training workshops have <strong>taxes included</strong>. If you need an invoice, let us know when you get in touch and we'll send one with full tax details. <strong>Gift vouchers</strong> are valid for 6 months from the date of purchase.</p>
+<p>Payment is by <strong>bank transfer</strong> or <strong>Bizum</strong> once a date is confirmed. The place is booked with <strong>payment in advance</strong>. Training workshops have <strong>taxes included</strong>. If you need an invoice, let us know when you get in touch and we'll send one with full tax details. <strong>Gift vouchers</strong> are valid for 6 months from the date of purchase and <strong>only for Llumàtics workshops</strong> (not for the ones in collaboration with Cameras & Films, which are booked directly with them).</p>
 </div>
 </details>
 

@@ -353,6 +353,7 @@ status_cancelled: "Aquesta sessió ha estat cancel·lada."
 contact_sending: "Enviant…"
 contact_send: "Enviar"
 contact_error: "Error enviant el formulari"
+contact_error_help: "Torna-ho a provar o escriu-nos directament a "
 
 # ── Etiquetes de nivell (el color el porta la classe CSS, no el text) ──
 nivell_iniciacio: "Iniciació"
