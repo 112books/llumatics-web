@@ -18,3 +18,7 @@ static/admin/config.php
 
 # PDFs generats localment (scripts/generate-doc-pdf.py); no es despleguen
 /pdf/
+
+# Carpetes temporals d'imatges nous a l'arrel: es converteixen (HEIC -> JPG) i van a
+# static/images/tallers/. Els originals no s'han de versionar (pes i metadades EXIF).
+/-noves-imatges-*/
