@@ -494,6 +494,7 @@ python3 scripts/generate-thumbs.py
 - **Registre** — fila nova a `docs/control-cursos.md` (secció **Pendent**, marcada *RESPOST el 2026-12-24*). Oberts: si trien data (taula de **Sessions**) i si compren el val (`/admin/vals.php`, taula de **Vals-regal**).
 - **Cap canvi al web**: tot és documentació (cap fitxa, agenda ni plantilla tocada).
 - **Control horari** — `.taques/llumatics/2026-12-24.md` i `.taques-central/2026-12-24.md`: **5 tasques, ~1,5 h** (les 3 de la matinada + la resposta i el tancament).
+- **Sincronització** — commit `20ed83265` a `develop` → merge `--no-ff` a `main` `82fd2ae04`; **Deploy → Staging `51580380442`** i **Deploy → Producció `51580394847`**, tots dos verds al primer intent. En directe a 200: `/`, `/es/regala/`, `/es/tallers/revelat-bn/`. **Arbre net** (només queden les supressions dels directoris de skills de l'entorn, que no són d'aquesta feina).
 
 ### 2026-12-24 (matinada) — Pendents tancats: formulari amb sortida, FAQ dels vals i instruccions dels DM per Telegram
 
