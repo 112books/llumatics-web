@@ -482,6 +482,19 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-24 (tancament de sessió) — Resposta a la consulta de dzelinskyiii@gmail.com: taller privat de revelat i escaneig el 26 de desembre
+
+- **Consulta rebuda el 2026-12-24**, en castellà, des de **dzelinskyiii@gmail.com**: demana un **taller privat de revelado i escaneo manual de pel·lícules** per a **dues persones** el **dissabte 26 de desembre** i, si no és possible, si pot **comprar un pase de regalo**.
+- **Resposta enviada el mateix dia**, tal com es va redactar — `docs/correu/2026-12-24-dzelinskyiii-revelat-escaneig-26-desembre.md` (el **text del correu en castellà**, com el seu missatge; la resta del fitxer, en català):
+  - **El 26 de desembre no es pot**: és **Sant Esteve**, festiu a Barcelona (el laboratori està tancat).
+  - **I fins la setmana de l'11 de gener de 2027 no hi ha disponibilitat** (l'11/01/2027 és dilluns). Els tallers de Llumàtics són **sota demanda**: es pregunta quin dia o dissabte els va bé, a partir d'aleshores.
+  - **Avís d'agenda de gener**: el **16/01** (Film Swap, 10–13 h) i el **30/01** (Retrat en gran format a Cameras & Films, 10–13 h) tenen el matí ocupat; el **23/01 queda lliure**.
+  - **El taller**: **Revelado de película B/N** (4 h, intermedi — requisit haver revelat alguna vegada) i **Digitalización y escáner** (4 h, iniciació), **125 €/persona cadascun si són dos** (220 € una sola persona), i es poden encadenar el mateix dia. **No s'ha inventat cap preu de taller combinat**: si ho volen així, es mira.
+  - **El pase de regalo (= val-regal)**: sí — https://llumatics.com/es/regala/, **mínim 20 €**, PayPal, **6 mesos**, el destinatari tria taller i data; **només per als tallers de Llumàtics** (no per als de Cameras & Films). Es fa notar que **el val no reserva cap data**.
+- **Registre** — fila nova a `docs/control-cursos.md` (secció **Pendent**, marcada *RESPOST el 2026-12-24*). Oberts: si trien data (taula de **Sessions**) i si compren el val (`/admin/vals.php`, taula de **Vals-regal**).
+- **Cap canvi al web**: tot és documentació (cap fitxa, agenda ni plantilla tocada).
+- **Control horari** — `.taques/llumatics/2026-12-24.md` i `.taques-central/2026-12-24.md`: **5 tasques, ~1,5 h** (les 3 de la matinada + la resposta i el tancament).
+
 ### 2026-12-24 (matinada) — Pendents tancats: formulari amb sortida, FAQ dels vals i instruccions dels DM per Telegram
 
 - **Formulari de contacte — investigat i reforçat**. Als logs del VPS (`~/logs/apache.log` només arriba fins al 21/12 a la nit: rotació diària; cap bloqueig de ModSecurity sobre `form-handler.php`) **no hi ha cap rastre del POST d'en Lukas**, així que del seu «em dona error» no se'n pot saber la causa. Especialment perquè no torni a quedar-se sense sortida:
@@ -1091,6 +1104,13 @@ python3 scripts/generate-thumbs.py
 ## Pendent / Properes sessions
 
 > **Convenció (2026-10-02):** els pendents completats es marquen `[x]` i es conserven amb la data de resolució. **Mai s'esborren**: la llista és un registre acumulatiu de tot el que s'ha fet i del que queda.
+
+### Consulta dzelinskyiii@gmail.com (2026-12-24) — taller privat de revelat i escaneig el 26/12 — RESPOSTA ENVIADA
+
+- [x] **Resposta enviada el 2026-12-24** (en castellà, tal com es va redactar) — `docs/correu/2026-12-24-dzelinskyiii-revelat-escaneig-26-desembre.md`: el **26/12 és Sant Esteve** (festiu a Barcelona) i **fins la setmana del 11 de gener de 2027 no hi ha disponibilitat**; s'ofereixen **Revelado de película B/N** (4 h, intermedi) + **Digitalización y escáner** (4 h, iniciació), **125 €/persona** cadascun si són dos, encadenables el mateix dia, i el **pase de regalo** (val-regal: des de 20 €, 6 mesos, PayPal a `/es/regala/`, només per a tallers de Llumàtics).
+- [ ] **Si trien data**: a partir de la **setmana de l'11 de gener de 2027**; apuntar-ho a la taula de **Sessions** de `docs/control-cursos.md`. Matins ocupats el **16/01** (Film Swap) i el **30/01** (Retrat en gran format, C&F); el **23/01** és lliure.
+- [ ] **Si compren el val-regal**: comprovar l'alta a `/admin/vals.php` i fer-ne fila a la taula de **Vals-regal**. Recordar que el val **no reserva data**: es concreta en bescanviar-lo.
+- [ ] **Confirmar si han revelat alguna vegada**: si comencen de zero, el taller de revelat B/N (intermedi) no encaixa i cal reconduir-ho.
 
 ### Secció de webapps de laboratori i estenopeica — FET el 2026-12-22
 
