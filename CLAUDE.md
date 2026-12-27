@@ -482,6 +482,16 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-27 (vespre) — Forçats, quarta eina pròpia: portada, post del blog i espais
+
+- **Eina nova**: **[Forçats](https://linuxbcn.com/ca/projectes/forcats/)** (app a https://forcats.linuxbcn.com) — quadern de revelats i forçats de negatiu amb cronòmetre i sons. És de LinuxBCN i funciona com les altres tres: el nom **no es tradueix** i les pàgines existeixen en CA i EN (en ES, `url_es` apunta a `/ca/`).
+- **`data/utilitats.yaml`** — entrada nova al final (ordre: Positivador · Rellotge de laboratori · Estenop · **Forçats**), amb `slug: forcats`, icona pròpia descarregada de l'app (`forcats.linuxbcn.com/icones/logo.svg` → `static/images/utilitats/forcats.svg`) i les tres descripcions (ca/es/en).
+- **Post `content/{ca,es,en}/blog/eines-propies.md`** — secció nova `## Forçats {#forcats}` amb la icona `post-ico`; el títol, el lead, la description i el text passen de **tres** a **quatre** eines (i «Les quatre eines són a la pàgina d'espais», i la nota ES de les apps en català). El bloc «Utilitats» de la portada enllaça sol a l'àncora nova.
+- **`/espais/#aplicacions`** (CA/ES/EN) — quart element de la llista, perquè el post hi apunta.
+- **i18n** — `section_utilitats_subtitle` passa de «Tres…» a «Quatre…» (ca/es/en).
+- **CSS** — `.utilitats-grid` passa de `repeat(3, 1fr)` a `repeat(auto-fit, minmax(240px, 1fr))` amb `repeat(2, 1fr)` per sota de 1100px: amb 4 targetes no queda cap òrfena a la segona fila.
+- **Verificat** — `hugo --minify` net; a la portada (CA/ES/EN) surten les **quatre** targetes en ordre amb l'enllaç `…/eines-propies/#forcats`, el post té l'àncora `#forcats`, la icona i el CSS nous, i la llista d'espais té l'enllaç de Forçats als tres idiomes.
+
 ### 2026-12-27 (tancament de sessió) — Correus automàtics en l'idioma del visitant, text personal a Adèle i sincronització
 
 - **Resum del dia**: (1) **text personal (EN) enviat a Adèle Gussenhoven** pel val-regal `LLM-2026-M9LB5` (Guinneol), (2) **«Avisa'm» i subscripcions en l'idioma del visitant** (CA/ES/EN), (3) **rebase** del repo local, que era 16 commits enrere (sessions del 22–24/12), amb un conflicte resolt a `CLAUDE.md`, (4) **còpies `.bak` fora de `www/`** (eren descarregables per HTTP), (5) **cronologia** dels tres correus a Adèle documentada, (6) sincronització total comprovada.

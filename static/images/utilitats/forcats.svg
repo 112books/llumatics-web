@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Forçats: un rodet de pel·lícula de 35 mm de perfil">
+  <!-- Rodet de 35 mm de perfil: carret, tapes, cos i llengueta de pel·lícula amb perforacions -->
+  <g fill="none" stroke="#ff3b30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="28" y="2.5" width="8" height="7.5" rx="2"></rect>
+    <rect x="14" y="10" width="36" height="8" rx="3.5"></rect>
+    <rect x="14" y="50" width="36" height="8" rx="3.5"></rect>
+    <path d="M17 18 V50"></path>
+    <path d="M47 18 V50"></path>
+    <path d="M47 27 H58 L62 31.5 V46 H47"></path>
+  </g>
+  <!-- Etiqueta del cartutx (linies de text) -->
+  <g fill="none" stroke="#9a2b24" stroke-width="2.4" stroke-linecap="round">
+    <path d="M24 27 H40"></path>
+    <path d="M24 34 H40"></path>
+    <path d="M24 41 H33"></path>
+  </g>
+  <!-- Perforacions de la pel·lícula -->
+  <g fill="#ff3b30">
+    <rect x="50.2" y="30" width="2.6" height="2.6" rx="0.6"></rect>
+    <rect x="55.2" y="30" width="2.6" height="2.6" rx="0.6"></rect>
+    <rect x="50.2" y="40.4" width="2.6" height="2.6" rx="0.6"></rect>
+    <rect x="55.2" y="40.4" width="2.6" height="2.6" rx="0.6"></rect>
+  </g>
+</svg>

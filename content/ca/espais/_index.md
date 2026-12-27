@@ -221,6 +221,7 @@ Hem desenvolupat amb la col·laboració de [LinuxBCN](https://linuxbcn.com/ca/) 
 - **[Positivador](https://linuxbcn.com/ca/projectes/app-positivador/)** — per veure els negatius en positiu amb la càmera del mòbil abans de passar-los a paper.
 - **[Rellotge de laboratori](https://linuxbcn.com/ca/projectes/rellotge-laboratori/)** — rellotge de cambra fosca amb llum vermella, amb els temps de revelat ja posats; funciona sense internet i també en iPads vells.
 - **[Estenop](https://linuxbcn.com/ca/projectes/app-estenop/)** — calculadora d'exposició per a càmeres estenopeiques, amb càlcul de reciprocitat per a més de vint emulsions (encara en desenvolupament).
+- **[Forçats](https://linuxbcn.com/ca/projectes/forcats/)** — quadern de revelats i forçats: desa les teves combinacions provades, calcula els passos forçats i acompanya el revelat amb cronòmetre i sons.
 
 Al blog hi hem dedicat una entrada: **[Eines pròpies](/blog/eines-propies/)**.
 

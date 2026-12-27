@@ -111,6 +111,7 @@ We have built a few web tools with the collaboration of [LinuxBCN](https://linux
 - **[Positivador](https://linuxbcn.com/en/projectes/app-positivador/)** — to see negatives as positives with your phone's camera before printing them.
 - **[Darkroom timer](https://linuxbcn.com/en/projectes/rellotge-laboratori/)** — a darkroom clock in red light, with the developing times already set; it works offline and on old iPads too.
 - **[Estenop](https://linuxbcn.com/en/projectes/app-estenop/)** — exposure calculator for pinhole cameras, with reciprocity worked out for more than twenty films (still in development).
+- **[Forçats](https://linuxbcn.com/en/projectes/forcats/)** — a development and push notebook: keeps your tested combinations, works out the stops pushed and comes with a timer and sounds for the development run.
 
 We wrote about all three on the blog: **[Our own tools](/en/blog/eines-propies/)**.
 
