@@ -135,6 +135,20 @@ function llum_send(string $to, string $subject, string $text, string $html, stri
     return mail($to, $enc_subject, $body, $headers, '-f ' . LLUM_MAIL_FROM);
 }
 
+/** Normalitza un codi d'idioma ('es-ES', 'EN', 'ca'… → 'ca' | 'es' | 'en'). */
+function llum_lang_norm(string $l): string {
+    $l = strtolower(trim($l));
+    if (strncmp($l, 'es', 2) === 0) { return 'es'; }
+    if (strncmp($l, 'en', 2) === 0) { return 'en'; }
+    return 'ca';
+}
+
+/** URL base de l'idioma ('' per a ca, '/es', '/en') amb el domini. */
+function llum_lang_base(string $lang): string {
+    $lang = llum_lang_norm($lang);
+    return LLUM_SITE_URL . ($lang === 'es' ? '/es' : ($lang === 'en' ? '/en' : ''));
+}
+
 /**
  * Correu de confirmació del val-regal al comprador, en l'idioma de la pàgina
  * on s'ha comprat (/regala/, /es/regala/, /en/regala/).
@@ -229,6 +243,144 @@ function llum_val_buyer_mail(string $lang, string $codi, string $per_a, string $
         'html'    => $html,
         'text'    => $text,
         'cta'     => llum_button($base . '/regala/', $t['cta']),
+    ];
+}
+
+/**
+ * Correu de confirmació de la llista d'espera («Avisa'm»), en l'idioma del visitant.
+ * Retorna ['subject' => ..., 'title' => ..., 'html' => ..., 'text' => ..., 'cta' => ...].
+ */
+function llum_avisa_mail(string $lang, string $taller_nom = '',
+                         string $p = 'margin:0 0 16px;font-size:16px;line-height:1.7;'): array {
+    $lang = llum_lang_norm($lang);
+    $site = llum_lang_base($lang);
+    $mail = '<a href="mailto:' . LLUM_MAIL_FROM . '" style="color:#7a7368;">' . LLUM_MAIL_FROM . '</a>';
+    $priv = '<a href="' . $site . '/privacitat/" style="color:#7a7368;">';
+    $small = 'margin:0;font-size:13px;line-height:1.6;color:#7a7368;';
+    $taller_txt = $taller_nom !== '' ? '«' . llum_e($taller_nom) . '»' : '';
+
+    $L = [
+        'ca' => [
+            'subject' => "T'hem apuntat a la llista d'espera — Llumàtics",
+            'title'   => "T'hem apuntat a la llista d'espera",
+            'greet'   => 'Hola,',
+            'intro'   => 'T\'hem apuntat a la llista d\'espera' . ($taller_nom !== '' ? ' del taller ' . $taller_txt : '') . '.',
+            'when'    => "Quan obrim places, t'avisem. Cap compromís.",
+            'small'   => "Per donar-te de baixa, respon a aquest correu amb l'assumpte «Baixa». Responsable: Llumàtics · " . $mail . ' · ' . $priv . 'Política de privacitat</a>.',
+            'cta'     => 'Veure els tallers',
+            'text'    => "Hola,\n\nT'hem apuntat a la llista d'espera" . ($taller_nom !== '' ? " del taller $taller_txt" : '') . ".\n\nQuan obrim places, t'avisem. Cap compromís.\n\nJoan — Llumàtics\nhttps://llumatics.com\n",
+        ],
+        'es' => [
+            'subject' => 'Te hemos apuntado a la lista de espera — Llumàtics',
+            'title'   => 'Te hemos apuntado a la lista de espera',
+            'greet'   => 'Hola,',
+            'intro'   => 'Te hemos apuntado a la lista de espera' . ($taller_nom !== '' ? ' del taller ' . $taller_txt : '') . '.',
+            'when'    => 'Cuando abramos plazas, te avisamos. Sin compromiso.',
+            'small'   => 'Para darte de baja, responde a este correo con el asunto «Baja». Responsable: Llumàtics · ' . $mail . ' · ' . $priv . 'Política de privacidad</a>.',
+            'cta'     => 'Ver los talleres',
+            'text'    => "Hola,\n\nTe hemos apuntado a la lista de espera" . ($taller_nom !== '' ? " del taller $taller_txt" : '') . ".\n\nCuando abramos plazas, te avisamos. Sin compromiso.\n\nJoan — Llumàtics\nhttps://llumatics.com\n",
+        ],
+        'en' => [
+            'subject' => "You're on the waiting list — Llumàtics",
+            'title'   => "You're on the waiting list",
+            'greet'   => 'Hi,',
+            'intro'   => "We've added you to the waiting list" . ($taller_nom !== '' ? ' for the ' . $taller_txt . ' workshop' : '') . '.',
+            'when'    => "We'll let you know when places open up. No commitment.",
+            'small'   => 'To unsubscribe, just reply to this email. Controller: Llumàtics · ' . $mail . ' · ' . $priv . 'Privacy policy</a>.',
+            'cta'     => 'See the workshops',
+            'text'    => "Hi,\n\nWe've added you to the waiting list" . ($taller_nom !== '' ? " for the $taller_txt workshop" : '') . ".\n\nWe'll let you know when places open up. No commitment.\n\nJoan — Llumàtics\nhttps://llumatics.com\n",
+        ],
+    ];
+    $t = $L[$lang];
+
+    $html = '<p style="' . $p . '">' . $t['greet'] . '</p>'
+          . '<p style="' . $p . '">' . $t['intro'] . '</p>'
+          . '<p style="' . $p . '">' . $t['when'] . '</p>'
+          . '<p style="' . $small . '">' . $t['small'] . '</p>';
+
+    return [
+        'subject' => $t['subject'],
+        'title'   => $t['title'],
+        'html'    => $html,
+        'text'    => $t['text'],
+        'cta'     => llum_button($site . '/tallers/', $t['cta']),
+    ];
+}
+
+/**
+ * Correu de doble opt-in dels subscriptors (material d'alumnes i butlletí), en l'idioma triat.
+ * $material = true → material del taller; false → subscripció al butlletí.
+ * Retorna ['subject' => ..., 'title' => ..., 'html' => ..., 'text' => ..., 'cta' => ...].
+ */
+function llum_subscriber_mail(string $lang, string $nom, string $conf, bool $material = true,
+                              string $p = 'margin:0 0 16px;font-size:16px;line-height:1.7;'): array {
+    $lang = llum_lang_norm($lang);
+    $S = [
+        'ca' => [
+            'mat' => [
+                'subject' => 'Confirma el teu correu — Llumàtics',
+                'title'   => 'Confirma el teu correu',
+                'line'    => 'Confirma el teu correu i et donarem accés al <strong>material del taller</strong>.',
+                'cta'     => 'Confirmar i veure el material',
+                'text'    => "Confirma el teu correu per accedir al material del taller:\n",
+            ],
+            'news' => [
+                'subject' => 'Confirma la teva subscripció — Llumàtics',
+                'title'   => 'Confirma la teva subscripció',
+                'line'    => "Confirma el teu correu per rebre el butlletí de Llumàtics. Un correu al mes, res d'spam.",
+                'cta'     => 'Confirmar subscripció',
+                'text'    => "Confirma la teva subscripció al butlletí:\n",
+            ],
+            'hi' => 'Hola',
+        ],
+        'es' => [
+            'mat' => [
+                'subject' => 'Confirma tu correo — Llumàtics',
+                'title'   => 'Confirma tu correo',
+                'line'    => 'Confirma tu correo y te daremos acceso al <strong>material del taller</strong>.',
+                'cta'     => 'Confirmar y ver el material',
+                'text'    => "Confirma tu correo para acceder al material del taller:\n",
+            ],
+            'news' => [
+                'subject' => 'Confirma tu suscripción — Llumàtics',
+                'title'   => 'Confirma tu suscripción',
+                'line'    => 'Confirma tu correo para recibir el boletín de Llumàtics. Un correo al mes, nada de spam.',
+                'cta'     => 'Confirmar suscripción',
+                'text'    => "Confirma tu suscripción al boletín:\n",
+            ],
+            'hi' => 'Hola',
+        ],
+        'en' => [
+            'mat' => [
+                'subject' => 'Confirm your email — Llumàtics',
+                'title'   => 'Confirm your email',
+                'line'    => 'Confirm your email and we will give you access to the <strong>workshop material</strong>.',
+                'cta'     => 'Confirm and see the material',
+                'text'    => "Confirm your email to access the workshop material:\n",
+            ],
+            'news' => [
+                'subject' => 'Confirm your subscription — Llumàtics',
+                'title'   => 'Confirm your subscription',
+                'line'    => 'Confirm your email to get the Llumàtics newsletter. One email a month, no spam.',
+                'cta'     => 'Confirm subscription',
+                'text'    => "Confirm your subscription to the newsletter:\n",
+            ],
+            'hi' => 'Hi',
+        ],
+    ];
+    $t = $S[$lang][$material ? 'mat' : 'news'];
+    $hi = $S[$lang]['hi'] . ($nom !== '' ? ' ' . $nom : '') . ',';
+
+    $html = '<p style="' . $p . '">' . llum_e($hi) . '</p>'
+          . '<p style="' . $p . '">' . $t['line'] . '</p>';
+    $text = $hi . "\n\n" . $t['text'] . $conf . "\n";
+
+    return [
+        'subject' => $t['subject'],
+        'title'   => $t['title'],
+        'html'    => $html,
+        'text'    => $text,
+        'cta'     => llum_button($conf, $t['cta']),
     ];
 }
 
