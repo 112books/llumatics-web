@@ -490,7 +490,10 @@ python3 scripts/generate-thumbs.py
 - **`/espais/#aplicacions`** (CA/ES/EN) — quart element de la llista, perquè el post hi apunta.
 - **i18n** — `section_utilitats_subtitle` passa de «Tres…» a «Quatre…» (ca/es/en).
 - **CSS** — `.utilitats-grid` passa de `repeat(3, 1fr)` a `repeat(auto-fit, minmax(240px, 1fr))` amb `repeat(2, 1fr)` per sota de 1100px: amb 4 targetes no queda cap òrfena a la segona fila.
-- **Verificat** — `hugo --minify` net; a la portada (CA/ES/EN) surten les **quatre** targetes en ordre amb l'enllaç `…/eines-propies/#forcats`, el post té l'àncora `#forcats`, la icona i el CSS nous, i la llista d'espais té l'enllaç de Forçats als tres idiomes.
+- **Verificat** — `hugo --minify` net (CA 553 / ES 451 / EN 461); al `public/` i **en directe** a llumatics.com: a `/`, `/es/` i `/en/` surten les **quatre** targetes en ordre amb l'enllaç `…/eines-propies/#forcats` (EN: *Darkroom Timer*), `/blog/eines-propies/` a 200 amb l'àncora `#forcats`, la icona i l'enllaç a `forcats.linuxbcn.com`, `projectes/forcats/` a les tres pàgines d'espais i `/images/utilitats/forcats.svg` a 200 (`image/svg+xml`).
+- **Commits i deploys** — el repo ja era al dia amb `origin` (cap *rebase* ni conflicte): `b8ee21b6b` a `develop` → merge `--no-ff` a `main` `b3f32a030`. **Deploy → Staging `52142198367`** i **Deploy → Producció `52142207443`**, tots dos verds al primer intent.
+- **Control horari** — `.taques/llumatics/2026-12-27.md` (sessió del vespre, 9 tasques) i `.taques-central/2026-12-27.md`: **9 tasques, ~50 min** (el dia suma 19 tasques i ~2h 50min).
+- **Pendent** — res d'aquesta feina. Si algun dia hi ha una cinquena eina: entrada a `data/utilitats.yaml`, secció amb àncora al post `eines-propies` (CA/ES/EN), punt a `/espais/#aplicacions` i, si cal, el número de «quatre» als textos i al subtítol i18n.
 
 ### 2026-12-27 (tancament de sessió) — Correus automàtics en l'idioma del visitant, text personal a Adèle i sincronització
 
