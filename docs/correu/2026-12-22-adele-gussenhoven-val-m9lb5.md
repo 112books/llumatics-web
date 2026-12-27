@@ -86,6 +86,14 @@ Llumàtics · Nau Bostik, La Sagrera · hola@llumatics.com · llumatics.com
 
 ## Seguiment
 
+### Què ha rebut Adèle (cronologia)
+
+| Quan | Què | Idioma |
+|---|---|---|
+| 2026-12-22, 16:45 | **Correu automàtic** del formulari en pagar (codi + taller + import) — **li va arribar en català** | ca (error) |
+| 2026-12-22, 18:30 | **Mateix correu automàtic reenviat** després de traduir-lo (`POST` a `/form-handler.php`) | en |
+| 2026-12-27 | **Text personal** (aquest document): taller, validesa, com es demana dia i enllaç de la fitxa | en |
+
 - [x] Val verificat a `vals.db` (2026-12-22): `id 37`, actiu, 120 €, per a Steve Gussenhoven,
       comprat per Adèle Gussenhoven, caduca el 2027-06-22.
 - [x] Apuntat a `docs/control-cursos.md` (taula «Vals-regal» i notes del val).
