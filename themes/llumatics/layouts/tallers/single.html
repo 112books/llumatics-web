@@ -397,6 +397,7 @@
                 <input type="hidden" name="taller" value="{{ $courseSlug }}">
                 <input type="hidden" name="subject" value="{{ i18n "avisa_subject_prefix" }} — {{ .Title }}">
                 <input type="hidden" name="type" value="avisa">
+                <input type="hidden" name="_language" value="{{ .Language.Lang }}">
                 <input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="display:none;" aria-hidden="true">
                 <input type="email" name="email" required autocomplete="email"
                        aria-label="{{ i18n "avisa_email_placeholder" }}"
@@ -452,6 +453,7 @@
                 <input type="hidden" name="taller" value="{{ $courseSlug }}">
                 <input type="hidden" name="subject" value="{{ i18n "avisa_subject_prefix" }} — {{ .Title }}">
                 <input type="hidden" name="type" value="avisa">
+                <input type="hidden" name="_language" value="{{ .Language.Lang }}">
                 <input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="display:none;" aria-hidden="true">
                 <input type="email" name="email" required autocomplete="email"
                        aria-label="{{ i18n "avisa_email_placeholder" }}"

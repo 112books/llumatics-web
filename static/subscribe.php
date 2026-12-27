@@ -128,24 +128,11 @@ $st->execute([$email, $nom, $taller, $idioma, $newsletter, $token, date('Y-m-d H
 
 $conf = 'https://llumatics.com/subscribe.php?confirm=' . $token;
 $p    = 'margin:0 0 16px;font-size:16px;line-height:1.7;';
-$hola = 'Hola' . ($nom !== '' ? ' ' . llum_e($nom) : '') . ',';
 
-if ($taller !== '') {
-    $title     = 'Confirma el teu correu';
-    $subject   = 'Confirma el teu correu — Llumàtics';
-    $cta_label = 'Confirmar i veure el material';
-    $body = '<p style="' . $p . '">' . $hola . '</p>'
-          . '<p style="' . $p . '">Confirma el teu correu i et donarem accés al <strong>material del taller</strong>.</p>';
-    $text = "Hola" . ($nom !== '' ? " $nom" : '') . ",\n\nConfirma el teu correu per accedir al material del taller:\n$conf\n";
-} else {
-    $title     = 'Confirma la teva subscripció';
-    $subject   = 'Confirma la teva subscripció — Llumàtics';
-    $cta_label = 'Confirmar subscripció';
-    $body = '<p style="' . $p . '">' . $hola . '</p>'
-          . '<p style="' . $p . '">Confirma el teu correu per rebre el butlletí de Llumàtics. Un correu al mes, res d\'spam.</p>';
-    $text = "Hola" . ($nom !== '' ? " $nom" : '') . ",\n\nConfirma la teva subscripció al butlletí:\n$conf\n";
-}
+// Correu en l'idioma que ha triat el subscriptor (select IDIOMA: ca | es | en)
+$sm = llum_subscriber_mail($idioma, $nom, $conf, ($taller !== ''), $p);
 
 // Butlletí = comunicació comercial (LSSI complet); material = transaccional.
-llum_send_html($email, $subject, $title, $body, $text, llum_button($conf, $cta_label), '', $idioma, ($taller === ''));
+llum_send_html($email, $sm['subject'], $sm['title'], $sm['html'], $sm['text'],
+               $sm['cta'], '', llum_lang_norm($idioma), ($taller === ''));
 sub_json(['ok' => true]);
