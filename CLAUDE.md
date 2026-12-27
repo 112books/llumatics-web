@@ -482,6 +482,15 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-27 (tancament de sessió) — Correus automàtics en l'idioma del visitant, text personal a Adèle i sincronització
+
+- **Resum del dia**: (1) **text personal (EN) enviat a Adèle Gussenhoven** pel val-regal `LLM-2026-M9LB5` (Guinneol), (2) **«Avisa'm» i subscripcions en l'idioma del visitant** (CA/ES/EN), (3) **rebase** del repo local, que era 16 commits enrere (sessions del 22–24/12), amb un conflicte resolt a `CLAUDE.md`, (4) **còpies `.bak` fora de `www/`** (eren descarregables per HTTP), (5) **cronologia** dels tres correus a Adèle documentada, (6) sincronització total comprovada.
+- **Fitxers de codi tocats** — `static/mailer.php` (`llum_lang_norm()`, `llum_lang_base()`, `llum_avisa_mail()`, `llum_subscriber_mail()`), `static/form-handler.php` (idioma d'«Avisa'm» per `_language` + `Idioma` als avisos interns), `static/subscribe.php` (select `IDIOMA`), `themes/llumatics/layouts/tallers/single.html` (camp ocult `_language` a les dues variants del formulari d'«Avisa'm»).
+- **Pujat a mà al VPS** `mailer.php`, `form-handler.php` (el **fusionat** després del rebase) i `subscribe.php`; `sha1sum` idèntic al repo i `admin/` també (només difereix `config.php`, la instància).
+- **Commits** — `96cb41180` (develop) → merge `f2c9306ed` (main); `36e3645cf` → merge `eff6289f6`. **Deploys a producció verds**: `52117959273` i `52124131685` (i staging `52117949867`).
+- **Control horari** — `.taques/llumatics/2026-12-27.md` i `.taques-central/2026-12-27.md`: **10 tasques, ~2 h**.
+- **Pendent** — res d'aquesta feina: quan Steve (o Adèle) escrigui per fer Guinneol, cal pactar dia, publicar la sessió com a privada (`status: "full"` + `max_places: 1` + `.ics` a mà) i marcar el val `LLM-2026-M9LB5` com a *bescanviat* a `vals.db`. De fons, els pendents de sempre (vegeu *Pendent / Properes sessions*).
+
 ### 2026-12-27 — Correu personal a Adèle enviat i «Avisa'm» / subscripcions en l'idioma del visitant
 
 - **Correu personal enviat a Adèle Gussenhoven** (2026-12-27, `danse.adele@gmail.com`), amb el text de l'esborrany de `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`: codi `LLM-2026-M9LB5`, taller Guinneol (2 h, Nau Bostik), import 120 €, validesa fins al 22/06/2027, com es demana dia (Guinneol és sota demanda) i l'enllaç de la fitxa EN. Enviat des del VPS amb `llum_send_html()` (plantilla corporativa, `lang=en`, botó cap a `/en/tallers/guinneol/`); abans es va fer una còpia de prova a hola@llumatics.com. Script temporal esborrat del VPS.
