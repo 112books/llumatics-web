@@ -2208,9 +2208,14 @@ a.recorregut-stop__name:hover {
 /* ── Utilitats (home) — eines pròpies ───────────────────────────────────── */
 .utilitats-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  /* auto-fit: 3 o 4 eines segons quantes n'hi hagi; per sota de 1100px, 2 columnes netes */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: var(--space-4);
   margin-block: var(--space-6);
+}
+
+@media (max-width: 1100px) {
+  .utilitats-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 .utilitat-tile {

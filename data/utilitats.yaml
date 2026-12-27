@@ -3,13 +3,14 @@
 # ORDRE: el d'aquesta llista és el de la portada (/ bloc "Utilitats") i el de
 # les seccions del post del blog content/{ca,es,en}/blog/eines-propies.md.
 # El camp `slug` ha de coincidir amb l'àncora de la secció del post
-# (#positivador, #rellotge-de-laboratori, #estenop).
+# (#positivador, #rellotge-de-laboratori, #estenop, #forcats).
 #
 # Els noms són els de linuxbcn.com i NO es tradueixen.
 # `icona`: la icona pròpia de cada app (descarregada dels seus webs):
 #   positivador -> https://positivador.linuxbcn.com/icon.svg
 #   rellotge    -> https://112books.github.io/rellotge-laboratori/icones/icona-192.png
 #   estenop     -> https://estenop.linuxbcn.com/icon.svg
+#   forcats     -> https://forcats.linuxbcn.com/icones/logo.svg
 # Les pàgines de LinuxBCN existeixen en CA i EN; en ES no hi són
 # (linuxbcn.com/es/... cau a la portada en català), per això url_es apunta a /ca/.
 
@@ -48,3 +49,15 @@
   url: "https://linuxbcn.com/ca/projectes/app-estenop/"
   url_es: "https://linuxbcn.com/ca/projectes/app-estenop/"
   url_en: "https://linuxbcn.com/en/projectes/app-estenop/"
+
+- slug: forcats
+  icona: "/images/utilitats/forcats.svg"
+  nom: "Forçats"
+  nom_es: "Forçats"
+  nom_en: "Forçats"
+  desc: "Quadern de revelats: desa les combinacions provades, calcula els passos forçats i revela amb cronòmetre."
+  desc_es: "Cuaderno de revelados: guarda las combinaciones probadas, calcula los pasos forzados y revela con cronómetro."
+  desc_en: "A development notebook: keeps your tested combinations, works out push stops and develops with a timer."
+  url: "https://linuxbcn.com/ca/projectes/forcats/"
+  url_es: "https://linuxbcn.com/ca/projectes/forcats/"
+  url_en: "https://linuxbcn.com/en/projectes/forcats/"
