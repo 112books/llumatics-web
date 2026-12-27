@@ -482,6 +482,18 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-27 — Correu personal a Adèle enviat i «Avisa'm» / subscripcions en l'idioma del visitant
+
+- **Correu personal enviat a Adèle Gussenhoven** (2026-12-27, `danse.adele@gmail.com`), amb el text de l'esborrany de `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`: codi `LLM-2026-M9LB5`, taller Guinneol (2 h, Nau Bostik), import 120 €, validesa fins al 22/06/2027, com es demana dia (Guinneol és sota demanda) i l'enllaç de la fitxa EN. Enviat des del VPS amb `llum_send_html()` (plantilla corporativa, `lang=en`, botó cap a `/en/tallers/guinneol/`); abans es va fer una còpia de prova a hola@llumatics.com. Script temporal esborrat del VPS.
+- **Correus d'«Avisa'm» i de subscripcions traduïts** (el pendent que quedava de la tarda del 22/12) — `llum_lang_norm()` i `llum_lang_base()` nous a `mailer.php`, més:
+  - `llum_avisa_mail()` — confirmació de la llista d'espera en **CA/ES/EN** (assumpte, títol, cos, text pla, botó cap a `/tallers/` de l'idioma i avís de baixa + privacitat).
+  - `llum_subscriber_mail()` — doble opt-in de `subscribe.php` (material del taller i butlletí) en **CA/ES/EN** segons el select `IDIOMA` del formulari.
+- **D'on surt l'idioma** — `form-handler.php` el llegeix de `$_POST['_language']` (camp ocult nou a les dues variants del formulari «Avisa'm» de `themes/llumatics/layouts/tallers/single.html`, com ja feia el formulari de contacte); `subscribe.php` el treu de `IDIOMA`. L'avís intern a hola@llumatics.com continua en català i ara porta el camp `Idioma`.
+- **Provat** — banc local amb stub de `llum_send`: avisos d'«Avisa'm» i subscripcions en els tres idiomes (assumpte i cos correctes, sense duplicar files); `hugo --minify` net i el camp `_language` surt amb el valor de cada idioma (`ca`/`es`/`en`) a `/tallers/guinneol/`.
+- **Pujat a mà al VPS** — `scp` de `mailer.php`, `form-handler.php` i `subscribe.php` (còpies prèvies a `~/admin-backups/20261227/`); `sha1sum` coincident amb el repo i `php -l` net també amb el CLI 7.0 del servidor. Després del *rebase* sobre `origin/develop` (el repo local era 16 commits enrere: **sessions del 22–24/12**), el `form-handler.php` pujat és el **fusionat**, amb el `mail_failed` (502) del 24/12 i les funcions noves.
+- **⚠️ Lliçó apresa — res de `.bak` dins de `www/`**: les còpies `*.bak-20261227` es van deixar un moment dins de `www/` i **es podien descarregar per HTTP** (200); mogudes a `~/admin-backups/20261227/` i comprovat que ara donen **404**. És la norma que ja consta a *Normes per editar* (per a `admin/`, i val igual per a l'arrel).
+- **Manual** — `docs/manuals/operacions-pagaments.md` §2: quadre de quins correus automàtics surten en quin idioma i d'on surt.
+
 ### 2026-12-24 (tancament de sessió) — Resposta a la consulta de dzelinskyiii@gmail.com: taller privat de revelat i escaneig el 26 de desembre
 
 - **Consulta rebuda el 2026-12-24**, en castellà, des de **dzelinskyiii@gmail.com**: demana un **taller privat de revelado i escaneo manual de pel·lícules** per a **dues persones** el **dissabte 26 de desembre** i, si no és possible, si pot **comprar un pase de regalo**.
@@ -1153,8 +1165,8 @@ python3 scripts/generate-thumbs.py
 - [ ] **Enviar el correu de resposta (EN) a Adèle** — esborrany a `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md` (codi, taller, validesa fins al 22/06/2027, com es demana dia). El correu automàtic del formulari ja li va arribar, però **en català**.
 - [ ] **Quan escriguin per fer el taller**: pactar dia, publicar la sessió com a privada (`status: "full"` + `max_places: 1` i els `.ics` a mà a `static/calendar/`) i marcar el val com a ***bescanviat*** a `vals.db`.
 - [x] **Correu automàtic del val-regal traduït** (2026-12-22, vespre): `llum_val_buyer_mail()` a `mailer.php` fa l'assumpte, el títol, el cos i el text pla en **CA/ES/EN** segons el camp `lang` de la pàgina de compra, amb la caducitat com a data llegible i el botó cap al `/regala/` de l'idioma. L'avis intern continua en català i ara porta `Idioma`. Pujat a mà al VPS (`mailer.php` i `form-handler.php`, còpies `*.bak-20261222`) i **reenviat a Adèle en anglès** amb un `POST` a `/form-handler.php`.
-- [ ] **Opcional**: enviar a Adèle el text personal de `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md` (detalla el taller i com es demana dia).
-- **Possible millora futura**: la resta de correus automàtics (`avisa` i `newsletter` a `form-handler.php`) també són en català fix — el mateix patró es podria aplicar quan convingui.
+- [x] **Text personal (EN) enviat a Adèle el 2026-12-27** (`docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md`): codi, taller, validesa i com es demana dia, amb l'enllaç de la fitxa EN. Sortit del VPS amb `llum_send_html()` (`lang=en`), després d'una còpia de prova a hola@llumatics.com.
+- [x] **Resta de correus automàtics en l'idioma del visitant** (2026-12-27) — `llum_avisa_mail()` (llista d'espera d'«Avisa'm», idioma del camp ocult `_language` que ara porten els dos formularis de `tallers/single.html`) i `llum_subscriber_mail()` (doble opt-in de `subscribe.php`: material i butlletí, segons el select `IDIOMA`), els dos en **CA/ES/EN**. Els avisos interns a hola@llumatics.com continuen en català i porten el camp `Idioma`.
 - **Nota**: la segona plaça de Guinneol serien **68 €** (`preu_2`) — no oferta al correu. I si algun dia es fa el canvi de Guinneol a 3 h (170/97/73/61 €), **aquest val de 120 € ja és emès** (respectar-lo o demanar la diferència).
 
 ### Solargrafia — llaunes per acabar de preparar (sessió 21/06/2027)

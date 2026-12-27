@@ -82,6 +82,20 @@ Per fer servir el val, escriu-nos a hola@llumatics.com dient el codi i acordarem
   de pujar a mà per `scp` a `www/form-handler.php` — i **primer `mailer.php`** (l'handler nou
   en depèn), després l'handler.
 
+### En quin idioma surt cada correu automàtic
+
+| Correu | Idioma | D'on surt |
+|---|---|---|
+| Confirmació del **val-regal** al comprador | l'idioma de la pàgina de compra | `$_POST['lang']` del formulari de `/regala/` |
+| Confirmació d'**«Avisa'm»** (llista d'espera) | l'idioma de la fitxa | camp ocult `_language` de `tallers/single.html` |
+| Doble opt-in de **material d'alumnes** i **butlletí** | l'idioma triat al formulari | select `IDIOMA` de `private.html` |
+| Avisos **interns** a hola@llumatics.com | **català** (sempre) | — |
+
+- Els textos dels tres primers són a `mailer.php`: `llum_val_buyer_mail()`, `llum_avisa_mail()` i
+  `llum_subscriber_mail()`, amb `llum_lang_norm()` per normalitzar el codi d'idioma
+  (`es-ES` → `es`). Si se n'ha d'afegir un altre, es fa allà.
+- Els avisos interns porten el camp `Idioma` per saber en quina llengua s'ha escrit la persona.
+
 ### Registre de vals emesos
 
 Recomanem portar un registre manual (full de càlcul o Notes) amb:

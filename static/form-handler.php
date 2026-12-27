@@ -100,28 +100,24 @@ if ($type === 'avisa') {
             'Taller'         => llum_e($taller_display),
             'Email'          => '<a href="mailto:' . llum_e($email) . '" style="color:#1a1a1a;">' . llum_e($email) . '</a>',
             'Total esperant' => $count . ' ' . ($count === 1 ? 'persona' : 'persones'),
+            'Idioma'         => strtoupper(llum_lang_norm($_POST['_language'] ?? $_POST['lang'] ?? 'ca')),
             'Data'           => date('Y-m-d H:i:s'),
         ]);
+        $lang_avisa = llum_lang_norm($_POST['_language'] ?? $_POST['lang'] ?? 'ca');
         $text_admin = ($ales ? "Acció: ja hi ha $count persones esperant.\n\n" : '')
                     . "Nova inscripció a la llista d'espera.\n\n"
                     . "Taller: $taller_display\nEmail: $email\n"
                     . "Total esperant: $count " . ($count === 1 ? 'persona' : 'persones') . "\n"
+                    . "Idioma: " . strtoupper($lang_avisa) . "\n"
                     . "Data: " . date('Y-m-d H:i:s') . "\n";
         llum_send_html(MAIL_TO, $subject_admin, $subject_admin,
                        $intro_admin . $rows_admin, $text_admin,
                        llum_button('https://llumatics.com/admin/alumnes.php', 'Veure el panell'));
 
-        // 2. Confirmació a l'inscrit
-        $taller_txt = $taller_display ? ' del taller «' . $taller_display . '»' : '';
-        $body_user  = '<p style="' . $p . '">Hola,</p>'
-                    . '<p style="' . $p . '">T\'hem apuntat a la llista d\'espera' . llum_e($taller_txt) . '.</p>'
-                    . '<p style="' . $p . '">Quan obrim places, t\'avisem. Cap compromís.</p>'
-                    . '<p style="margin:0;font-size:13px;line-height:1.6;color:#7a7368;">Per donar-te de baixa, respon a aquest correu amb l\'assumpte «Baixa». Responsable: Llumàtics · hola@llumatics.com · <a href="https://llumatics.com/privacitat/" style="color:#7a7368;">Política de privacitat</a>.</p>';
-        $text_user  = "Hola,\n\nT'hem apuntat a la llista d'espera$taller_txt.\n\n"
-                    . "Quan obrim places, t'avisem. Cap compromís.\n\nJoan — Llumàtics\nhttps://llumatics.com\n";
-        llum_send_html($email, "T'hem apuntat a la llista d'espera — Llumàtics",
-                       "T'hem apuntat a la llista d'espera", $body_user, $text_user,
-                       llum_button('https://llumatics.com/tallers/', 'Veure els tallers'));
+        // 2. Confirmació a l'inscrit, en l'idioma de la pàgina on ha demanat l'avís
+        $am = llum_avisa_mail($lang_avisa, (string)($taller_title ?: $taller), $p);
+        llum_send_html($email, $am['subject'], $am['title'], $am['html'], $am['text'],
+                       $am['cta'], '', $lang_avisa);
     }
 
     echo json_encode(['ok' => true, 'count' => $count, 'duplicate' => !$wl['inserted']]);

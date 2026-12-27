@@ -1,6 +1,6 @@
 # Correu — Adèle Gussenhoven (val-regal LLM-2026-M9LB5, per a Steve Gussenhoven)
 
-**Data:** 2026-12-22 (compra) · **Estat:** **esborrany — pendent d'enviar**
+**Data:** 2026-12-22 (compra) · **Estat:** **correus enviats** — confirmació automàtica en anglès el 2026-12-22 (18:30) i text personal el 2026-12-27
 **Origen:** compra directa a **/en/regala/** (PayPal) — no és cap consulta
 **Tema:** val-regal de **Nadal** per al taller **Guinneol: develop with Guinness**, a nom de **Steve Gussenhoven**
 **Idioma:** anglès
@@ -99,7 +99,9 @@ Llumàtics · Nau Bostik, La Sagrera · hola@llumatics.com · llumatics.com
       (`INSERT OR IGNORE`; el val segueix sent `id 37`, actiu).
 - [x] **Pujat al VPS a mà** (`form-handler.php` està exclòs del rsync): `scp` primer de
       `mailer.php` i després de `form-handler.php`, amb còpies `*.bak-20261222`.
-- [ ] Si es vol, enviar també el **text personal** d'aquest document (explica el taller i com es
-      demana dia amb més detall que el correu automàtic).
+- [x] **Text personal ENVIAT el 2026-12-27** — el text d'aquest document, amb el codi, el taller,
+      la validesa fins al 22/06/2027, com es demana dia i l'enllaç de la fitxa EN. Sortit del VPS
+      amb `llum_send_html()` (`lang=en`, plantilla corporativa, botó cap a
+      `/en/tallers/guinneol/`), després d'una còpia de prova a hola@llumatics.com.
 - [ ] Si algú escriu per bescanviar-lo: acordar dia amb Steve → agenda (sessió privada,
       `status: full` + `max_places: 1`) i marcar el val com a *bescanviat* a `vals.db`.
