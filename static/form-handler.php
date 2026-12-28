@@ -64,6 +64,7 @@ if (!in_array(strtolower($req_host), ['llumatics.com', 'www.llumatics.com'], tru
 
 // ── Anti-bot: límit d'enviaments per IP (avisa/newsletter) ─────────────────
 if ($type !== 'val' && !rate_limit_ok(client_ip())) {
+    error_log('form-handler.php: 429 límit per IP (' . client_ip() . ', tipus ' . $type . ')');
     http_response_code(429);
     echo json_encode(['ok' => false, 'error' => 'Massa sol·licituds']);
     exit;
@@ -120,6 +121,7 @@ if ($type === 'avisa') {
                        $am['cta'], '', $lang_avisa);
     }
 
+    rate_limit_record(client_ip());
     echo json_encode(['ok' => true, 'count' => $count, 'duplicate' => !$wl['inserted']]);
 
 } elseif ($type === 'val') {
@@ -244,6 +246,7 @@ if ($type === 'avisa') {
         echo json_encode(['ok' => false, 'error' => 'mail_failed']);
         exit;
     }
+    rate_limit_record(client_ip());
     echo json_encode(['ok' => true]);
 
 } else {
@@ -256,6 +259,7 @@ if ($type === 'avisa') {
                ]);
     $text    = "Nova subscripció al butlletí.\n\nEmail: $email\nData: " . date('Y-m-d H:i:s') . "\n";
     $ok = llum_send_html(MAIL_TO, $subject, $subject, $body, $text);
+    if ($ok) { rate_limit_record(client_ip()); }
     echo json_encode(['ok' => $ok]);
 }
 
@@ -290,6 +294,9 @@ function client_ip(): string {
     return $_SERVER['REMOTE_ADDR'] ?? 'unknown';
 }
 
+// Comprova el límit d'enviaments per IP SENSE comptar l'intent: només es
+// registra quan l'enviament surt bé (rate_limit_record). Així, qui reintenta
+// perquè li ha fallat el correu no es queda bloquejat sense adonar-se'n.
 function rate_limit_ok(string $ip, int $max = 8, int $window = 3600): bool {
     try {
         $pdo = new PDO('sqlite:' . VALS_DB);
@@ -302,10 +309,22 @@ function rate_limit_ok(string $ip, int $max = 8, int $window = 3600): bool {
         $pdo->prepare("DELETE FROM form_rate WHERE ts < ?")->execute([$since]);
         $stmt = $pdo->prepare("SELECT COUNT(*) FROM form_rate WHERE ip=? AND ts>=?");
         $stmt->execute([$ip, $since]);
-        if ((int)$stmt->fetchColumn() >= $max) return false;
-        $pdo->prepare("INSERT INTO form_rate (ip, ts) VALUES (?,?)")->execute([$ip, time()]);
-        return true;
+        return (int)$stmt->fetchColumn() < $max;
     } catch (Exception $e) {
         return true; // fail open
+    }
+}
+
+function rate_limit_record(string $ip): void {
+    try {
+        $pdo = new PDO('sqlite:' . VALS_DB);
+        $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+        $pdo->exec("CREATE TABLE IF NOT EXISTS form_rate (
+            ip TEXT NOT NULL,
+            ts INTEGER NOT NULL
+        )");
+        $pdo->prepare("INSERT INTO form_rate (ip, ts) VALUES (?,?)")->execute([$ip, time()]);
+    } catch (Exception $e) {
+        // fail open
     }
 }

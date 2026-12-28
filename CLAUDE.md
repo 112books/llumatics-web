@@ -482,6 +482,16 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-28 — Brevo fora del tot, resposta a Lukas amb l'IBAN i límit per IP del formulari
+
+- **Brevo: res del web en fa servir.** Dues claus marcades inactives (la **SMTP** `llumatics`, usada per última vegada el 2026-10-03 04:55, i la d'**API** `Llumatics-mail`, `xkeysib-…`) poden caducar sense conseqüències: tot el correu surt pel MTA local des del 2026-10-03 i l'Action del butlletí es va esborrar el 2026-11-17. Comprovat al repo (cap referència a `content/`, `themes/`, `.github/`; a la web en directe, 0 mencions) i al VPS per SSH: a `~/www` les úniques mencions a Brevo són dos comentaris (`form-handler.php:14`, `admin/config.php:2`), `admin/config.php` només té `MAIL_*` i **cap cron**.
+- **Secrets de GitHub esborrats** — `BREVO_API_KEY` i `BREVO_LIST_ID` (hi eren des del 2026-04-28 i cap workflow els llegia). Queden `SITE_PASSWORD`, `SSH_DEPLOY_KEY`, `VPS_HOST` i `VPS_USER`.
+- **Pendent de netejar (panell de Dinahosting)** — el DNS de llumatics.com encara porta rastres de Brevo: TXT `brevo-code:a8e92300…`, `include:spf.brevo.com` a l'SPF i `rua=mailto:rua@dmarc.brevo.com` al DMARC. Fora el `brevo-code`; SPF sense el include (queda `v=spf1 a mx ip4:82.98.166.123 ~all`); DMARC a `v=DMARC1; p=reject; rua=mailto:hola@llumatics.com; ruf=mailto:hola@llumatics.com; fo=1`. DKIM: només el selector `default._domainkey` (1024-bit).
+- **Lukas Calefice** (`lukas.calefice@cern.ch`) — **segon correu seu que cau a la brossa**. Confirma **dues persones** (**Lukas Calefice + Emma Behrla**) al **Film Swap** amb l'**opció A (blanc i negre)**: 2 × (50 € + 10 €) = **120 €**, i demana les dades per fer la transferència. **Resposta EN enviada el 2026-12-28 amb l'IBAN complet i el nom del titular** — `docs/correu/2026-12-28-lukas-calefice-film-swap-ban-i-negre.md` (l'IBAN no es reprodueix al repo: és públic). Pendent: llista blanca a Dinahosting, cobrament i fila a **Sessions** (2027-01-16), i recordar-los les **dues càmeres de 35 mm**.
+- **Formulari — el límit per IP ja no compta els intents fallits** (`static/form-handler.php`): `rate_limit_ok()` només comprova i `rate_limit_record()` s'executa quan l'enviament ha anat bé (avisa, contacte, newsletter); un 429 deixa traça a `error_log`. Així, qui reintenta perquè el correu li ha fallat no es queda bloquejat amb el mateix «Error enviant el formulari». Pujat a mà al VPS (còpia a `~/admin-backups/20261228/`, `php -l` net, `sha1sum` coincident) i provat en directe: POST amb `Origin` → **200 `{"ok":true}`**, GET → 405, POST sense origen → 403. Als logs del VPS (21–28/12) **no hi ha cap POST** a `form-handler.php`, només GET (405): cap altra fallada registrada des d'aleshores (l'intent de Lukas del 20/12 queda fora del log, que rota cada dia).
+- **Brossa d'entrada** — el filtre que marca els correus com a brossa és el de **Dinahosting** (o el del client): no es pot tocar des del web. Cal (1) **llista blanca** del remitent al panell i (2) si es vol diagnòstic, **les capçaleres** del missatge (`X-Spam-Status`, `Authentication-Results`).
+- **Instagram** — el compte encara no deixa escriure a qui no el segueix (ho ensenya la captura de Lukas). Decisió pendent: obrir els missatges o deixar el **correu** com a únic canal (el web no convida a DM: els enllaços d'Instagram són el del peu/contacte i els de Cameras & Films).
+
 ### 2026-12-27 (vespre) — Forçats, quarta eina pròpia: portada, post del blog i espais
 
 - **Eina nova**: **[Forçats](https://linuxbcn.com/ca/projectes/forcats/)** (app a https://forcats.linuxbcn.com) — quadern de revelats i forçats de negatiu amb cronòmetre i sons. És de LinuxBCN i funciona com les altres tres: el nom **no es tradueix** i les pàgines existeixen en CA i EN (en ES, `url_es` apunta a `/ca/`).
@@ -1139,6 +1149,19 @@ python3 scripts/generate-thumbs.py
 ## Pendent / Properes sessions
 
 > **Convenció (2026-10-02):** els pendents completats es marquen `[x]` i es conserven amb la data de resolució. **Mai s'esborren**: la llista és un registre acumulatiu de tot el que s'ha fet i del que queda.
+
+### Brevo fora del web, brossa d'entrada i Lukas (2026-12-28)
+
+- [x] **Brevo no es fa servir al web** (correu 100 % pel MTA local des del 2026-10-03; butlletí retirat el 2026-11-17). Les claus que avisen que caduquen — la **SMTP** (`llumatics`) i l'**API** (`Llumatics-mail`) — es poden deixar morir: no hi ha cap codi, cron ni script que les faci servir.
+- [x] **Secrets de GitHub esborrats** — `BREVO_API_KEY` i `BREVO_LIST_ID` (cap workflow els llegia des del 2026-11-17).
+- [ ] **Netejar el DNS de Brevo al panell de Dinahosting** — fora el TXT `brevo-code:a8e92300…`; SPF a `v=spf1 a mx ip4:82.98.166.123 ~all` (sense `include:spf.brevo.com`); DMARC a `v=DMARC1; p=reject; rua=mailto:hola@llumatics.com; ruf=mailto:hola@llumatics.com; fo=1` (sense `rua@dmarc.brevo.com`). El DKIM `default._domainkey` es queda: és el de Dinahosting.
+- [ ] **Decidir què es fa amb el compte de Brevo** — si no es vol conservar, exportar les llistes de contactes antigues i esborrar-les (des del 2026-10-03 la privacitat ja no nomena Brevo com a encarregat).
+- [ ] **Brossa d'entrada: llista blanca de `lukas.calefice@cern.ch`** al panell de Dinahosting (Correo → antispam / lista blanca o negra). Els dos correus seus han caigut a la carpeta de brossa. Si es vol saber per què, calen **les capçaleres** del missatge (`X-Spam-Status`, `Authentication-Results`); el filtre no es pot tocar des del web.
+- [x] **Lukas Calefice** — resposta EN enviada el 2026-12-28 amb l'IBAN i el nom del titular (`docs/correu/2026-12-28-lukas-calefice-film-swap-ban-i-negre.md`): **2 places al Film Swap, opció A (blanc i negre) = 120 €**.
+- [ ] **Lukas — seguiment**: quan arribin els 120 € (transferència o Bizum), fila a la taula de **Sessions** de `docs/control-cursos.md` (2027-01-16) i recordar-los que calen **dues càmeres de 35 mm** (una per persona).
+- [x] **Formulari: el límit per IP ja no compta els intents fallits** (`static/form-handler.php`, pujat al VPS el 2026-12-28 i provat en directe). Qui reintenta perquè el correu ha fallat no es queda bloquejat amb el mateix «Error enviant el formulari».
+- [ ] **Instagram: decidir si s'obren els missatges** a qui no segueix el compte (la captura de Lukas ensenya que no el deixen escriure). Si es deixa tancat, **el correu és l'únic canal** i així es diu als correus; el web ja no convida a DM.
+- [ ] **Esborrar la còpia vella `form-handler.php` de l'arrel local** (del 3/10, gitignored, no es desplega; la bona és `static/form-handler.php`).
 
 ### Consulta dzelinskyiii@gmail.com (2026-12-24) — taller privat de revelat i escaneig el 26/12 — RESPOSTA ENVIADA
 
