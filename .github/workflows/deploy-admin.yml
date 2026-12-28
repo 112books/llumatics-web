@@ -14,7 +14,19 @@ jobs:
           mkdir -p ~/.ssh
           echo "${{ secrets.SSH_DEPLOY_KEY }}" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -H ${{ secrets.VPS_HOST }} >> ~/.ssh/known_hosts 2>/dev/null
+          # ssh-keyscan pot fallar de manera transitòria (és el pas que ha fet caure
+          # el desplegament els dies 16, 20, 21, 22, 24, 27 i 28/12). Reintents i,
+          # si no hi ha sort, es continua: rsync i ssh fan servir StrictHostKeyChecking=no.
+          for i in 1 2 3 4 5; do
+            if ssh-keyscan -T 10 -H ${{ secrets.VPS_HOST }} >> ~/.ssh/known_hosts 2>/dev/null && [ -s ~/.ssh/known_hosts ]; then
+              break
+            fi
+            echo "ssh-keyscan ha fallat (intent $i); reintentant en 5 s…"
+            sleep 5
+          done
+          if [ ! -s ~/.ssh/known_hosts ]; then
+            echo "Avís: no s'ha pogut obtenir la clau del servidor; es continua igualment."
+          fi
 
       - name: Backup i puja els fitxers admin
         run: |
