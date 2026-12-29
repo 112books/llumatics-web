@@ -1,6 +1,6 @@
 # Correu — Adèle Gussenhoven (val-regal LLM-2026-M9LB5, per a Steve Gussenhoven)
 
-**Data:** 2026-12-22 (compra) · **Estat:** **correus enviats** — confirmació automàtica en anglès el 2026-12-22 (18:30) i text personal el 2026-12-27
+**Data:** 2026-12-22 (compra) · **Estat:** **tancat a l'espera** — correus enviats (confirmació automàtica en anglès el 2026-12-22, 18:30, i text personal el 2026-12-27) i **Adèle agraeix el 2026-12-29**; el fil queda a l'espera que Steve escrigui per pactar el dia
 **Origen:** compra directa a **/en/regala/** (PayPal) — no és cap consulta
 **Tema:** val-regal de **Nadal** per al taller **Guinneol: develop with Guinness**, a nom de **Steve Gussenhoven**
 **Idioma:** anglès
@@ -93,6 +93,7 @@ Llumàtics · Nau Bostik, La Sagrera · hola@llumatics.com · llumatics.com
 | 2026-12-22, 16:45 | **Correu automàtic** del formulari en pagar (codi + taller + import) — **li va arribar en català** | ca (error) |
 | 2026-12-22, 18:30 | **Mateix correu automàtic reenviat** després de traduir-lo (`POST` a `/form-handler.php`) | en |
 | 2026-12-27 | **Text personal** (aquest document): taller, validesa, com es demana dia i enllaç de la fitxa | en |
+| 2026-12-29 | **Resposta d'Adèle**: agraeix la informació, l'ha compartida amb **Steve** i escriuran si tenen cap dubte | en |
 
 - [x] Val verificat a `vals.db` (2026-12-22): `id 37`, actiu, 120 €, per a Steve Gussenhoven,
       comprat per Adèle Gussenhoven, caduca el 2027-06-22.
@@ -111,5 +112,10 @@ Llumàtics · Nau Bostik, La Sagrera · hola@llumatics.com · llumatics.com
       la validesa fins al 22/06/2027, com es demana dia i l'enllaç de la fitxa EN. Sortit del VPS
       amb `llum_send_html()` (`lang=en`, plantilla corporativa, botó cap a
       `/en/tallers/guinneol/`), després d'una còpia de prova a hola@llumatics.com.
+- [x] **Resposta d'Adèle rebuda el 2026-12-29** (danse.adele@gmail.com): «Thank you very much for
+      all the additional information, I shared the gift card and all additional with Steve and we
+      will make sure to reach out to you if we have any additional questions». Cap pregunta i cap
+      petició de data: **no cal respondre-hi** (com a molt, un «you're welcome» curt) — el fil es
+      dona per tancat i qui ha d'escriure ara és **Steve**, quan vulgui venir.
 - [ ] Si algú escriu per bescanviar-lo: acordar dia amb Steve → agenda (sessió privada,
       `status: full` + `max_places: 1`) i marcar el val com a *bescanviat* a `vals.db`.

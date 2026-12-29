@@ -482,6 +482,12 @@ python3 scripts/generate-thumbs.py
 > no hi ha cap servei de tercers, cap clau, cap Action ni cap formulari de subscripció. Les mencions
 > que trobareu en entrades anteriors d'aquest registre són **històriques** i es conserven com a traça.
 
+### 2026-12-29 — Adèle agraeix el val LLM-2026-M9LB5 i el fil queda a l'espera de Steve
+
+- **Correu d'Adèle Gussenhoven** (`danse.adele@gmail.com`, 2026-12-29, en anglès): agraeix tota la informació, **l'ha compartida amb Steve** i escriuran si tenen cap dubte. **Cap pregunta, cap data, cap petició** → **no cal respondre-hi**; el fil es dona per tancat.
+- **Qui ha de moure fitxa ara és Steve**: quan escrigui demanant dia, pactar la data, publicar la sessió a l'agenda com a **sessió privada** (`status: "full"` + `max_places: 1`, amb els `.ics` a mà a `static/calendar/`) i **marcar el val com a *bescanviat*** a `vals.db` (encara és `id 37`, actiu, fins al 2027-06-22).
+- **Només documentació** — cap canvi al web ni al PHP. Anotat a `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md` (cronologia i estat) i a `docs/control-cursos.md` (notes del val i pendent).
+
 ### 2026-12-28 — Brevo fora del tot, resposta a Lukas amb l'IBAN i límit per IP del formulari
 
 - **Brevo: res del web en fa servir.** Dues claus marcades inactives (la **SMTP** `llumatics`, usada per última vegada el 2026-10-03 04:55, i la d'**API** `Llumatics-mail`, `xkeysib-…`) poden caducar sense conseqüències: tot el correu surt pel MTA local des del 2026-10-03 i l'Action del butlletí es va esborrar el 2026-11-17. Comprovat al repo (cap referència a `content/`, `themes/`, `.github/`; a la web en directe, 0 mencions) i al VPS per SSH: a `~/www` les úniques mencions a Brevo són dos comentaris (`form-handler.php:14`, `admin/config.php:2`), `admin/config.php` només té `MAIL_*` i **cap cron**.
