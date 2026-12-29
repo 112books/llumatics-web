@@ -487,6 +487,7 @@ python3 scripts/generate-thumbs.py
 - **Correu d'Adèle Gussenhoven** (`danse.adele@gmail.com`, 2026-12-29, en anglès): agraeix tota la informació, **l'ha compartida amb Steve** i escriuran si tenen cap dubte. **Cap pregunta, cap data, cap petició** → **no cal respondre-hi**; el fil es dona per tancat.
 - **Qui ha de moure fitxa ara és Steve**: quan escrigui demanant dia, pactar la data, publicar la sessió a l'agenda com a **sessió privada** (`status: "full"` + `max_places: 1`, amb els `.ics` a mà a `static/calendar/`) i **marcar el val com a *bescanviat*** a `vals.db` (encara és `id 37`, actiu, fins al 2027-06-22).
 - **Només documentació** — cap canvi al web ni al PHP. Anotat a `docs/correu/2026-12-22-adele-gussenhoven-val-m9lb5.md` (cronologia i estat) i a `docs/control-cursos.md` (notes del val i pendent).
+- **Commits i deploys** — `50db33a67` a `develop` → merge `--no-ff` a `main` `cf387fa07`. **Deploy → Producció `52610154737`** verd al primer intent. Control horari — `.taques/llumatics/2026-12-29.md` (3 tasques, ~30 min).
 
 ### 2026-12-28 — Brevo fora del tot, resposta a Lukas amb l'IBAN i límit per IP del formulari
 
